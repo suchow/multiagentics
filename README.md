@@ -1114,6 +1114,8 @@
 
 ### Evaluation and failure analysis
 
+- **[Coordination Matters: Process-Aware Evaluation of Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.06557)**: Maria Ana Cardei, Matthew Landers, and Afsaneh Doryab complement task outcomes with environment-specific diagnostics of interference, task completion, participation, and coordination efficiency. Evaluation uses controlled task-allocation scaling, a conflict-penalty ablation, Level-Based Foraging, and Robotic Warehouse. All tested settings are spatial cooperative tasks; diagnostic selection requires researcher judgment (2026 preprint; revised October 2026).
+
 - **[Benchmarking Task Takeover Across Agent Handoffs](https://arxiv.org/abs/2610.36523)**: Li et al. introduce HSC-Bench, combining 300 repository evidence-recovery tasks with 739 synthetic continuation tasks covering conversational commitments, tool state, and reported file-work progress. Evaluation checks code locations, subsequent responses, and tool actions at fixed handoff points. File-work tasks assess progress reports without executing edits or tests (2026 preprint).
 
 - **[When Does Hierarchy Help? Benchmarking Agent Coordination in Event-Driven Industrial Scheduling](https://arxiv.org/abs/2605.13172)**: Wang et al. introduce DESBench, a shared discrete-event industrial-scheduling environment with Plant, Area, and Cell decision levels. Four coordination protocols vary routing authority, bidding and rejection rights, and escalation or local recovery. Evaluation measures outcomes, resource constraints, coordination costs, and robustness within these protocol implementations (2026 preprint).
