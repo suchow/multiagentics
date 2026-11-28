@@ -1414,6 +1414,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[An Experimental Study of the Coloring Problem on Human Subject Networks](https://www.cis.upenn.edu/~mkearns/papers/ScienceFinal.pdf)**: Michael Kearns, Siddharth Suri, and Nick Montfort study human distributed graph coloring while varying network topology and local versus global information. Participants control individual vertices in 38-node networks. Results concern this laboratory coordination task; transfer to AI teams is unverified (Science, 2006).
+
 - **[Team Diagnostic Survey: Development of an Instrument](https://journals.sagepub.com/doi/10.1177/0021886305281984)**: Ruth Wageman, J. Richard Hackman, and Erin Lehman develop a survey of human work-team structure, support, leadership, work processes, and members’ reactions. They report psychometric analyses using responses from 2,474 members of 321 organizational teams. Validity for AI teams is unverified (The Journal of Applied Behavioral Science, 2005; publisher abstract).
 
 - **[Collaboratively Crowdsourcing Workflows with Turkomatic](https://people.eecs.berkeley.edu/~bjoern/projects/turkomatic/)**: Anand Kulkarni, Matthew Can, and Björn Hartmann introduce Turkomatic, where human crowd workers decompose and execute complex tasks while requesters inspect and revise the resulting workflows. Two evaluations examine crowd planning and requester intervention (CSCW, 2012; author project page).
