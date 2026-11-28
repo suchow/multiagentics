@@ -1370,6 +1370,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Team Diagnostic Survey: Development of an Instrument](https://journals.sagepub.com/doi/10.1177/0021886305281984)**: Ruth Wageman, J. Richard Hackman, and Erin Lehman develop a survey of human work-team structure, support, leadership, work processes, and members’ reactions. They report psychometric analyses using responses from 2,474 members of 321 organizational teams. Validity for AI teams is unverified (The Journal of Applied Behavioral Science, 2005; publisher abstract).
+
 - **[Collaboratively Crowdsourcing Workflows with Turkomatic](https://people.eecs.berkeley.edu/~bjoern/projects/turkomatic/)**: Anand Kulkarni, Matthew Can, and Björn Hartmann introduce Turkomatic, where human crowd workers decompose and execute complex tasks while requesters inspect and revise the resulting workflows. Two evaluations examine crowd planning and requester intervention (CSCW, 2012; author project page).
 
 - **[The Hidden Rules of Hanabi: How Humans Outperform AI Agents](https://www.matthewsidji.com/my-work)**: Matthew Sidji, Wally Smith, and Melissa J. Rogerson observe three mixed-skill human Hanabi groups and analyze physical artifact manipulation, coordination, role establishment, and ongoing rule negotiation. This qualitative study examines human cooperative practices in a partially observable game with restricted communication (CHI, 2023; author abstract).
