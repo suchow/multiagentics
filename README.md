@@ -600,6 +600,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[A New Solution to the Random Assignment Problem](https://kylewoodward.com/blog-data/pdfs/references/bogomolnaia%2Bmoulin-journal-of-economic-theory-2001A.pdf)**: Anna Bogomolnaia and Hervé Moulin introduce probabilistic serial for assigning one object per agent without payments under strict preferences. The mechanism is ordinally efficient and envy-free; it is not generally strategyproof (Journal of Economic Theory, 2001).
+
 - **[The Unreasonable Fairness of Maximum Nash Welfare](https://www.cs.toronto.edu/~nisarg/papers/mnw.pdf)**: Ioannis Caragiannis, David Kurokawa, Hervé Moulin, Ariel D. Procaccia, Nisarg Shah, and Junxing Wang prove that maximum-Nash-welfare allocation of indivisible goods with nonnegative additive valuations combines Pareto optimality with envy-freeness up to one good. Exact optimization is computationally hard (EC, 2016; expanded ACM Transactions on Economics and Computation version, 2019).
 
 - **[Action-Graph Games](https://www.cs.ubc.ca/~jiang/papers/AGG.pdf)**: Albert Xin Jiang, Kevin Leyton-Brown, and Navin A. R. Bhat develop a representation of simultaneous-action games that exploits context-specific independence, anonymity, and additive payoff structure. Their expected-utility algorithm runs in polynomial time in representation size. Compactness depends on game structure (Games and Economic Behavior, 2011).
