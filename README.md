@@ -1126,6 +1126,8 @@
 
 ### Evaluation and failure analysis
 
+- **[MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks](https://arxiv.org/abs/2611.01728)**: Chen et al. compose dependency and shared-resource structures into 48 executable business and software tasks without prescribing agent roles. Automated checks assess completed goals, consistency across dependent results, and preservation requirements. Supplementary validation uses revised packages, while the main agent experiments use the original packages (2026 preprint; revised November 2026).
+
 - **[Towards a Standardised Performance Evaluation Protocol for Cooperative MARL](https://proceedings.neurips.cc/paper_files/paper/2022/hash/249f73e01f0a2bb6c8d971b565f159a7-Abstract-Conference.html)**: Rihab Gorsane, Omayma Mahjoub, Ruan John de Kock, Roland Dubb, Siddarth Singh, and Arnu Pretorius analyze evaluation practices in 75 deep cooperative MARL papers from 2016–2022. They propose standards for baseline comparisons, uncertainty estimates, task aggregation, environment use, and reporting. The manually annotated sample is non-exhaustive, and the protocol concerns cooperative shared-reward settings (NeurIPS, 2022).
 
 - **[Scaling Discovery through Test-Time Communication](https://arxiv.org/abs/2609.21032)**: Jongho Park, Vasilis Kontonis, Shivam Garg, Akshay Krishnamurthy, and Dimitris Papailiopoulos compare agents sharing filesystem artifacts and findings with independent attempts on ARC-AGI-3, polyomino packing, MNIST classifier compression, and Terminal-Bench. Experiments examine team size and resource budgets. Shared-state, synchronization, compute-allocation, and candidate-selection differences limit attribution to messaging alone (2026 preprint).
