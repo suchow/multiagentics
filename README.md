@@ -1112,6 +1112,8 @@
 
 ### Evaluation and failure analysis
 
+- **[Benchmarking Task Takeover Across Agent Handoffs](https://arxiv.org/abs/2610.36523)**: Li et al. introduce HSC-Bench, combining 300 repository evidence-recovery tasks with 739 synthetic continuation tasks covering conversational commitments, tool state, and reported file-work progress. Evaluation checks code locations, subsequent responses, and tool actions at fixed handoff points. File-work tasks assess progress reports without executing edits or tests (2026 preprint).
+
 - **[When Does Hierarchy Help? Benchmarking Agent Coordination in Event-Driven Industrial Scheduling](https://arxiv.org/abs/2605.13172)**: Wang et al. introduce DESBench, a shared discrete-event industrial-scheduling environment with Plant, Area, and Cell decision levels. Four coordination protocols vary routing authority, bidding and rejection rights, and escalation or local recovery. Evaluation measures outcomes, resource constraints, coordination costs, and robustness within these protocol implementations (2026 preprint).
 
 - **[Agents that Matter: How Subtle Choices Shape Agent Attribution in Multi-Agent Systems](https://arxiv.org/abs/2605.27621v2)**: Mingyu Lu, Yushan Huang, Chris Lin, and Su-In Lee formalize LLM-agent attribution through coalition weighting, intervention protocols, and target metrics. Their framework distinguishes executed agent removal, judge-estimated removal, model replacement, and fixed optimized-prompt substitution. Attribution measures effects relative to the specified intervention and evaluation objective (2026 preprint).
