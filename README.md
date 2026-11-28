@@ -545,6 +545,8 @@
 
 ### Distributed systems and consensus
 
+- **[Communication-Efficient Learning of Deep Networks from Decentralized Data](https://proceedings.mlr.press/v54/mcmahan17a.html)**: H. Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, and Blaise Agüera y Arcas introduce FederatedAveraging, combining client-local stochastic-gradient updates with server-side model averaging while training data remain on clients. Experiments examine communication costs and unbalanced, non-IID data under synchronous rounds with fixed client datasets (AISTATS, 2017; adjacent collective-learning foundation).
+
 - **[The Drinking Philosophers Problem](https://www.cs.utexas.edu/~misra/scannedPdf.dir/DrinkingPhil.pdf)**: K. Mani Chandy and Jayadev Misra develop distributed fair conflict resolution through acyclic precedence and resource transfers. Their finite-graph model permits processes to request different subsets of shared resources across executions and assumes finite resource-use periods (ACM Transactions on Programming Languages and Systems, 1984).
 
 - **[Consensus on Transaction Commit](https://lamport.azurewebsites.net/video/consensus-on-transaction-commit.pdf)**: Jim Gray and Leslie Lamport derive Paxos Commit by applying consensus to each transaction participant’s commit-or-abort decision. They compare it with Two-Phase Commit, including coordinator failures, message costs, and conditional progress under benign failures and stable storage (ACM Transactions on Database Systems, 2006; linked author version corrected in 2017).
@@ -814,7 +816,7 @@
 
 - **[Learning Latent Representations to Influence Multi-Agent Interaction](https://proceedings.mlr.press/v155/xie21a.html)**: Xie et al. learn latent models of how another agent’s strategy changes in response to the controlled agent’s behavior. These dynamics guide policies for co-adaptation in simulated tasks and a physical air-hockey game (CoRL, 2020; proceedings, 2021).
 
-- **[Machine Theory of Mind](https://arxiv.org/abs/1802.07740v2)**: Rabinowitz et al. introduce ToMnet, a meta-learned model for predicting agents’ behavior from observed trajectories. Experiments model random, algorithmic, and deep-RL agents in single-agent gridworld POMDPs, including false-belief tasks (2018 extended preprint).
+- **[Machine Theory of Mind](https://proceedings.mlr.press/v80/rabinowitz18a.html)**: Rabinowitz et al. introduce ToMnet, a meta-learned model for predicting agents’ behavior from observed trajectories. Experiments model random, algorithmic, and deep-RL agents in single-agent gridworld POMDPs, including false-belief tasks (ICML, 2018; [extended version](https://arxiv.org/abs/1802.07740v2)).
 
 - **[Modeling Others using Oneself in Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v80/raileanu18a.html)**: Raileanu et al. introduce Self Other-Modeling, which uses an agent’s own policy to infer another agent’s hidden goal from observed actions. Evaluation covers three cooperative and competitive tasks (ICML, 2018).
 
