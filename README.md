@@ -714,6 +714,8 @@
 
 ### Multi-agent reinforcement learning
 
+- **[HLSMAC: A New StarCraft Multi-Agent Challenge for High-Level Strategic Decision-Making](https://www.ifaamas.org/Proceedings/aamas2026/pdfs/ELYZ1330.pdf)**: Hong et al. introduce twelve cooperative StarCraft II scenarios with expanded unit abilities, dynamic spawning, scripted opponent responses, and objectives including structure destruction and timed survival. Interfaces support MARL and LLM-based agents (AAMAS, 2026).
+
 - **[Malthusian Reinforcement Learning](https://www.ifaamas.org/Proceedings/aamas2019/pdfs/p1099.pdf)**: Leibo et al. adapt species distributions across simulated islands according to reinforcement-learning returns, varying local population sizes while preserving the total population. Experiments examine exploration and specialist mutualism in partially observed resource environments (AAMAS, 2019).
 
 - **[LLM-Assisted Semantically Diverse Teammate Generation for Efficient Multi-agent Coordination](https://proceedings.mlr.press/v267/li25dq.html)**: Lihe Li, Lei Yuan, Pengsen Liu, Tao Jiang, and Yang Yu introduce SemDiv, which generates natural-language coordination behaviors and converts them into reward functions for training teammate policies. Language-based reasoning selects specialized coordination policies. Evaluation uses four MARL environments, each with five unseen representative teammates (ICML, 2025).
