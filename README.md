@@ -1126,6 +1126,8 @@
 
 ### Evaluation and failure analysis
 
+- **[DecArena: Evaluating Large-Scale Decentralized Multi-Agent Collaboration](https://arxiv.org/abs/2611.15521)**: Jiali Cheng, Oleg Rokhlenko, Joo-Kyung Kim, Hadi Amiri, and Xingzhi Guo evaluate discovery and composition of remotely owned tools when agents observe local resources and communicate with graph neighbors. Synthetic deterministic tools support exact verification across network topologies and scales. The benchmark does not establish privacy guarantees or realistic API-failure robustness (2026 preprint).
+
 - **[WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2611.12856)**: Jiang et al. introduce 145 tasks across eight professional domains with interdependent deliverables, hidden verification, and recorded model-directed delegation. A subset evaluates authored workflows transferred to fixed worker models. Transferred instructions also contain task knowledge, limiting attribution to organizational structure alone (2026 preprint).
 
 - **[MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks](https://arxiv.org/abs/2611.01728)**: Chen et al. compose dependency and shared-resource structures into 48 executable business and software tasks without prescribing agent roles. Automated checks assess completed goals, consistency across dependent results, and preservation requirements. Supplementary validation uses revised packages, while the main agent experiments use the original packages (2026 preprint; revised November 2026).
@@ -1503,6 +1505,8 @@
 - **[Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm](https://crowdsourcing-class.org/readings/downloads/ml/EM.pdf)**: Dawid and Skene estimate observer-specific errors without known true labels, providing a statistical model for aggregating fallible judgments (1979).
 
 ### Robotics, swarms, and collective control
+
+- **[CoCoBench: A Cooperative Coordination Benchmark for Embodied Multi-Agent Task Planning](https://arxiv.org/abs/2608.28266)**: Chen et al. introduce 897 simulated household instances with separate scores for task allocation, sequential ordering, mutual exclusion, and handoff coordination. Evaluation uses fixed high-level skills and privileged reference plans. Reference optimality is limited to the allocation setting’s skill abstraction (2026 preprint).
 
 - **[DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation](https://arxiv.org/abs/2611.32683)**: Wu et al. introduce 350 tasks for homogeneous teams and 150 for heterogeneous teams in a shared physics simulation, covering parallel workloads and physical dependencies between mobile robots. Evaluation measures team outcomes and handoff success, with diagnostics starting from verified pre-handoff states (2026 preprint).
 
