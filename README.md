@@ -604,6 +604,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[Formalization, Transparency, and Collusion in Open-Source Game Theory](https://arxiv.org/abs/2611.33193)**: Duclaux et al. formalize resource-bounded program reasoning in Lean 4 and extend program equilibrium to partial information about opponents. Their Prisoner’s Dilemma analysis uses finite program libraries and explicitly tracks unresolved proof-budget cases (2026 preprint).
+
 - **[A Bayesian Truth Serum for Subjective Data](https://nel.mit.edu/wp-content/uploads/2016/10/bts.pdf)**: Dražen Prelec introduces Bayesian Truth Serum, scoring subjective answers and predictions of others’ answers without an external answer key. Truthful reporting is a Bayesian Nash equilibrium under large-population and common-prior information assumptions (Science, 2004; adjacent elicitation foundation).
 
 - **[A New Solution to the Random Assignment Problem](https://kylewoodward.com/blog-data/pdfs/references/bogomolnaia%2Bmoulin-journal-of-economic-theory-2001A.pdf)**: Anna Bogomolnaia and Hervé Moulin introduce probabilistic serial for assigning one object per agent without payments under strict preferences. The mechanism is ordinally efficient and envy-free; it is not generally strategyproof (Journal of Economic Theory, 2001).
@@ -1307,6 +1309,8 @@
 - **[Capable language models can outgrow the benefits of collaboration](https://doi.org/10.1038/s42256-026-01268-y)**: Kim et al. compare single-agent and multi-agent architectures under controlled prompts, tools, and compute budgets across six benchmarks. They examine when coordination improves performance or adds overhead (Nature Machine Intelligence, 2026; [preprint](https://arxiv.org/abs/2512.08296)).
 
 ### Safety, security, and verification
+
+- **[PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence](https://arxiv.org/abs/2611.34215)**: Luo et al. train peer-verifying agents with rewards conditioned on externally checked evidence and separate credit for task-solving turns. Evaluation uses paired agents in a repeated verification game with constrained communication (2026 preprint).
 
 - **[The Sybil Attack](https://www.microsoft.com/en-us/research/wp-content/uploads/2002/01/IPTPS2002.pdf)**: John R. Douceur analyzes how one faulty entity can present multiple identities and undermine distributed redundancy. His model establishes limits on validating distinct participants without a trusted identification authority, subject to explicit resource and coordination assumptions (IPTPS, 2002; adjacent distributed-trust foundation).
 
