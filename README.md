@@ -1422,6 +1422,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[The Increasing Dominance of Teams in Production of Knowledge](https://www.kellogg.northwestern.edu/faculty/jones-ben/htm/Teams.ScienceExpress.pdf)**: Stefan Wuchty, Benjamin F. Jones, and Brian Uzzi analyze historical authorship, inventorship, and citation records across papers and patents. They document increasing teamwork and its association with citation impact. The observational results do not establish causal benefits from larger teams or transfer to AI systems (Science, 2007).
+
 - **[How intermittent breaks in interaction improve collective intelligence](https://pmc.ncbi.nlm.nih.gov/articles/PMC6126746/)**: Ethan Bernstein, Jesse Shore, and David Lazer compare constant, intermittent, and absent peer-solution exposure in human three-person traveling-salesperson tasks. The experiment examines how timing of solution sharing affects average and best-solution performance. Transfer to AI teams is unverified (PNAS, 2018).
 
 - **[An Experimental Study of the Coloring Problem on Human Subject Networks](https://www.cis.upenn.edu/~mkearns/papers/ScienceFinal.pdf)**: Michael Kearns, Siddharth Suri, and Nick Montfort study human distributed graph coloring while varying network topology and local versus global information. Participants control individual vertices in 38-node networks. Results concern this laboratory coordination task; transfer to AI teams is unverified (Science, 2006).
