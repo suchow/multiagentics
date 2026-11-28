@@ -545,6 +545,8 @@
 
 ### Distributed systems and consensus
 
+- **[The Drinking Philosophers Problem](https://www.cs.utexas.edu/~misra/scannedPdf.dir/DrinkingPhil.pdf)**: K. Mani Chandy and Jayadev Misra develop distributed fair conflict resolution through acyclic precedence and resource transfers. Their finite-graph model permits processes to request different subsets of shared resources across executions and assumes finite resource-use periods (ACM Transactions on Programming Languages and Systems, 1984).
+
 - **[Consensus on Transaction Commit](https://lamport.azurewebsites.net/video/consensus-on-transaction-commit.pdf)**: Jim Gray and Leslie Lamport derive Paxos Commit by applying consensus to each transaction participant’s commit-or-abort decision. They compare it with Two-Phase Commit, including coordinator failures, message costs, and conditional progress under benign failures and stable storage (ACM Transactions on Database Systems, 2006; linked author version corrected in 2017).
 
 - **[Wait-Free Synchronization](https://cs.brown.edu/people/mph/Herlihy91/p124-herlihy.pdf)**: Maurice Herlihy classifies concurrent objects by their ability to solve consensus and establishes impossibility and universality results for wait-free implementations. Completion requires finitely many local steps regardless of other processes’ execution speeds (ACM Transactions on Programming Languages and Systems, 1991).
