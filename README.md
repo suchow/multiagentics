@@ -592,6 +592,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[Action-Graph Games](https://www.cs.ubc.ca/~jiang/papers/AGG.pdf)**: Albert Xin Jiang, Kevin Leyton-Brown, and Navin A. R. Bhat develop a representation of simultaneous-action games that exploits context-specific independence, anonymity, and additive payoff structure. Their expected-utility algorithm runs in polynomial time in representation size. Compactness depends on game structure (Games and Economic Behavior, 2011).
+
 - **[Marginal Contribution Nets: A Compact Representation Scheme for Coalitional Games](https://ai.stanford.edu/~shoham/www%20papers/IeongShohamEC05.pdf)**: Samuel Ieong and Yoav Shoham introduce a rule-based representation of transferable-utility coalitional games. Shapley-value computation is linear in representation size; their core algorithms have exponential dependence on the representation graph’s treewidth. Some games require exponential representation space (ACM EC, 2005).
 
 - **[Non-Bayesian social learning](https://pooyamolavi.com/non_Bayesian_GEB.pdf)**: Ali Jadbabaie, Pooya Molavi, Alvaro Sandroni, and Alireza Tahbaz-Salehi combine Bayesian updates from ongoing private signals with weighted averaging of neighbors’ beliefs. Their learning result assumes strong network connectivity, positive self-reliance, some positive prior probability on the truth, and collective identifiability within the specified signal model (Games and Economic Behavior, 2012).
