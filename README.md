@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[Cooperative Multi-Agent Learning: The State of the Art](https://link.springer.com/article/10.1007/s10458-005-2631-2)**: Liviu Panait and Sean Luke survey cooperative learning across reinforcement learning, evolutionary computation, game theory, and robotics. They distinguish single-learner team optimization from concurrent learning and examine communication, task decomposition, scalability, and adaptive dynamics (Autonomous Agents and Multi-Agent Systems, 2005; publisher abstract).
+
 - **[Communication Complexity](https://www.cambridge.org/core/books/communication-complexity/427E022FCBAC3FB5CEE4D39008D1E118)**: Eyal Kushilevitz and Noam Nisan survey mathematical models of the communication required for distributed computation, including two-party protocols, randomization, and multiparty models. Applications include computer networks, circuits, and data structures (Cambridge University Press, 1997; publisher description and contents).
 
 - **[Culture and the Evolutionary Process](https://press.uchicago.edu/ucp/books/book/chicago/C/bo5970597.html)**: Robert Boyd and Peter J. Richerson develop mathematical models of cultural transmission, including guided variation, biased copying, conformity, and the evolution of cooperation. This is human cultural-evolution theory; transfer to AI teams is unverified (University of Chicago Press, 1985).
@@ -1299,6 +1301,8 @@
 - **[PEAR: Planner-Executor Agent Robustness Benchmark](https://aclanthology.org/2026.findings-eacl.237/)**: Dong et al. evaluate clean-task performance and adversarial robustness in planner–executor systems, comparing component capabilities, memory placement, and attack targets across tested configurations (Findings of EACL, 2026).
 
 ### Social simulation and negotiation
+
+- **[Designing the Market Game for a Trading Agent Competition](https://strategicreasoning.org/wp-content/uploads/2010/03/tacic-final.pdf)**: Wellman et al. describe the original Trading Agent Competition’s travel-shopping game, auction server, and competition design. Eight agents assemble client itineraries by trading interdependent flights, hotel rooms, and entertainment tickets under different market rules (IEEE Internet Computing, 2001).
 
 - **[ThreadBench: Benchmarking Realism in Agentic Simulation of Real-world Discussions](https://arxiv.org/abs/2606.14715v2)**: Yu et al. introduce 9,817 Reddit discussion threads and twelve metrics spanning uniformity, expression, tone, and interaction. Evaluation compares generated and real metric distributions. Statistical non-rejection does not establish distributional equivalence or general simulation realism (2026 preprint, revised October 2026).
 
