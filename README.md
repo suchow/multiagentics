@@ -1280,6 +1280,8 @@
 
 ### Safety, security, and verification
 
+- **[The EigenTrust Algorithm for Reputation Management in P2P Networks](https://archives.iw3c2.org/www2003/cdrom/papers/refereed/p446/p446-kamvar/index.html)**: Sepandar D. Kamvar, Mario T. Schlosser, and Hector Garcia-Molina aggregate local transaction ratings into global reputation scores through distributed power iteration. Simulated file-sharing evaluations test malicious-peer behaviors. The practical algorithm relies on designated pre-trusted peers outside malicious collectives (WWW, 2003; adjacent distributed-reputation foundation).
+
 - **[Opacity Is Not Privacy: Information-Constrained Latent Communication for Multi-Agent LLM Systems](https://aclanthology.org/2026.emnlp-main.2186/)**: Gong et al. study private-information recovery from transmitted latent messages and multi-round transcripts. Their ICLC method trains communication bottlenecks, leakage regularizers, and exposure gates around frozen model backbones. Evaluation uses attribute inference, private-context membership inference, and secret reconstruction (EMNLP, 2026).
 
 - **[WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security in Human-Centered Agent Networks](https://aclanthology.org/2026.findings-emnlp.1424/)**: Wang et al. evaluate collaboration across simulated personal workspaces using 124 base tasks and matched benign and attack scenarios. WeClawArena separates task utility from LLM-judged attack success and records messages, tool operations, approvals, and final workspace states (Findings of EMNLP, 2026).
