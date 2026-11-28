@@ -1110,6 +1110,8 @@
 
 ### Debate, reasoning, and aggregation
 
+- **[Auditing Multi-Agent LLM Reasoning Trees Outperforms Majority Vote and LLM-as-Judge](https://aclanthology.org/2026.emnlp-main.2642/)**: Yang et al. organize agent traces into reasoning trees and compare branch-level evidence at disagreements. Evaluation replaces final aggregation across four frameworks on GSM8K, MATH, AMC, and MMLU. Recovery depends on distinguishable candidate paths, including a correct minority answer (EMNLP, 2026).
+
 - **[Can LLMs Really Judge? A Progressive Argumentation-Mining Framework for Distinguishing Understanding from Aggregation](https://aclanthology.org/2026.findings-acl.1473/)**: Wang et al. use external-judge selection to retain one rationale per answer during multi-agent debate. They evaluate answer selection across rounds, with controls for reference quality, judge choice, and agent count on mathematics and selected MMLU tasks (Findings of ACL, 2026).
 
 - **[An abstract framework for argumentation with structured arguments](https://webspace.science.uu.nl/~prakk101/pubs/aspicAF.pdf)**: Henry Prakken defines arguments built from strict and defeasible inference rules, with attacks on premises, conclusions, and inferences. Preferences contribute to the defeat relation. The author provides a [correction to Definition 6.8](https://webspace.science.uu.nl/~prakk101/corr.html), which affects some formal results (Argument & Computation, 2010).
