@@ -545,6 +545,8 @@
 
 ### Distributed systems and consensus
 
+- **[The Small-World Phenomenon: An Algorithmic Perspective](https://www.cs.cornell.edu/home/kleinber/swn.d/swn.html)**: Jon Kleinberg analyzes decentralized routing in two-dimensional grid networks with distance-dependent long-range links. He characterizes how link distribution affects navigation using local information, including efficient greedy routing with inverse-square link probabilities. This is an adjacent distributed-search foundation within the specified random-network model (STOC, 2000).
+
 - **[Timestamps in Message-Passing Systems That Preserve the Partial Ordering](https://www.cs.uky.edu/~manivann/cs570/Fidge.pdf)**: Colin J. Fidge develops vector timestamps for representing causal event order and concurrency in synchronous and asynchronous message-passing programs. The algorithms attach clock arrays to recorded events and messages, assuming interprocess communication occurs through messages (Australian Computer Science Communications, 1988).
 
 - **[Dual Averaging for Distributed Optimization: Convergence Analysis and Network Scaling](https://alekhagarwal.net/dist_notes_ieee.pdf)**: John C. Duchi, Alekh Agarwal, and Martin J. Wainwright develop distributed dual averaging for locally known convex objectives through neighbor exchanges of accumulated subgradients and proximal parameter updates. Their convergence analysis separates optimization error from network effects under bounded-subgradient and mixing assumptions (IEEE Transactions on Automatic Control, 2012; adjacent optimization foundation).
