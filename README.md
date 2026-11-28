@@ -598,6 +598,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[The Unreasonable Fairness of Maximum Nash Welfare](https://www.cs.toronto.edu/~nisarg/papers/mnw.pdf)**: Ioannis Caragiannis, David Kurokawa, Hervé Moulin, Ariel D. Procaccia, Nisarg Shah, and Junxing Wang prove that maximum-Nash-welfare allocation of indivisible goods with nonnegative additive valuations combines Pareto optimality with envy-freeness up to one good. Exact optimization is computationally hard (EC, 2016; expanded ACM Transactions on Economics and Computation version, 2019).
+
 - **[Action-Graph Games](https://www.cs.ubc.ca/~jiang/papers/AGG.pdf)**: Albert Xin Jiang, Kevin Leyton-Brown, and Navin A. R. Bhat develop a representation of simultaneous-action games that exploits context-specific independence, anonymity, and additive payoff structure. Their expected-utility algorithm runs in polynomial time in representation size. Compactness depends on game structure (Games and Economic Behavior, 2011).
 
 - **[Marginal Contribution Nets: A Compact Representation Scheme for Coalitional Games](https://ai.stanford.edu/~shoham/www%20papers/IeongShohamEC05.pdf)**: Samuel Ieong and Yoav Shoham introduce a rule-based representation of transferable-utility coalitional games. Shapley-value computation is linear in representation size; their core algorithms have exponential dependence on the representation graph’s treewidth. Some games require exponential representation space (ACM EC, 2005).
