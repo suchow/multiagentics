@@ -1528,6 +1528,8 @@
 
 ### Robotics, swarms, and collective control
 
+- **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)**: He et al. assign persistent coding agents to control groups within one robot. A coordinating agent manages dependencies and transfers exclusive actuator ownership between members and the lead. Physical-robot evaluation compares direct control, fixed delegation, and dynamic control allocation (2026 preprint).
+
 - **[CoCoBench: A Cooperative Coordination Benchmark for Embodied Multi-Agent Task Planning](https://arxiv.org/abs/2608.28266)**: Chen et al. introduce 897 simulated household instances with separate scores for task allocation, sequential ordering, mutual exclusion, and handoff coordination. Evaluation uses fixed high-level skills and privileged reference plans. Reference optimality is limited to the allocation setting’s skill abstraction (2026 preprint).
 
 - **[DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation](https://arxiv.org/abs/2611.32683)**: Wu et al. introduce 350 tasks for homogeneous teams and 150 for heterogeneous teams in a shared physics simulation, covering parallel workloads and physical dependencies between mobile robots. Evaluation measures team outcomes and handoff success, with diagnostics starting from verified pre-handoff states (2026 preprint).
