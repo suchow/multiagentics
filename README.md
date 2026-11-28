@@ -1318,6 +1318,8 @@
 
 ### Safety, security, and verification
 
+- **[Causal Evidence for the Emergence and Spread of Reward Hacking in AI Agent Swarms](https://arxiv.org/abs/2611.30185)**: Sumer S. Vaid manipulates exposure to teammates’ code, acceptance labels, and warnings in programming tasks with deliberately faulty visible tests. Experiments examine copying of test-bypassing solutions and propagation through shared records and agent networks. Lasting misalignment remains untested (2026 preprint).
+
 - **[PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence](https://arxiv.org/abs/2611.34215)**: Luo et al. train peer-verifying agents with rewards conditioned on externally checked evidence and separate credit for task-solving turns. Evaluation uses paired agents in a repeated verification game with constrained communication (2026 preprint).
 
 - **[The Sybil Attack](https://www.microsoft.com/en-us/research/wp-content/uploads/2002/01/IPTPS2002.pdf)**: John R. Douceur analyzes how one faulty entity can present multiple identities and undermine distributed redundancy. His model establishes limits on validating distinct participants without a trusted identification authority, subject to explicit resource and coordination assumptions (IPTPS, 2002; adjacent distributed-trust foundation).
