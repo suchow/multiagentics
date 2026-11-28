@@ -736,6 +736,8 @@
 
 ### Multi-agent reinforcement learning
 
+- **[Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models](https://arxiv.org/abs/2611.31821)**: He et al. study supervised fine-tuning and reinforcement learning from rule-derived outcomes in hidden-role team games. They compare single-seat, whole-team, and self-play training, with evaluation on held-out games and an unseen opponent (2026 preprint).
+
 - **[HLSMAC: A New StarCraft Multi-Agent Challenge for High-Level Strategic Decision-Making](https://www.ifaamas.org/Proceedings/aamas2026/pdfs/ELYZ1330.pdf)**: Hong et al. introduce twelve cooperative StarCraft II scenarios with expanded unit abilities, dynamic spawning, scripted opponent responses, and objectives including structure destruction and timed survival. Interfaces support MARL and LLM-based agents (AAMAS, 2026).
 
 - **[Malthusian Reinforcement Learning](https://www.ifaamas.org/Proceedings/aamas2019/pdfs/p1099.pdf)**: Leibo et al. adapt species distributions across simulated islands according to reinforcement-learning returns, varying local population sizes while preserving the total population. Experiments examine exploration and specialist mutualism in partially observed resource environments (AAMAS, 2019).
