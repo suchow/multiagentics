@@ -604,6 +604,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[A Bayesian Truth Serum for Subjective Data](https://nel.mit.edu/wp-content/uploads/2016/10/bts.pdf)**: Dražen Prelec introduces Bayesian Truth Serum, scoring subjective answers and predictions of others’ answers without an external answer key. Truthful reporting is a Bayesian Nash equilibrium under large-population and common-prior information assumptions (Science, 2004; adjacent elicitation foundation).
+
 - **[A New Solution to the Random Assignment Problem](https://kylewoodward.com/blog-data/pdfs/references/bogomolnaia%2Bmoulin-journal-of-economic-theory-2001A.pdf)**: Anna Bogomolnaia and Hervé Moulin introduce probabilistic serial for assigning one object per agent without payments under strict preferences. The mechanism is ordinally efficient and envy-free; it is not generally strategyproof (Journal of Economic Theory, 2001).
 
 - **[The Unreasonable Fairness of Maximum Nash Welfare](https://www.cs.toronto.edu/~nisarg/papers/mnw.pdf)**: Ioannis Caragiannis, David Kurokawa, Hervé Moulin, Ariel D. Procaccia, Nisarg Shah, and Junxing Wang prove that maximum-Nash-welfare allocation of indivisible goods with nonnegative additive valuations combines Pareto optimality with envy-freeness up to one good. Exact optimization is computationally hard (EC, 2016; expanded ACM Transactions on Economics and Computation version, 2019).
