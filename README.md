@@ -545,6 +545,8 @@
 
 ### Distributed systems and consensus
 
+- **[Timestamps in Message-Passing Systems That Preserve the Partial Ordering](https://www.cs.uky.edu/~manivann/cs570/Fidge.pdf)**: Colin J. Fidge develops vector timestamps for representing causal event order and concurrency in synchronous and asynchronous message-passing programs. The algorithms attach clock arrays to recorded events and messages, assuming interprocess communication occurs through messages (Australian Computer Science Communications, 1988).
+
 - **[Dual Averaging for Distributed Optimization: Convergence Analysis and Network Scaling](https://alekhagarwal.net/dist_notes_ieee.pdf)**: John C. Duchi, Alekh Agarwal, and Martin J. Wainwright develop distributed dual averaging for locally known convex objectives through neighbor exchanges of accumulated subgradients and proximal parameter updates. Their convergence analysis separates optimization error from network effects under bounded-subgradient and mixing assumptions (IEEE Transactions on Automatic Control, 2012; adjacent optimization foundation).
 
 - **[Communication-Efficient Learning of Deep Networks from Decentralized Data](https://proceedings.mlr.press/v54/mcmahan17a.html)**: H. Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, and Blaise Agüera y Arcas introduce FederatedAveraging, combining client-local stochastic-gradient updates with server-side model averaging while training data remain on clients. Experiments examine communication costs and unbalanced, non-IID data under synchronous rounds with fixed client datasets (AISTATS, 2017; adjacent collective-learning foundation).
