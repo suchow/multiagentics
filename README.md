@@ -1308,6 +1308,8 @@
 
 ### Social simulation and negotiation
 
+- **[Agent Bazaar: Enabling Economic Alignment in Multi-Agent Marketplaces](https://arxiv.org/abs/2605.17698)**: Seth Karten, Cameron Crow, and Chi Jin introduce simulated firm-price competition and consumer trading with coordinated fraudulent seller identities. They evaluate market outcomes, protective agent configurations, and reinforcement-learning interventions in these two settings. Training uses fixed-model opponents (2026 preprint).
+
 - **[Designing the Market Game for a Trading Agent Competition](https://strategicreasoning.org/wp-content/uploads/2010/03/tacic-final.pdf)**: Wellman et al. describe the original Trading Agent Competition’s travel-shopping game, auction server, and competition design. Eight agents assemble client itineraries by trading interdependent flights, hotel rooms, and entertainment tickets under different market rules (IEEE Internet Computing, 2001).
 
 - **[ThreadBench: Benchmarking Realism in Agentic Simulation of Real-world Discussions](https://arxiv.org/abs/2606.14715v2)**: Yu et al. introduce 9,817 Reddit discussion threads and twelve metrics spanning uniformity, expression, tone, and interaction. Evaluation compares generated and real metric distributions. Statistical non-rejection does not establish distributional equivalence or general simulation realism (2026 preprint, revised October 2026).
