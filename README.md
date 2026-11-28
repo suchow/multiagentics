@@ -1422,6 +1422,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Distributed Creativity: How Collective Creations Emerge From Collaboration](https://dantao.weebly.com/uploads/8/5/4/9/8549343/distributed_creativity-how_collective_creations_emerge_from_collaboration.pdf)**: R. Keith Sawyer and Stacy DeZutter use interaction analysis of five collaboratively developed performances by one theater group to examine distributed creativity. Their qualitative account traces how successive contributions and reinterpretations produce shared narrative elements. Transfer to AI teams is unverified (Psychology of Aesthetics, Creativity, and the Arts, 2009).
+
 - **[The Increasing Dominance of Teams in Production of Knowledge](https://www.kellogg.northwestern.edu/faculty/jones-ben/htm/Teams.ScienceExpress.pdf)**: Stefan Wuchty, Benjamin F. Jones, and Brian Uzzi analyze historical authorship, inventorship, and citation records across papers and patents. They document increasing teamwork and its association with citation impact. The observational results do not establish causal benefits from larger teams or transfer to AI systems (Science, 2007).
 
 - **[How intermittent breaks in interaction improve collective intelligence](https://pmc.ncbi.nlm.nih.gov/articles/PMC6126746/)**: Ethan Bernstein, Jesse Shore, and David Lazer compare constant, intermittent, and absent peer-solution exposure in human three-person traveling-salesperson tasks. The experiment examines how timing of solution sharing affects average and best-solution performance. Transfer to AI teams is unverified (PNAS, 2018).
