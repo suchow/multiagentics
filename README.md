@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[Distributed Artificial Intelligence, Volume II](https://api.pageplace.de/preview/DT0400.9781483294810_A23889093/preview-9781483294810_A23889093.pdf)**: Edited by Les Gasser and Michael N. Huhns, this collection presents nineteen early distributed-AI papers on agent societies, negotiation, cooperative planning, architectures, and applications. Topics include organizational knowledge and heterogeneous problem solving (Pitman/Morgan Kaufmann, 1989; publisher preview).
+
 - **[Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers](https://web.stanford.edu/~boyd/papers/admm_distr_stats.html)**: Boyd et al. review ADMM, which coordinates local optimization subproblems through augmented-Lagrangian and dual updates. They develop consensus, sharing, and distributed model-fitting formulations. Basic convergence guarantees require convexity and a saddle point; nonconvex applications are heuristic (Foundations and Trends in Machine Learning, 2011; adjacent optimization foundation).
 
 - **[Cooperative Multi-Agent Learning: The State of the Art](https://link.springer.com/article/10.1007/s10458-005-2631-2)**: Liviu Panait and Sean Luke survey cooperative learning across reinforcement learning, evolutionary computation, game theory, and robotics. They distinguish single-learner team optimization from concurrent learning and examine communication, task decomposition, scalability, and adaptive dynamics (Autonomous Agents and Multi-Agent Systems, 2005; publisher abstract).
