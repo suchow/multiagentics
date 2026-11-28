@@ -1142,6 +1142,8 @@
 
 ### Evaluation and failure analysis
 
+- **[Scaling Collaborative Effort with Agents](https://aclanthology.org/2026.findings-acl.595/)**: Shen et al. propose trajectory metrics for utility, refinement gain, and utility loss under simulated disengagement. They demonstrate them in Collaborative-Gym travel planning with an LLM user. Interaction rounds proxy human effort; validation with human participants remains future work (Findings of ACL, 2026).
+
 - **[DecArena: Evaluating Large-Scale Decentralized Multi-Agent Collaboration](https://arxiv.org/abs/2611.15521)**: Jiali Cheng, Oleg Rokhlenko, Joo-Kyung Kim, Hadi Amiri, and Xingzhi Guo evaluate discovery and composition of remotely owned tools when agents observe local resources and communicate with graph neighbors. Synthetic deterministic tools support exact verification across network topologies and scales. The benchmark does not establish privacy guarantees or realistic API-failure robustness (2026 preprint).
 
 - **[WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2611.12856)**: Jiang et al. introduce 145 tasks across eight professional domains with interdependent deliverables, hidden verification, and recorded model-directed delegation. A subset evaluates authored workflows transferred to fixed worker models. Transferred instructions also contain task knowledge, limiting attribution to organizational structure alone (2026 preprint).
