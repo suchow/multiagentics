@@ -934,6 +934,8 @@
 
 ### Communication and emergent language
 
+- **[Games That Agents Play: A Formal Framework for Dialogues between Autonomous Agents](https://link.springer.com/article/10.1023/A:1015586128739)**: Peter McBurney and Simon Parsons develop a logic-based framework for combining dialogue games, embedding subdialogues, and negotiating dialogue control. A used-car negotiation illustrates the formalism, assuming logical representations and agreed participation (Journal of Logic, Language and Information, 2002; [earlier author manuscript](https://www.sci.brooklyn.cuny.edu/~parsons/publications/journals/jolli.pdf)).
+
 - **[Learning Efficient Multi-agent Communication: An Information Bottleneck Approach](https://proceedings.mlr.press/v119/wang20i.html)**: Wang et al. introduce IMAC, combining an information-bottleneck objective for compact messages with a learned communication scheduler. Evaluation varies agent counts and bandwidth in cooperative and competitive multi-agent tasks (ICML, 2020).
 
 - **[Emergent Communication at Scale](https://github.com/google-deepmind/emergent_communication_at_scale)**: Chaabouni et al. study neural-agent communication across dataset size, task complexity, and population size. They release referential-game experiments using image-derived representations and measure transmission of learned protocols to new listeners (ICLR, 2022).
