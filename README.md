@@ -1126,6 +1126,8 @@
 
 ### Evaluation and failure analysis
 
+- **[WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2611.12856)**: Jiang et al. introduce 145 tasks across eight professional domains with interdependent deliverables, hidden verification, and recorded model-directed delegation. A subset evaluates authored workflows transferred to fixed worker models. Transferred instructions also contain task knowledge, limiting attribution to organizational structure alone (2026 preprint).
+
 - **[MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks](https://arxiv.org/abs/2611.01728)**: Chen et al. compose dependency and shared-resource structures into 48 executable business and software tasks without prescribing agent roles. Automated checks assess completed goals, consistency across dependent results, and preservation requirements. Supplementary validation uses revised packages, while the main agent experiments use the original packages (2026 preprint; revised November 2026).
 
 - **[Towards a Standardised Performance Evaluation Protocol for Cooperative MARL](https://proceedings.neurips.cc/paper_files/paper/2022/hash/249f73e01f0a2bb6c8d971b565f159a7-Abstract-Conference.html)**: Rihab Gorsane, Omayma Mahjoub, Ruan John de Kock, Roland Dubb, Siddarth Singh, and Arnu Pretorius analyze evaluation practices in 75 deep cooperative MARL papers from 2016–2022. They propose standards for baseline comparisons, uncertainty estimates, task aggregation, environment use, and reporting. The manually annotated sample is non-exhaustive, and the protocol concerns cooperative shared-reward settings (NeurIPS, 2022).
@@ -1501,6 +1503,8 @@
 - **[Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm](https://crowdsourcing-class.org/readings/downloads/ml/EM.pdf)**: Dawid and Skene estimate observer-specific errors without known true labels, providing a statistical model for aggregating fallible judgments (1979).
 
 ### Robotics, swarms, and collective control
+
+- **[DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation](https://arxiv.org/abs/2611.32683)**: Wu et al. introduce 350 tasks for homogeneous teams and 150 for heterogeneous teams in a shared physics simulation, covering parallel workloads and physical dependencies between mobile robots. Evaluation measures team outcomes and handoff success, with diagnostics starting from verified pre-handoff states (2026 preprint).
 
 - **[Flocking for Multi-Agent Dynamic Systems: Algorithms and Theory](https://hal.elte.hu/~vicsek/downloads/papers/flocking_tac06-engineering.pdf)**: Reza Olfati-Saber combines collective potentials, velocity alignment, and virtual agents in distributed flocking algorithms. Analysis concerns specified particle dynamics and initial conditions. Simulations demonstrate free-space flocking and obstacle maneuvers in two and three dimensions (IEEE Transactions on Automatic Control, 2006).
 
