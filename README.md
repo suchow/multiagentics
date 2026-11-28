@@ -1354,6 +1354,8 @@
 
 ### Social simulation and negotiation
 
+- **[Reproducible Social Structure Emerges From Free-Form Interaction Among LLM Agents](https://arxiv.org/abs/2611.31543)**: Alisch et al. repeat a goal-free simulation of fifty persona-conditioned agents across ten worlds to study network stability and recurring interactions. Persona and memory transplants test their effects on measured behavior. Results depend on model and persona configuration; human-social validity is unestablished (2026 preprint).
+
 - **[Agent Bazaar: Enabling Economic Alignment in Multi-Agent Marketplaces](https://arxiv.org/abs/2605.17698)**: Seth Karten, Cameron Crow, and Chi Jin introduce simulated firm-price competition and consumer trading with coordinated fraudulent seller identities. They evaluate market outcomes, protective agent configurations, and reinforcement-learning interventions in these two settings. Training uses fixed-model opponents (2026 preprint).
 
 - **[Designing the Market Game for a Trading Agent Competition](https://strategicreasoning.org/wp-content/uploads/2010/03/tacic-final.pdf)**: Wellman et al. describe the original Trading Agent Competition’s travel-shopping game, auction server, and competition design. Eight agents assemble client itineraries by trading interdependent flights, hotel rooms, and entertainment tickets under different market rules (IEEE Internet Computing, 2001).
