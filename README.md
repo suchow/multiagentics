@@ -1272,6 +1272,8 @@
 
 ### Safety, security, and verification
 
+- **[Opacity Is Not Privacy: Information-Constrained Latent Communication for Multi-Agent LLM Systems](https://aclanthology.org/2026.emnlp-main.2186/)**: Gong et al. study private-information recovery from transmitted latent messages and multi-round transcripts. Their ICLC method trains communication bottlenecks, leakage regularizers, and exposure gates around frozen model backbones. Evaluation uses attribute inference, private-context membership inference, and secret reconstruction (EMNLP, 2026).
+
 - **[WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security in Human-Centered Agent Networks](https://aclanthology.org/2026.findings-emnlp.1424/)**: Wang et al. evaluate collaboration across simulated personal workspaces using 124 base tasks and matched benign and attack scenarios. WeClawArena separates task utility from LLM-judged attack success and records messages, tool operations, approvals, and final workspace states (Findings of EMNLP, 2026).
 
 - **[GUARDIAN: Safeguarding LLM Multi-Agent Collaborations with Temporal Graph Modeling](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0bc795afae289ed465a65a3b4b1f4eb7-Abstract-Conference.html)**: Zhou, Wang, and Yang model agent responses and communication as temporal graphs and detect anomalies through graph reconstruction. Evaluation examines hallucination propagation and injected agent or message errors on MMLU, MATH, FEVER, and Biographies (NeurIPS, 2025).
