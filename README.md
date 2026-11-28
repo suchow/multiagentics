@@ -1422,6 +1422,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[How intermittent breaks in interaction improve collective intelligence](https://pmc.ncbi.nlm.nih.gov/articles/PMC6126746/)**: Ethan Bernstein, Jesse Shore, and David Lazer compare constant, intermittent, and absent peer-solution exposure in human three-person traveling-salesperson tasks. The experiment examines how timing of solution sharing affects average and best-solution performance. Transfer to AI teams is unverified (PNAS, 2018).
+
 - **[An Experimental Study of the Coloring Problem on Human Subject Networks](https://www.cis.upenn.edu/~mkearns/papers/ScienceFinal.pdf)**: Michael Kearns, Siddharth Suri, and Nick Montfort study human distributed graph coloring while varying network topology and local versus global information. Participants control individual vertices in 38-node networks. Results concern this laboratory coordination task; transfer to AI teams is unverified (Science, 2006).
 
 - **[Team Diagnostic Survey: Development of an Instrument](https://journals.sagepub.com/doi/10.1177/0021886305281984)**: Ruth Wageman, J. Richard Hackman, and Erin Lehman develop a survey of human work-team structure, support, leadership, work processes, and members’ reactions. They report psychometric analyses using responses from 2,474 members of 321 organizational teams. Validity for AI teams is unverified (The Journal of Applied Behavioral Science, 2005; publisher abstract).
