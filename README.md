@@ -606,6 +606,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[A Class of Games Possessing Pure-Strategy Nash Equilibria](https://link.springer.com/article/10.1007/BF01737559)**: Robert W. Rosenthal proves pure-strategy equilibrium existence for finite games in which players select subsets of shared resources. Costs add across selected resources, with each resource’s cost determined by its number of users and identical for all players (International Journal of Game Theory, 1973; [paper](https://ranger.uta.edu/~weems/NOTES6319/PAPERSONE/rosenthal1973.pdf)).
+
 - **[Formalization, Transparency, and Collusion in Open-Source Game Theory](https://arxiv.org/abs/2611.33193)**: Duclaux et al. formalize resource-bounded program reasoning in Lean 4 and extend program equilibrium to partial information about opponents. Their Prisoner’s Dilemma analysis uses finite program libraries and explicitly tracks unresolved proof-budget cases (2026 preprint).
 
 - **[A Bayesian Truth Serum for Subjective Data](https://nel.mit.edu/wp-content/uploads/2016/10/bts.pdf)**: Dražen Prelec introduces Bayesian Truth Serum, scoring subjective answers and predictions of others’ answers without an external answer key. Truthful reporting is a Bayesian Nash equilibrium under large-population and common-prior information assumptions (Science, 2004; adjacent elicitation foundation).
