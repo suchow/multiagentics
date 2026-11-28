@@ -1116,6 +1116,8 @@
 
 ### Evaluation and failure analysis
 
+- **[OpenCollab: A Multi-Agent Coding Framework with Programmable Collaboration and Controllable Runtime](https://arxiv.org/abs/2609.38345)**: Hsu et al. introduce a shared coding-agent runtime with configurable organizations, resource controls, structured execution traces, and an Adherence measure of whether declared collaboration occurred. The evaluated adherence criterion measures teammate participation, without establishing useful contribution. Experiments use serialized agent execution and do not measure benefits requiring simultaneous work (2026 preprint; revised October 2026).
+
 - **[Coordination Matters: Process-Aware Evaluation of Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.06557)**: Maria Ana Cardei, Matthew Landers, and Afsaneh Doryab complement task outcomes with environment-specific diagnostics of interference, task completion, participation, and coordination efficiency. Evaluation uses controlled task-allocation scaling, a conflict-penalty ablation, Level-Based Foraging, and Robotic Warehouse. All tested settings are spatial cooperative tasks; diagnostic selection requires researcher judgment (2026 preprint; revised October 2026).
 
 - **[Benchmarking Task Takeover Across Agent Handoffs](https://arxiv.org/abs/2610.36523)**: Li et al. introduce HSC-Bench, combining 300 repository evidence-recovery tasks with 739 synthetic continuation tasks covering conversational commitments, tool state, and reported file-work progress. Evaluation checks code locations, subsequent responses, and tool actions at fixed handoff points. File-work tasks assess progress reports without executing edits or tests (2026 preprint).
