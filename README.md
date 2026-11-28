@@ -846,7 +846,7 @@
 
 - **[Stabilising Experience Replay for Deep Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v70/foerster17b.html)**: Foerster et al. address changing teammate policies through importance weighting of replay data and value functions conditioned on training-progress fingerprints. Evaluation uses decentralized StarCraft micromanagement (ICML, 2017).
 
-- **[Learning to Teach in Cooperative Multiagent Reinforcement Learning](https://arxiv.org/abs/1805.07830)**: Omidshafiei et al. introduce LeCTR, in which cooperative agents learn when and what advice to exchange. Agents learn to request and provide advice as students and teachers during team learning (2018 preprint).
+- **[Learning to Teach in Cooperative Multiagent Reinforcement Learning](https://research.ibm.com/publications/learning-to-teach-in-cooperative-multiagent-reinforcement-learning)**: Omidshafiei et al. introduce LeCTR, in which cooperative agents learn when and what advice to exchange. Agents learn to request and provide advice as students and teachers during team learning (AAAI, 2019; [preprint](https://arxiv.org/abs/1805.07830)).
 
 - **[MAVEN: Multi-Agent Variational Exploration](https://proceedings.neurips.cc/paper/2019/hash/f816dc0acface7498e10496222e9db10-Abstract.html)**: Anuj Mahajan, Tabish Rashid, Mikayel Samvelyan, and Shimon Whiteson condition value-based agents on a shared latent variable selected by a hierarchical policy for temporally extended exploration. Evaluation uses StarCraft Multi-Agent Challenge tasks (NeurIPS, 2019).
 
