@@ -1106,6 +1106,8 @@
 
 ### Evaluation and failure analysis
 
+- **[Agents that Matter: How Subtle Choices Shape Agent Attribution in Multi-Agent Systems](https://arxiv.org/abs/2605.27621v2)**: Mingyu Lu, Yushan Huang, Chris Lin, and Su-In Lee formalize LLM-agent attribution through coalition weighting, intervention protocols, and target metrics. Their framework distinguishes executed agent removal, judge-estimated removal, model replacement, and fixed optimized-prompt substitution. Attribution measures effects relative to the specified intervention and evaluation objective (2026 preprint).
+
 - **[Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/abs/2611.02633)**: Wu et al. evaluate individual LLM teammates across eight dimensions using 240 tasks, scripted teammate problems, and live LLM partners. Scores include only tasks each model solves alone with full information. Code checks outcomes; LLM message labels control scripted branches (2026 preprint).
 
 - **[Measuring Counterfactual Credit in a Replayable Wildfire-Suppression Benchmark](https://arxiv.org/abs/2611.31499)**: Alireza Moghaddasi introduces FLARE, a stochastic wildfire-suppression benchmark for evaluating multiagent credit assignment. Experiments compare MAPPO feedback signals and audit COMA-style critics against simulator replay estimates. Action rankings remain unresolved because of replay noise at the tested budgets (2026 preprint).
