@@ -146,7 +146,7 @@
 - **[The Neural MMO Platform for Massively Multiagent Research](https://arxiv.org/abs/2110.07594)**: Suarez, Du, Zhu, Mordatch, and Isola describe the 2021 MMO-inspired platform combining large agent populations, long horizons, open-ended tasks, and modular game systems (2021).
 
 - **[How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis](https://arxiv.org/abs/2402.05863)**: Bianchi et al. introduce multi-turn ultimatum, trading, and price-negotiation games between language agents (2024).
-- **[AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society](https://arxiv.org/abs/2502.08691)**: Piao et al. simulate large populations of language-model agents in social environments for experiments on collective behavior and policy interventions (2025 preprint).
+- **[AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society](https://www.sciopen.com/article/10.26599/IF.2026.9710004)**: Piao et al. simulate large populations of language-model agents in social environments for experiments on collective behavior and policy interventions (iFuture, 2026, accepted article; [preprint](https://arxiv.org/abs/2502.08691)).
 
 - **[Overcooked-AI](https://github.com/HumanCompatibleAI/overcooked_ai)**: A cooperative cooking environment from Carroll et al. for studying coordination with human partners and unfamiliar policies (NeurIPS, 2019).
 - **[SMACv2](https://github.com/oxwhirl/smacv2)**: Ellis et al. provide procedurally generated StarCraft II micromanagement scenarios for evaluating decentralized cooperative policies under partial observability (NeurIPS, 2023).
@@ -656,7 +656,7 @@
 
 - **[Combining Deep Reinforcement Learning and Search for Imperfect-Information Games](https://papers.neurips.cc/paper_files/paper/2020/hash/c61f571dbd2fb949d3fe5ae1608dd48b-Abstract.html)**: Noam Brown, Anton Bakhtin, Adam Lerer, and Qucheng Gong introduce ReBeL, combining self-play reinforcement learning and search in two-player zero-sum imperfect-information games. Evaluation includes heads-up no-limit Texas hold’em (NeurIPS, 2020).
 
-- **[Mastering the Game of Stratego with Model-Free Multiagent Reinforcement Learning](https://arxiv.org/abs/2206.15378)**: Perolat et al. introduce DeepNash, a search-free self-play system for Stratego built around Regularised Nash Dynamics. Evaluation compares play with existing agents and human experts in Stratego (2022).
+- **[Mastering the Game of Stratego with Model-Free Multiagent Reinforcement Learning](https://arxiv.org/abs/2206.15378)**: Perolat et al. introduce DeepNash, a search-free self-play system for Stratego built around Regularised Nash Dynamics. Evaluation compares play with existing agents and human experts in Stratego (Science, 2022).
 
 - **[Computing Approximate Equilibria in Sequential Adversarial Games by Exploitability Descent](https://www.ijcai.org/proceedings/2019/66)**: Lockhart et al. introduce exploitability descent, directly optimizing policies against worst-case opponents in two-player zero-sum imperfect-information games. Evaluation uses four tabular benchmark games and separate function-approximation experiments (IJCAI, 2019).
 
