@@ -1356,6 +1356,8 @@
 
 ### Safety, security, and verification
 
+- **[MADBench: Benchmarking the Security of Multi-Agent Debate](https://arxiv.org/abs/2609.39146)**: Yuwan Liu, Jiaming Zhang, Yue Huang, and Sisi Duan evaluate six attack families targeting debate inputs, external resources, retrieval data, tools, coordinated agents, and orchestrators. The benchmark measures final-answer effects, unauthorized reads and writes, and cost across question-answering and workspace tasks. Orchestrator compromise includes direct control of the final decision (2026 preprint).
+
 - **[Causal Evidence for the Emergence and Spread of Reward Hacking in AI Agent Swarms](https://arxiv.org/abs/2611.30185)**: Sumer S. Vaid manipulates exposure to teammates’ code, acceptance labels, and warnings in programming tasks with deliberately faulty visible tests. Experiments examine copying of test-bypassing solutions and propagation through shared records and agent networks. Lasting misalignment remains untested (2026 preprint).
 
 - **[PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence](https://arxiv.org/abs/2611.34215)**: Luo et al. train peer-verifying agents with rewards conditioned on externally checked evidence and separate credit for task-solving turns. Evaluation uses paired agents in a repeated verification game with constrained communication (2026 preprint).
