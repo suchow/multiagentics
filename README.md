@@ -1156,6 +1156,8 @@
 
 ### Evaluation and failure analysis
 
+- **[Decentralized Multi-Agent Coordination and Communication in Shared Codebases](https://arxiv.org/abs/2611.00314)**: Mediratta et al. introduce ParallACT, a benchmark of paired coding requests with complementary or conflicting requirements. They vary execution order, peer awareness, visibility, and communication, then evaluate joint correctness and token cost. The targeted diagnostic uses two agents and does not estimate the prevalence of coordination failures (2026 preprint).
+
 - **[Benchmarking Open-Ended Multi-Agent Coordination in Language Agents](https://arxiv.org/abs/2606.08340)**: Tessera et al. introduce ALEM, a procedurally generated survival-world benchmark with synchronous actions, handovers, specialization, and communication. Evaluation separates base-task and coordination rewards across adjustable difficulty settings. Its goal space is large but finite (2026 preprint).
 
 - **[Scaling Collaborative Effort with Agents](https://aclanthology.org/2026.findings-acl.595/)**: Shen et al. propose trajectory metrics for utility, refinement gain, and utility loss under simulated disengagement. They demonstrate them in Collaborative-Gym travel planning with an LLM user. Interaction rounds proxy human effort; validation with human participants remains future work (Findings of ACL, 2026).
