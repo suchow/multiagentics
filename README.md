@@ -1164,6 +1164,8 @@
 
 ### Evaluation and failure analysis
 
+- **[PARLEY: Evaluating LLM Collaboration Through Cooperative Asymmetric Puzzles](https://arxiv.org/abs/2611.14242)**: Javier Hernandez and Andrew D. Wilson evaluate GPT-4o pairs on four asymmetric puzzles involving reference, joint action, scene comparison, and spatial directions. Model-extracted conversation errors are clustered into a failure taxonomy. Findings remain limited to one model and controlled tasks (2026 preprint).
+
 - **[Decentralized Multi-Agent Coordination and Communication in Shared Codebases](https://arxiv.org/abs/2611.00314)**: Mediratta et al. introduce ParallACT, a benchmark of paired coding requests with complementary or conflicting requirements. They vary execution order, peer awareness, visibility, and communication, then evaluate joint correctness and token cost. The targeted diagnostic uses two agents and does not estimate the prevalence of coordination failures (2026 preprint).
 
 - **[Benchmarking Open-Ended Multi-Agent Coordination in Language Agents](https://arxiv.org/abs/2606.08340)**: Tessera et al. introduce ALEM, a procedurally generated survival-world benchmark with synchronous actions, handovers, specialization, and communication. Evaluation separates base-task and coordination rewards across adjustable difficulty settings. Its goal space is large but finite (2026 preprint).
