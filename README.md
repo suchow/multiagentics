@@ -468,7 +468,7 @@
 
 - **[Agora: Enhancing LLM Agent Reasoning Via Auction-Based Task Allocation](https://aclanthology.org/2026.findings-emnlp.1237/)**: Zhou, Leonardis, and Feng introduce Agora, which allocates reasoning steps to expert models and tools through confidence-calibrated auctions. Evaluation compares single-model, routing, and cascade baselines across five benchmarks using matched candidate pools (Findings of EMNLP, 2026).
 
-- **[Task Allocation Via Coalition Formation Among Autonomous Agents](https://ijcai.org/proceedings/1995/86)**: Onn Shehory and Sarit Kraus develop distributed task allocation through coalitions of agents with complementary capabilities. Their anytime algorithm concerns cooperative problem solving where a task may require several agents (IJCAI, 1995).
+- **[Methods for task allocation via agent coalition formation](https://publications.ri.cmu.edu/methods-for-task-allocation-via-agent-coalition-formation)**: Onn Shehory and Sarit Kraus develop distributed anytime task-allocation methods using disjoint and overlapping agent coalitions, with extensions for task precedence and dynamic systems (Artificial Intelligence, 1998; institutional abstract; [earlier conference paper](https://ijcai.org/proceedings/1995/86), 1995).
 
 - **[An Implementation of the Contract Net Protocol Based on Marginal Cost Calculations](https://cdn.aaai.org/AAAI/1993/AAAI93-039.pdf)**: Tuomas Sandholm formalizes contract-net bidding and awarding through locally calculated marginal costs and clustered task exchanges. TRACONET applies the protocol to distributed vehicle routing, with tests using transportation data (AAAI, 1993).
 
