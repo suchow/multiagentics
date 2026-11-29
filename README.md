@@ -622,6 +622,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[Uncoupled Dynamics Do Not Lead to Nash Equilibrium](https://math.huji.ac.il/hart/abs/uncoupl.html)**: Sergiu Hart and Andreu Mas-Colell establish limits on Nash convergence when each player’s updates depend only on its own payoff function and the current strategy profile. The result concerns continuously differentiable continuous-time dynamics with hyperbolic, asymptotically stable equilibria; it includes games with a unique Nash equilibrium. The linked author page provides a proof clarification (American Economic Review, 2003).
+
 - **[Manipulation of Schemes that Mix Voting with Chance](https://www.cs.toronto.edu/~nisarg/teaching/2556s19/papers/Randomized_SP.pdf)**: Allan Gibbard analyzes strategic manipulation in voting schemes that map strict preference rankings to lotteries over finite alternatives. Manipulation is defined through expected utility from misreporting preferences (Econometrica, 1977).
 
 - **[A Class of Games Possessing Pure-Strategy Nash Equilibria](https://link.springer.com/article/10.1007/BF01737559)**: Robert W. Rosenthal proves pure-strategy equilibrium existence for finite games in which players select subsets of shared resources. Costs add across selected resources, with each resource’s cost determined by its number of users and identical for all players (International Journal of Game Theory, 1973; [paper](https://ranger.uta.edu/~weems/NOTES6319/PAPERSONE/rosenthal1973.pdf)).
