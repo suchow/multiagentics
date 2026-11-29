@@ -323,6 +323,8 @@
 
 ### Agent foundations and architectures
 
+- **[Middle-Agents for the Internet](https://ijcai.org/proceedings/1997/85)**: Keith Decker, Katia Sycara, and Mike Williamson distinguish matchmakers, blackboards, and brokers by the requester preferences and provider capabilities they process. Initial WARREN portfolio-management experiments compare matchmaking and brokering under changing agent populations (IJCAI, 1997).
+
 - **[Economic Theory of Teams](https://cowles.yale.edu/research/cfm-22-economic-theory-teams)**: Jacob Marschak and Roy Radner develop an economic account of team organization through information structures, decision functions, information valuation, dynamic environments, and task allocation (1972; institutional record and contents).
 
 - **[An Integrated Development Environment for Electronic Institutions](https://link.springer.com/chapter/10.1007/3-7643-7348-2_6)**: Josep Lluís Arcos, Marc Esteva, Pablo Noriega, Juan Antonio Rodríguez-Aguilar, and Carles Sierra describe tools for specifying and executing electronic institutions through roles, conversation scenes, transitions, and normative rules. A double-auction case study illustrates the development process. The model regulates institutional speech acts through shared communication conventions (2005; [author manuscript](https://www.iiia.csic.es/media/filer_public/bb/14/bb1402bd-17ae-459c-8ce1-19c03c2cadbc/iiia-2005-967.pdf)).
