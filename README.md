@@ -1038,6 +1038,8 @@
 
 ### LLM team architectures and orchestration
 
+- **[Self-Evolving Multi-Agent Systems via Textual Backpropagation](https://aclanthology.org/2026.findings-acl.483/)**: Ma et al. organize agents into layered teams and refine roles, prompts, and connections through textual feedback during training. Inference on unseen tasks selects teams from fixed candidate pools, with no architectural updates or prompt modifications (Findings of ACL, 2026).
+
 - **[SYMPHONY: Synergistic Multi-agent Planning with Heterogeneous Language Model Assembly](https://proceedings.neurips.cc/paper_files/paper/2025/hash/537d89d08145ce0432bdb7e0bc9759e1-Abstract-Conference.html)**: Wei Zhu, Zhiwen Tang, and Kun Yue schedule heterogeneous language-model agents within Monte Carlo tree search. Evaluation uses HotpotQA, WebShop, and MBPP (NeurIPS, 2025).
 
 - **[MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution](https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d1f02132ef51602adf07000ca5b6138-Abstract-Conference.html)**: Wei Tao, Yucheng Zhou, Yanlin Wang, Wenqiang Zhang, Hongyu Zhang, and Yu Cheng coordinate manager, repository-custodian, developer, and quality-assurance agents for repository-level issue resolution. Evaluation uses SWE-bench to examine planning and code changes in existing repositories (NeurIPS, 2024).
