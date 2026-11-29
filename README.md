@@ -557,6 +557,8 @@
 
 ### Distributed systems and consensus
 
+- **[Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent](https://proceedings.neurips.cc/paper_files/paper/2017/hash/f75526659f31040afeb61cb7133e4e6d-Abstract.html)**: Lian et al. study decentralized parallel stochastic gradient descent through neighbor communication and local model updates. They compare computation and communication costs with centralized methods and evaluate implementations under different network conditions (NIPS, 2017; adjacent distributed-learning foundation).
+
 - **[An Improved Algorithm for Decentralized Extrema-Finding in Circular Configurations of Processes](https://www.cs.mcgill.ca/~carl/changandroberts.pdf)**: Ernest Chang and Rosemary Roberts elect the highest-numbered process in a unidirectional ring by forwarding larger identifiers and discarding smaller ones. Processes have unique identifiers and need no prior knowledge of ring size. Process failures can prevent election (Communications of the ACM, 1979).
 
 - **[The Small-World Phenomenon: An Algorithmic Perspective](https://www.cs.cornell.edu/home/kleinber/swn.d/swn.html)**: Jon Kleinberg analyzes decentralized routing in two-dimensional grid networks with distance-dependent long-range links. He characterizes how link distribution affects navigation using local information, including efficient greedy routing with inverse-square link probabilities. This is an adjacent distributed-search foundation within the specified random-network model (STOC, 2000).
