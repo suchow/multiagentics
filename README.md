@@ -624,6 +624,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[Stochastic Uncoupled Dynamics and Nash Equilibrium](https://math.huji.ac.il/~hart/papers/uncoupl-st.pdf)**: Sergiu Hart and Andreu Mas-Colell study stochastic learning in finite repeated games where players observe everyone’s actions but know only their own payoff functions. They construct stationary procedures with two-period recall that converge almost surely to pure Nash equilibria when these exist (Games and Economic Behavior, 2006).
+
 - **[Uncoupled Dynamics Do Not Lead to Nash Equilibrium](https://math.huji.ac.il/hart/abs/uncoupl.html)**: Sergiu Hart and Andreu Mas-Colell establish limits on Nash convergence when each player’s updates depend only on its own payoff function and the current strategy profile. The result concerns continuously differentiable continuous-time dynamics with hyperbolic, asymptotically stable equilibria; it includes games with a unique Nash equilibrium. The linked author page provides a proof clarification (American Economic Review, 2003).
 
 - **[Manipulation of Schemes that Mix Voting with Chance](https://www.cs.toronto.edu/~nisarg/teaching/2556s19/papers/Randomized_SP.pdf)**: Allan Gibbard analyzes strategic manipulation in voting schemes that map strict preference rankings to lotteries over finite alternatives. Manipulation is defined through expected utility from misreporting preferences (Econometrica, 1977).
@@ -1177,6 +1179,8 @@
 - **[Debating with More Persuasive LLMs Leads to More Truthful Answers](https://arxiv.org/abs/2402.06782)**: Khan et al. study multi-agent debate between LLMs as a method for scalable oversight and for eliciting more truthful answers from non-expert judges (ICML 2024).
 
 ### Evaluation and failure analysis
+
+- **[Phantom Consensus: Measuring Social Reasoning in Multi-Agent LLM Decision-Making](https://arxiv.org/abs/2611.08971)**: Sheshanarayana et al. introduce PHANTOM-Bench to compare separately elicited judgments, public decisions after ambiguous peer signals, reported estimates of others’ judgments, and recovery after revealing recorded decisions. Evaluation uses nine models and includes neutral-text and explicit-vote controls (2026 preprint).
 
 - **[TandemBench: Benchmarking Decision Models for Multi-Agent Collaboration](https://arxiv.org/abs/2611.05827)**: Li, Feng, and Qin evaluate team-plan selection and optimality verification through 1,200 questions in multi-agent cooking scenarios. Models receive complete global information and candidate plans; reference answers use execution and exact search (2026 preprint).
 
