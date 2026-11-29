@@ -323,6 +323,8 @@
 
 ### Agent foundations and architectures
 
+- **[Integrating Agent Interaction into a Planner-Reactor Architecture](https://cdn.aaai.org/Workshops/1994/WS-94-02/WS94-02-015.pdf)**: Jörg P. Müller and Markus Pischel describe InteRRaP, combining reactive behavior, local planning, and a cooperation layer for joint planning and conflict resolution. Evaluation uses simulated forklifts in a grid-based loading dock with simplified mechanical control and trajectory planning (AAAI workshop report, 1994).
+
 - **[Middle-Agents for the Internet](https://ijcai.org/proceedings/1997/85)**: Keith Decker, Katia Sycara, and Mike Williamson distinguish matchmakers, blackboards, and brokers by the requester preferences and provider capabilities they process. Initial WARREN portfolio-management experiments compare matchmaking and brokering under changing agent populations (IJCAI, 1997).
 
 - **[Economic Theory of Teams](https://cowles.yale.edu/research/cfm-22-economic-theory-teams)**: Jacob Marschak and Roy Radner develop an economic account of team organization through information structures, decision functions, information valuation, dynamic environments, and task allocation (1972; institutional record and contents).
