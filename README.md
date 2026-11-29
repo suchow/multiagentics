@@ -952,6 +952,8 @@
 
 ### Communication and emergent language
 
+- **[Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication](https://arxiv.org/abs/2611.29112)**: Soumyabrata Chaudhuri and Joydeep Ghosh evaluate agents with separate visual viewpoints that send word-limited messages to an image-blind listener answering spatial questions. The benchmark separates blind-answerable, single-view, and multi-view questions using model-based certification. Certification depends on the selected models; most experiments use a shared backbone (2026 preprint).
+
 - **[Flexible Protocol Specification and Execution: Applying Event Calculus Planning using Commitments](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/aamas-02-protocols.pdf)**: Pınar Yolum and Munindar P. Singh represent protocol actions as operations on social commitments and use an event-calculus planner to generate execution paths. A simplified NetBill purchasing example illustrates alternative interactions. Runtime planning requires agents capable of processing the supplied logical rules (AAMAS, 2002).
 
 - **[Games That Agents Play: A Formal Framework for Dialogues between Autonomous Agents](https://link.springer.com/article/10.1023/A:1015586128739)**: Peter McBurney and Simon Parsons develop a logic-based framework for combining dialogue games, embedding subdialogues, and negotiating dialogue control. A used-car negotiation illustrates the formalism, assuming logical representations and agreed participation (Journal of Logic, Language and Information, 2002; [earlier author manuscript](https://www.sci.brooklyn.cuny.edu/~parsons/publications/journals/jolli.pdf)).
