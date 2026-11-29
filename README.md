@@ -1462,6 +1462,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Ironies of Automation](https://tc.ifac-control.org/4/1/newsletter/ironies-of-automation/view)**: Lisanne Bainbridge examines human supervision and manual takeover in automated industrial processes, including monitoring demands and maintenance of operator skills. The paper discusses design and training implications for human–computer collaboration (Automatica, 1983).
+
 - **[Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/)**: Eric Horvitz presents principles for combining automated assistance with direct user control, including uncertainty about goals, action costs, timing, and clarification. The LookOut scheduling assistant illustrates these principles (CHI, 1999).
 
 - **[Referring as a collaborative process](https://web.stanford.edu/~clark/1980s/Clark%2C%20H.H.%20_%20Wilkes-Gibbs%2C%20D.%20_Referring%20as%20a%20collaborative%20process_%201986.pdf)**: Herbert H. Clark and Deanna Wilkes-Gibbs study human pairs arranging complex figures through conversation. Their collaborative model describes reference as iterative presentation, repair, and acceptance by both participants. Transfer to AI-agent communication is unverified (Cognition, 1986).
