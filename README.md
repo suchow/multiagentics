@@ -1170,6 +1170,8 @@
 
 ### Evaluation and failure analysis
 
+- **[Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge](https://aclanthology.org/2026.findings-emnlp.1182/)**: Ke et al. introduce ANT-A, seven annotation datasets with task-specific guidelines and five independent human labels per instance. Their ANT-OR framework refines annotation-agent prompts using contrastive decision rules from successful and unsuccessful predictions (Findings of EMNLP, 2026).
+
 - **[Multi-Agent-as-Judge: Aligning LLM-Agent-Based Automated Evaluation with Multi-Dimensional Human Evaluation](https://aclanthology.org/2026.acl-long.790/)**: Chen et al. derive evaluator personas from domain documents, organize debate within stakeholder groups, and aggregate dimension-specific ratings. Evaluation uses children’s question-answering content and medical-literature summaries with limited human ratings. Persona fidelity and transfer across model families remain unverified (ACL, 2026).
 
 - **[PARLEY: Evaluating LLM Collaboration Through Cooperative Asymmetric Puzzles](https://arxiv.org/abs/2611.14242)**: Javier Hernandez and Andrew D. Wilson evaluate GPT-4o pairs on four asymmetric puzzles involving reference, joint action, scene comparison, and spatial directions. Model-extracted conversation errors are clustered into a failure taxonomy. Findings remain limited to one model and controlled tasks (2026 preprint).
