@@ -754,6 +754,8 @@
 
 ### Multi-agent reinforcement learning
 
+- **[Extending Q-Learning to General Adaptive Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2003/hash/e71e5cd119bbc5797164fb0cd7fd94a4-Abstract.html)**: Gerald Tesauro introduces Hyper-Q, which learns values over mixed strategies and estimates other agents’ strategies from observed actions. Evaluation uses Rock-Paper-Scissors against gradient-ascent and policy-hill-climbing opponents. Opponents’ payoffs and learning algorithms are unknown (NIPS, 2003).
+
 - **[Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models](https://arxiv.org/abs/2611.31821)**: He et al. study supervised fine-tuning and reinforcement learning from rule-derived outcomes in hidden-role team games. They compare single-seat, whole-team, and self-play training, with evaluation on held-out games and an unseen opponent (2026 preprint).
 
 - **[HLSMAC: A New StarCraft Multi-Agent Challenge for High-Level Strategic Decision-Making](https://www.ifaamas.org/Proceedings/aamas2026/pdfs/ELYZ1330.pdf)**: Hong et al. introduce twelve cooperative StarCraft II scenarios with expanded unit abilities, dynamic spawning, scripted opponent responses, and objectives including structure destruction and timed survival. Interfaces support MARL and LLM-based agents (AAMAS, 2026).
