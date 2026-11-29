@@ -1458,6 +1458,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Organizational Learning](https://www.annualreviews.org/content/journals/10.1146/annurev.so.14.080188.001535)**: Barbara Levitt and James G. March review organizational learning through experience-based routines, learning from other organizations, organizational memory, and adaptation among interacting organizations. The account concerns human organizations; transfer to AI teams is unverified (Annual Review of Sociology, 1988; publisher abstract).
+
 - **[Information Sharing and Team Performance: A Meta-Analysis](https://atlas.northwestern.edu/wp-content/uploads/2017/03/Mesmer-Magnus-et-al.-2009.pdf)**: Jessica R. Mesmer-Magnus and Leslie A. DeChurch synthesize 72 studies of information sharing in human teams. They distinguish sharing unique information from broader communication openness and examine associations with performance across task types and discussion structures. Transfer to AI teams is unverified (Journal of Applied Psychology, 2009).
 
 - **[Distributed Creativity: How Collective Creations Emerge From Collaboration](https://dantao.weebly.com/uploads/8/5/4/9/8549343/distributed_creativity-how_collective_creations_emerge_from_collaboration.pdf)**: R. Keith Sawyer and Stacy DeZutter use interaction analysis of five collaboratively developed performances by one theater group to examine distributed creativity. Their qualitative account traces how successive contributions and reinterpretations produce shared narrative elements. Transfer to AI teams is unverified (Psychology of Aesthetics, Creativity, and the Arts, 2009).
