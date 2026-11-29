@@ -1368,6 +1368,8 @@
 
 ### Safety, security, and verification
 
+- **[Adversarial Policies: Attacking Deep Reinforcement Learning](https://people.eecs.berkeley.edu/~russell/papers/iclr20-adversarial.pdf)**: Gleave et al. train adversarial opponent policies against fixed, black-box victims in zero-sum simulated robotics games. Opponent actions induce observations that disrupt the victims without directly modifying their inputs (ICLR, 2020).
+
 - **[MADBench: Benchmarking the Security of Multi-Agent Debate](https://arxiv.org/abs/2609.39146)**: Yuwan Liu, Jiaming Zhang, Yue Huang, and Sisi Duan evaluate six attack families targeting debate inputs, external resources, retrieval data, tools, coordinated agents, and orchestrators. The benchmark measures final-answer effects, unauthorized reads and writes, and cost across question-answering and workspace tasks. Orchestrator compromise includes direct control of the final decision (2026 preprint).
 
 - **[Causal Evidence for the Emergence and Spread of Reward Hacking in AI Agent Swarms](https://arxiv.org/abs/2611.30185)**: Sumer S. Vaid manipulates exposure to teammates’ code, acceptance labels, and warnings in programming tasks with deliberately faulty visible tests. Experiments examine copying of test-bypassing solutions and propagation through shared records and agent networks. Lasting misalignment remains untested (2026 preprint).
