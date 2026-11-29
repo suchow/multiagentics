@@ -1446,6 +1446,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Information Sharing and Team Performance: A Meta-Analysis](https://atlas.northwestern.edu/wp-content/uploads/2017/03/Mesmer-Magnus-et-al.-2009.pdf)**: Jessica R. Mesmer-Magnus and Leslie A. DeChurch synthesize 72 studies of information sharing in human teams. They distinguish sharing unique information from broader communication openness and examine associations with performance across task types and discussion structures. Transfer to AI teams is unverified (Journal of Applied Psychology, 2009).
+
 - **[Distributed Creativity: How Collective Creations Emerge From Collaboration](https://dantao.weebly.com/uploads/8/5/4/9/8549343/distributed_creativity-how_collective_creations_emerge_from_collaboration.pdf)**: R. Keith Sawyer and Stacy DeZutter use interaction analysis of five collaboratively developed performances by one theater group to examine distributed creativity. Their qualitative account traces how successive contributions and reinterpretations produce shared narrative elements. Transfer to AI teams is unverified (Psychology of Aesthetics, Creativity, and the Arts, 2009).
 
 - **[The Increasing Dominance of Teams in Production of Knowledge](https://www.kellogg.northwestern.edu/faculty/jones-ben/htm/Teams.ScienceExpress.pdf)**: Stefan Wuchty, Benjamin F. Jones, and Brian Uzzi analyze historical authorship, inventorship, and citation records across papers and patents. They document increasing teamwork and its association with citation impact. The observational results do not establish causal benefits from larger teams or transfer to AI systems (Science, 2007).
