@@ -1050,6 +1050,8 @@
 
 ### LLM team architectures and orchestration
 
+- **[LatticeMind: A Conflict-Aware Memory Primitive for Multi-Agent Systems](https://aclanthology.org/2026.emnlp-main.1564/)**: Zhou et al. combine explicit memory-item status, symbolic conflict checks, and selective LLM reconciliation at write time. Evaluation focuses on credibility conflicts; coordination handling remains an unvalidated override, and prompt-based comparisons use one backbone (EMNLP, 2026).
+
 - **[CoopAgent: Training Multi-Agent Cooperation from Single-Agent Execution Trajectories](https://aclanthology.org/2026.findings-emnlp.892/)**: Pan, Zhu, and Yang train CoopAgent on single-agent Minecraft trajectories using supervised fine-tuning and perturbation-aligned preference optimization. Observation perturbations approximate changes caused by other agents. Evaluation uses VillagerBench, Overcooked-AI, and coding benchmarks (Findings of EMNLP, 2026).
 
 - **[Verification-Aware Planning for Multi-Agent Systems](https://aclanthology.org/2026.eacl-long.353/)**: Tianyang Xu, Dan Zhang, Kushan Mitra, and Estevam Hruschka introduce VeriMAP, which plans subtask dependencies and generates passing criteria in Python and natural language. Executors refine outputs against these planner-defined checks. Evaluation covers mathematics, coding, and question answering; passing the checks does not establish task correctness (EACL, 2026).
@@ -1175,6 +1177,8 @@
 - **[Debating with More Persuasive LLMs Leads to More Truthful Answers](https://arxiv.org/abs/2402.06782)**: Khan et al. study multi-agent debate between LLMs as a method for scalable oversight and for eliciting more truthful answers from non-expert judges (ICML 2024).
 
 ### Evaluation and failure analysis
+
+- **[TandemBench: Benchmarking Decision Models for Multi-Agent Collaboration](https://arxiv.org/abs/2611.05827)**: Li, Feng, and Qin evaluate team-plan selection and optimality verification through 1,200 questions in multi-agent cooking scenarios. Models receive complete global information and candidate plans; reference answers use execution and exact search (2026 preprint).
 
 - **[MASTraceBench: Diagnosing Collaboration Gains through Proposal Trajectories in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2609.34496)**: Li et al. track and score initial proposals, revised proposals, and final answers across six cooperative and competitive tasks. MASTraceBench measures task outcomes, collaboration gains, proposal changes, and token costs. Their CLEARS method evaluates individual claims across agents before synthesis (2026 preprint).
 
