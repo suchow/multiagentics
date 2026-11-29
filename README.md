@@ -1460,6 +1460,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Referring as a collaborative process](https://web.stanford.edu/~clark/1980s/Clark%2C%20H.H.%20_%20Wilkes-Gibbs%2C%20D.%20_Referring%20as%20a%20collaborative%20process_%201986.pdf)**: Herbert H. Clark and Deanna Wilkes-Gibbs study human pairs arranging complex figures through conversation. Their collaborative model describes reference as iterative presentation, repair, and acceptance by both participants. Transfer to AI-agent communication is unverified (Cognition, 1986).
+
 - **[Organizational Learning](https://www.annualreviews.org/content/journals/10.1146/annurev.so.14.080188.001535)**: Barbara Levitt and James G. March review organizational learning through experience-based routines, learning from other organizations, organizational memory, and adaptation among interacting organizations. The account concerns human organizations; transfer to AI teams is unverified (Annual Review of Sociology, 1988; publisher abstract).
 
 - **[Information Sharing and Team Performance: A Meta-Analysis](https://atlas.northwestern.edu/wp-content/uploads/2017/03/Mesmer-Magnus-et-al.-2009.pdf)**: Jessica R. Mesmer-Magnus and Leslie A. DeChurch synthesize 72 studies of information sharing in human teams. They distinguish sharing unique information from broader communication openness and examine associations with performance across task types and discussion structures. Transfer to AI teams is unverified (Journal of Applied Psychology, 2009).
