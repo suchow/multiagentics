@@ -1112,6 +1112,8 @@
 
 ### Debate, reasoning, and aggregation
 
+- **[VOUCH: Counterfactual Contracts for Multi-Agent Coordination](https://aclanthology.org/2026.findings-aacl.222/)**: Abhay Bhandarkar and Vedanth Nanesha test commitments about an agent’s own and a peer’s predictions after input interventions drawn from fixed menus. Evaluation spans multimodal classification, code, and mathematics. Shared failure modes can escape these checks (Findings of IJCNLP-AACL, 2026).
+
 - **[Auditing Multi-Agent LLM Reasoning Trees Outperforms Majority Vote and LLM-as-Judge](https://aclanthology.org/2026.emnlp-main.2642/)**: Yang et al. organize agent traces into reasoning trees and compare branch-level evidence at disagreements. Evaluation replaces final aggregation across four frameworks on GSM8K, MATH, AMC, and MMLU. Recovery depends on distinguishable candidate paths, including a correct minority answer (EMNLP, 2026).
 
 - **[Can LLMs Really Judge? A Progressive Argumentation-Mining Framework for Distinguishing Understanding from Aggregation](https://aclanthology.org/2026.findings-acl.1473/)**: Wang et al. use external-judge selection to retain one rationale per answer during multi-agent debate. They evaluate answer selection across rounds, with controls for reference quality, judge choice, and agent count on mathematics and selected MMLU tasks (Findings of ACL, 2026).
