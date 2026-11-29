@@ -1038,6 +1038,8 @@
 
 ### LLM team architectures and orchestration
 
+- **[Verification-Aware Planning for Multi-Agent Systems](https://aclanthology.org/2026.eacl-long.353/)**: Tianyang Xu, Dan Zhang, Kushan Mitra, and Estevam Hruschka introduce VeriMAP, which plans subtask dependencies and generates passing criteria in Python and natural language. Executors refine outputs against these planner-defined checks. Evaluation covers mathematics, coding, and question answering; passing the checks does not establish task correctness (EACL, 2026).
+
 - **[Self-Evolving Multi-Agent Systems via Textual Backpropagation](https://aclanthology.org/2026.findings-acl.483/)**: Ma et al. organize agents into layered teams and refine roles, prompts, and connections through textual feedback during training. Inference on unseen tasks selects teams from fixed candidate pools, with no architectural updates or prompt modifications (Findings of ACL, 2026).
 
 - **[SYMPHONY: Synergistic Multi-agent Planning with Heterogeneous Language Model Assembly](https://proceedings.neurips.cc/paper_files/paper/2025/hash/537d89d08145ce0432bdb7e0bc9759e1-Abstract-Conference.html)**: Wei Zhu, Zhiwen Tang, and Kun Yue schedule heterogeneous language-model agents within Monte Carlo tree search. Evaluation uses HotpotQA, WebShop, and MBPP (NeurIPS, 2025).
