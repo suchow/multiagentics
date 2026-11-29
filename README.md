@@ -551,6 +551,8 @@
 
 ### Distributed systems and consensus
 
+- **[An Improved Algorithm for Decentralized Extrema-Finding in Circular Configurations of Processes](https://www.cs.mcgill.ca/~carl/changandroberts.pdf)**: Ernest Chang and Rosemary Roberts elect the highest-numbered process in a unidirectional ring by forwarding larger identifiers and discarding smaller ones. Processes have unique identifiers and need no prior knowledge of ring size. Process failures can prevent election (Communications of the ACM, 1979).
+
 - **[The Small-World Phenomenon: An Algorithmic Perspective](https://www.cs.cornell.edu/home/kleinber/swn.d/swn.html)**: Jon Kleinberg analyzes decentralized routing in two-dimensional grid networks with distance-dependent long-range links. He characterizes how link distribution affects navigation using local information, including efficient greedy routing with inverse-square link probabilities. This is an adjacent distributed-search foundation within the specified random-network model (STOC, 2000).
 
 - **[Timestamps in Message-Passing Systems That Preserve the Partial Ordering](https://www.cs.uky.edu/~manivann/cs570/Fidge.pdf)**: Colin J. Fidge develops vector timestamps for representing causal event order and concurrency in synchronous and asynchronous message-passing programs. The algorithms attach clock arrays to recorded events and messages, assuming interprocess communication occurs through messages (Australian Computer Science Communications, 1988).
@@ -943,6 +945,8 @@
 - **[QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1803.11485)**: Rashid et al. train decentralized policies with a centralized value function (2018).
 
 ### Communication and emergent language
+
+- **[Flexible Protocol Specification and Execution: Applying Event Calculus Planning using Commitments](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/aamas-02-protocols.pdf)**: Pınar Yolum and Munindar P. Singh represent protocol actions as operations on social commitments and use an event-calculus planner to generate execution paths. A simplified NetBill purchasing example illustrates alternative interactions. Runtime planning requires agents capable of processing the supplied logical rules (AAMAS, 2002).
 
 - **[Games That Agents Play: A Formal Framework for Dialogues between Autonomous Agents](https://link.springer.com/article/10.1023/A:1015586128739)**: Peter McBurney and Simon Parsons develop a logic-based framework for combining dialogue games, embedding subdialogues, and negotiating dialogue control. A used-car negotiation illustrates the formalism, assuming logical representations and agreed participation (Journal of Logic, Language and Information, 2002; [earlier author manuscript](https://www.sci.brooklyn.cuny.edu/~parsons/publications/journals/jolli.pdf)).
 
