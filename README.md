@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[How To Do Things With Words: The William James Lectures delivered at Harvard University in 1955](https://academic.oup.com/book/5162)**: J. L. Austin develops an account of utterances as actions with different illocutionary forces. This is philosophical background for speech-act approaches to agent communication (originally 1962; linked Oxford edition, 1975; publisher summary).
+
 - **[Petri Nets](https://courses.cs.umbc.edu/cmsc481/peterson.pdf)**: James L. Peterson surveys Petri nets for modeling asynchronous concurrent systems through places, transitions, and token markings. The tutorial covers execution, system-modeling examples, and analysis questions (ACM Computing Surveys, 1977; historical survey).
 
 - **[Organizations in Action: Social Science Bases of Administrative Theory](https://api.pageplace.de/preview/DT0400.9781351501101_A30394418/preview-9781351501101_A30394418.pdf)**: James D. Thompson analyzes organizational design in relation to technology, coordination demands, and environmental pressures. This is adjacent theory about human organizations (originally 1967; linked reprint preview, contents, and introductory material).
@@ -795,6 +797,8 @@
 - **[Strategy-Proofness and Arrow’s Conditions: Existence and Correspondence Theorems for Voting Procedures and Social Welfare Functions](https://www.kellogg.northwestern.edu/~/media/Files/Faculty/Research/ArticlesBookChaptersWorkingPapers/Strategy%20Proofness.ashx)**: Mark Allen Satterthwaite establishes limits on truthful preference aggregation under formal voting assumptions (1975).
 
 ### Multi-agent reinforcement learning
+
+- **[MADiff: Offline Multi-agent Learning with Diffusion Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/07e278a120830b10aae20cc600a8c07b-Abstract-Conference.html)**: Zhu et al. train an attention-based diffusion model on offline multi-agent trajectories for decentralized policies and centralized control. Decentralized agents jointly predict their own and teammates’ trajectories (NeurIPS, 2024).
 
 - **[Sable: a Performant, Efficient and Scalable Sequence Model for MARL](https://proceedings.mlr.press/v267/mahjoub25a.html)**: Mahjoub et al. adapt retention for centralized cooperative MARL, processing joint observations and generating actions sequentially with temporal memory. Evaluation compares task performance and memory use across six suites, with separate large-agent experiments (ICML, 2025).
 
