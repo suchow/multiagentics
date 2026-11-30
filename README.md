@@ -822,6 +822,8 @@
 
 ### Multi-agent reinforcement learning
 
+- **[Coordinating Multi-Agent Reinforcement Learning with Limited Communication](https://www.ifaamas.org/Proceedings/aamas2013/docs/p1101.pdf)**: Chongjie Zhang and Victor Lesser co-adapt value learning and coordination sets using estimates of loss from omitted coordination. The approach uses factored states and rewards, known interaction neighborhoods, and communication during learning. Simulated sensor-tracking experiments compare rewards and message counts; system-level degradation can exceed the local loss threshold (AAMAS, 2013).
+
 - **[MAPoRL2: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning](https://aclanthology.org/2025.acl-long.1459/)**: Park et al. co-train discussing language models through reinforcement learning with verifier rewards and incentives for answer revision and peer influence. Evaluation uses mathematical reasoning and natural-language inference tasks with 3B–8B models and majority-vote outputs (ACL, 2025).
 
 - **[Half Field Offense: An Environment for Multiagent Learning and Ad Hoc Teamwork](https://www.cs.utexas.edu/~pstone/Papers/bib2html-links/ALA16-hausknecht.pdf)**: Hausknecht et al. release a RoboCup 2D soccer benchmark with configurable teammates and opponents, multiple observation and action interfaces, and inter-agent communication. Benchmark experiments evaluate learning agents on simulated scoring and defending tasks (AAMAS Adaptive Learning Agents Workshop, 2016).
