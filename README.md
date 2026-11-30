@@ -1438,6 +1438,8 @@
 
 ### Social simulation and negotiation
 
+- **[You Only Align Once: Propagating Cooperative Behaviors in Multi-Agent Systems through Seed Agents](https://aclanthology.org/2026.emnlp-main.218/)**: Hsing et al. distill synthetic cooperative dialogues into a Qwen3-14B seed agent and evaluate it with unmodified teammates in the Red-Black Game. They separately test trained and unmodified populations in a modified Sugarscape simulation. General alignment remains unverified (EMNLP, 2026).
+
 - **[Can Agents Read the Room? Benchmarking Visual Social Intelligence in Multimodal Simulation](https://aclanthology.org/2026.findings-emnlp.956/)**: Wan et al. introduce AgentViSS, using 240 scenarios derived from *Friends* with synthetic visual assets and role-level social tasks. They compare seven multimodal models using verbalized images, direct images, and text-only observations. Evaluation uses three model judges with limited human validation (Findings of EMNLP, 2026).
 
 - **[Reproducible Social Structure Emerges From Free-Form Interaction Among LLM Agents](https://arxiv.org/abs/2611.31543)**: Alisch et al. repeat a goal-free simulation of fifty persona-conditioned agents across ten worlds to study network stability and recurring interactions. Persona and memory transplants test their effects on measured behavior. Results depend on model and persona configuration; human-social validity is unestablished (2026 preprint).
