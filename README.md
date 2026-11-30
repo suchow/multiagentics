@@ -464,6 +464,8 @@
 
 ### Planning, task allocation, and constraints
 
+- **[Distributed Reasoning for Multiagent Simple Temporal Problems](https://cse.unl.edu/~choueiry/Documents/Boerkoel-Durfee-JAIR-2013.pdf)**: James C. Boerkoel Jr. and Edmund H. Durfee develop distributed constraint propagation and temporal decoupling for interconnected agent schedules. Cooperative agents exchange summaries of local constraints and construct local scheduling restrictions. Evaluation uses generated temporal problems and simulated factory schedules; activity ordering is predetermined where required (JAIR, 2013).
+
 - **[MALinZero: Efficient Low-Dimensional Search for Mastering Complex Multi-Agent Planning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6cd8644fab1f7837acd8298f6360864c-Abstract-Conference.html)**: Sizhe Tang, Jiayu Chen, and Tian Lan model joint-action returns through contextual linear bandits and use LinUCT for multi-agent tree search. Evaluation compares planning and reinforcement-learning baselines on matrix games, SMAC, and SMACv2. The theoretical analysis assumes low-dimensional reward structure (NeurIPS, 2025).
 
 - **[An Efficient Algorithm for Multiagent Plan Coordination](https://www.cs.cmu.edu/~mberna/mrrg/papers/p828-cox.pdf)**: Jeffrey S. Cox and Edmund H. Durfee coordinate independently constructed plans through iterative repair of cross-agent conflicts and redundant steps. Their partial-order, causal-link framework seeks to minimize total plan steps with ground propositional operators. Evaluation uses generated problems with varying agent coupling (AAMAS, 2005).
