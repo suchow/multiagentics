@@ -680,6 +680,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[Job Market Signaling](https://www.sfu.ca/~allen/Spence.pdf)**: Michael Spence models applicants’ costly signals and employers’ productivity beliefs in a job market. Separating signals depend on lower signaling costs for more productive applicants. The model examines informational equilibria and their welfare differences (The Quarterly Journal of Economics, 1973).
+
 - **[Deliberation, Preference Uncertainty, and Voting Rules](https://doi.org/10.1017/S0003055406062113)**: David Austen-Smith and Timothy J. Feddersen analyze how voting rules and uncertainty about preferences affect incentives to disclose private information before binary committee decisions. Their formal model compares full-revelation possibilities under majority and unanimity rules (American Political Science Review, 2006; [2005 author draft](https://www.kellogg.northwestern.edu/faculty/austen-smith/htm/papers/deliberation-11-04-05.pdf)).
 
 - **[Bayesian Persuasion](https://web.stanford.edu/~gentzkow/research/BayesianPersuasion.pdf)**: Emir Kamenica and Matthew Gentzkow characterize sender-optimal information signals through distributions of posterior beliefs. The main model assumes finite states, a common prior, Bayesian receiver decisions, and sender-preferred tie-breaking. The sender commits to a disclosed signal structure and truthfully communicates its realizations (American Economic Review, 2011).
@@ -829,6 +831,8 @@
 - **[Strategy-Proofness and Arrow’s Conditions: Existence and Correspondence Theorems for Voting Procedures and Social Welfare Functions](https://www.kellogg.northwestern.edu/~/media/Files/Faculty/Research/ArticlesBookChaptersWorkingPapers/Strategy%20Proofness.ashx)**: Mark Allen Satterthwaite establishes limits on truthful preference aggregation under formal voting assumptions (1975).
 
 ### Multi-agent reinforcement learning
+
+- **[NeuPL: Neural Population Learning](https://openreview.net/references/pdf?id=SE2pK-mKJq)**: Liu et al. represent a population of policies in one network conditioned on opponent mixtures. Evaluation studies population learning in symmetric zero-sum games, including Running-with-Scissors and MuJoCo Football (ICLR, 2022).
 
 - **[SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2506.24119)**: Liu et al. train shared language-model policies through online self-play in two-player, turn-based zero-sum games. Role-conditioned return baselines support policy-gradient updates. Evaluation examines unseen games and mathematical and general reasoning benchmarks (ICLR, 2026; [revised primary preprint](https://arxiv.org/html/2506.24119v3)).
 
