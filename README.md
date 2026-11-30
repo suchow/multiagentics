@@ -1606,6 +1606,8 @@
 
 ### Robotics, swarms, and collective control
 
+- **[MECoBench: A Systematic Study of Multimodal Agent Collaboration in Embodied Environments](https://arxiv.org/abs/2606.31966)**: Liu et al. evaluate visually grounded household cooperation in VirtualHome through parallel tasks and room-partitioned tasks requiring object handoffs. They compare isolated, centralized, and decentralized coordination, team sizes, and communication under controlled action budgets. Default experiments provide object-location priors (2026 preprint).
+
 - **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)**: He et al. assign persistent coding agents to control groups within one robot. A coordinating agent manages dependencies and transfers exclusive actuator ownership between members and the lead. Physical-robot evaluation compares direct control, fixed delegation, and dynamic control allocation (2026 preprint).
 
 - **[CoCoBench: A Cooperative Coordination Benchmark for Embodied Multi-Agent Task Planning](https://arxiv.org/abs/2608.28266)**: Chen et al. introduce 897 simulated household instances with separate scores for task allocation, sequential ordering, mutual exclusion, and handoff coordination. Evaluation uses fixed high-level skills and privileged reference plans. Reference optimality is limited to the allocation setting’s skill abstraction (2026 preprint).
