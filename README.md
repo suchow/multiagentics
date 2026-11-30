@@ -1562,6 +1562,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[“I Didn’t Make the Micro Decisions”: Measuring, Inducing, and Exposing Goal-Level AI Contributions in Collaboration](https://proceedings.colm.cc/paper_files/paper/2026/hash/a375e3cb803e0d78fda4bb3933bd3a3a-Abstract-Conference.html)**: Kim et al. introduce CoTRACE to trace goal requirements across human–AI dialogue. They study collaboration logs, controlled simulations, and a user study of perceived contributions (COLM, 2026 pre-proceedings).
+
 - **[Collaborative learning in networks](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/m_w_PNAS_11.pdf)**: Winter Mason and Duncan J. Watts compare communication networks in human groups searching artificial payoff landscapes. Their experiments find better performance in shorter-path networks under the studied conditions and examine exploration and copying. Transfer to AI teams is unverified (PNAS, 2012).
 
 - **[The Jabberwocky Programming Environment for Structured Social Computing](https://hci.stanford.edu/publications/2011/Jabberwocky/jabberwocky-UIST2011.pdf)**: Ahmad, Battle, Malkani, and Kamvar combine resource management, parallel dataflow, and a scripting language for human and machine computation. Worker properties and social relationships support task routing. Application examples include product recommendations and medical-image labeling; transfer to AI teams is unverified (UIST, 2011).
