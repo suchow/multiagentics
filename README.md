@@ -1568,6 +1568,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market](https://www.princeton.edu/~mjs3/salganik_dodds_watts06_full.pdf)**: Salganik, Dodds, and Watts compare music downloads with and without displayed popularity across independent experimental markets. Social influence increases inequality and variation in song success across markets under the studied conditions. The experiment uses unfamiliar songs, free downloads, and mostly teen-interest recruits; transfer to AI teams is unverified (Science, 2006).
+
 - **[The Spread of Behavior in an Online Social Network Experiment](https://ndg.asc.upenn.edu/wp-content/uploads/2016/04/Centola-2010-Science.pdf)**: Damon Centola compares clustered-lattice and random networks with matched degree in a human experiment involving registration for a health forum. Registration spreads farther and faster in clustered networks under the studied conditions, with reinforcement from multiple neighbors. Transfer to AI teams is unverified (Science, 2010).
 
 - **[Crowds in Two Seconds: Enabling Realtime Crowd-Powered Interfaces](https://people.csail.mit.edu/msbernst/papers/adrenaline-uist2011.pdf)**: Bernstein, Brandt, Miller, and Karger recruit synchronous human crowds by paying workers to wait for task alerts on Mechanical Turk. Their rapid-refinement method narrows search using early agreement. Applications examine video-frame selection, creative generation, and low-latency voting (UIST, 2011).
