@@ -660,6 +660,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[Deliberation, Preference Uncertainty, and Voting Rules](https://doi.org/10.1017/S0003055406062113)**: David Austen-Smith and Timothy J. Feddersen analyze how voting rules and uncertainty about preferences affect incentives to disclose private information before binary committee decisions. Their formal model compares full-revelation possibilities under majority and unanimity rules (American Political Science Review, 2006; [2005 author draft](https://www.kellogg.northwestern.edu/faculty/austen-smith/htm/papers/deliberation-11-04-05.pdf)).
+
 - **[Bayesian Persuasion](https://web.stanford.edu/~gentzkow/research/BayesianPersuasion.pdf)**: Emir Kamenica and Matthew Gentzkow characterize sender-optimal information signals through distributions of posterior beliefs. The main model assumes finite states, a common prior, Bayesian receiver decisions, and sender-preferred tie-breaking. The sender commits to a disclosed signal structure and truthfully communicates its realizations (American Economic Review, 2011).
 
 - **[Correlated Equilibrium as an Expression of Bayesian Rationality](https://ranger.uta.edu/~weems/NOTES6319/PAPERSTWO/aumann.corrEq.pdf)**: Robert J. Aumann derives correlated equilibrium from Bayesian payoff maximization in a finite information model with a common prior. Each player knows its own action and maximizes conditional expected payoff at every state (Econometrica, 1987).
