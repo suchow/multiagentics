@@ -1546,6 +1546,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Chorus: A Crowd-Powered Conversational Assistant](https://www.cs.cmu.edu/~jbigham/pubs/pdfs/2013/chorus.pdf)**: Lasecki et al. coordinate human crowd workers through response proposals, voting, incentives, and curated shared memory to provide a single conversational interface. Evaluation uses human users and crowd workers (UIST, 2013).
+
 - **[Toward a mechanistic psychology of dialogue](https://www.pure.ed.ac.uk/ws/portalfiles/portal/11823730/Toward_a_mechanistic_psychology_of_dialogue.pdf)**: Martin J. Pickering and Simon Garrod propose an interactive-alignment account of human dialogue, in which interlocutors’ linguistic representations align at multiple levels through largely automatic processes (Behavioral and Brain Sciences, 2004).
 
 - **[The Group Polarization Phenomenon](https://pub-fb5027e0bdfb4fc4ab71242ed2116543.r2.dev/uploads/GroupPolarizationPhenomenon.pdf)**: David G. Myers and Helmut Lamm review human experiments in which discussion strengthens an initially dominant average response. They compare interpersonal-comparison and informational-influence accounts of group polarization (Psychological Bulletin, 1976; published-paper scan).
