@@ -644,6 +644,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[Epistemic Democracy: Generalizing the Condorcet Jury Theorem](https://personal.lse.ac.uk/list/PDF-files/listgoodin.pdf)**: Christian List and Robert E. Goodin extend the jury theorem to plurality voting over multiple options. With independent votes drawn from a common distribution in which the correct option is more probable than each wrong option, its probability of winning approaches one as the electorate grows (Journal of Political Philosophy, 2001; author preprint).
+
 - **[Stochastic Uncoupled Dynamics and Nash Equilibrium](https://math.huji.ac.il/~hart/papers/uncoupl-st.pdf)**: Sergiu Hart and Andreu Mas-Colell study stochastic learning in finite repeated games where players observe everyone’s actions but know only their own payoff functions. They construct stationary procedures with two-period recall that converge almost surely to pure Nash equilibria when these exist (Games and Economic Behavior, 2006).
 
 - **[Uncoupled Dynamics Do Not Lead to Nash Equilibrium](https://math.huji.ac.il/hart/abs/uncoupl.html)**: Sergiu Hart and Andreu Mas-Colell establish limits on Nash convergence when each player’s updates depend only on its own payoff function and the current strategy profile. The result concerns continuously differentiable continuous-time dynamics with hyperbolic, asymptotically stable equilibria; it includes games with a unique Nash equilibrium. The linked author page provides a proof clarification (American Economic Review, 2003).
