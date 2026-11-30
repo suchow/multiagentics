@@ -1022,6 +1022,8 @@
 
 ### Communication and emergent language
 
+- **[Predicting Pragmatic Reasoning in Language Games](https://langcog.stanford.edu/papers_new/frank-2012-science.pdf)**: Michael C. Frank and Noah D. Goodman model referential interpretation through Bayesian inference about informative speakers and measured contextual salience. Evaluation uses human judgments in simple object-reference games with shared vocabulary and context (Science, 2012).
+
 - **[Countering Language Drift with Seeded Iterated Learning](https://proceedings.mlr.press/v119/lu20c/lu20c.pdf)**: Lu et al. alternate task-driven teacher training with student imitation of generated examples to limit language drift in pretrained agents. Evaluation uses a one-turn Lewis signaling game and a French–German translation game (ICML, 2020).
 
 - **[Operational Specification of a Commitment-Based Agent Communication Language](https://people.lu.usi.ch/fornaran/papers/AAMAS02_fornara_colombetti.pdf)**: Nicoletta Fornara and Marco Colombetti specify social commitments as objects with explicit states and operations. Conditional commitments and precommitments define speech-act meanings. A negotiation protocol illustrates these definitions. The model uses formal temporal propositions and observable commitment objects (AAMAS, 2002).
@@ -1569,6 +1571,8 @@
 - **[Evaluating Generalization Capabilities of LLM-Based Agents in Mixed-Motive Scenarios Using Concordia](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html)**: Smith et al. evaluate cooperation across unfamiliar partners and scenarios in the Concordia Contest (NeurIPS Datasets and Benchmarks, 2025; [preprint](https://arxiv.org/abs/2512.03318)).
 
 ### Human teamwork and collective intelligence
+
+- **[Institutional Ecology, ‘Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39](https://criticalmanagement.uniud.it/fileadmin/user_upload/documents/Star__Griesemer_1989.pdf)**: Susan Leigh Star and James R. Griesemer analyze cooperation among museum researchers, amateur collectors, and administrators through standardized methods and shared artifacts interpreted differently across groups. Their historical case distinguishes repositories, ideal types, coincident boundaries, and standardized forms. This is adjacent human-coordination theory (Social Studies of Science, 1989).
 
 - **[RNA design rules from a massive open laboratory](https://pmc.ncbi.nlm.nih.gov/articles/PMC3926058/)**: Lee et al. and EteRNA Participants combine community RNA design and voting with repeated wet-laboratory feedback. Participant design rules are incorporated into EteRNABot and evaluated on additional RNA secondary-structure targets. The study concerns in vitro design and selected targets (PNAS, 2014; corrected author list).
 
