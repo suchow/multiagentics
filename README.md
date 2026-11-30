@@ -1564,6 +1564,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Crowds in Two Seconds: Enabling Realtime Crowd-Powered Interfaces](https://people.csail.mit.edu/msbernst/papers/adrenaline-uist2011.pdf)**: Bernstein, Brandt, Miller, and Karger recruit synchronous human crowds by paying workers to wait for task alerts on Mechanical Turk. Their rapid-refinement method narrows search using early agreement. Applications examine video-frame selection, creative generation, and low-latency voting (UIST, 2011).
+
 - **[“I Didn’t Make the Micro Decisions”: Measuring, Inducing, and Exposing Goal-Level AI Contributions in Collaboration](https://proceedings.colm.cc/paper_files/paper/2026/hash/a375e3cb803e0d78fda4bb3933bd3a3a-Abstract-Conference.html)**: Kim et al. introduce CoTRACE to trace goal requirements across human–AI dialogue. They study collaboration logs, controlled simulations, and a user study of perceived contributions (COLM, 2026 pre-proceedings).
 
 - **[Collaborative learning in networks](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/m_w_PNAS_11.pdf)**: Winter Mason and Duncan J. Watts compare communication networks in human groups searching artificial payoff landscapes. Their experiments find better performance in shorter-path networks under the studied conditions and examine exploration and copying. Transfer to AI teams is unverified (PNAS, 2012).
