@@ -343,6 +343,8 @@
 
 ### Agent foundations and architectures
 
+- **[A Glimpse of Truth Maintenance](https://ijcai.org/proceedings/1979/51)**: Jon Doyle records belief justifications and updates dependent conclusions when assumptions change. Dependency-directed backtracking traces explicitly marked contradictions to supporting assumptions and records incompatible assumption sets. This is an adjacent foundation for belief maintenance (IJCAI, 1979).
+
 - **[Teleo-Reactive Programs for Agent Control](https://arxiv.org/abs/cs/9401101)**: Nils J. Nilsson introduces agent control through continuously evaluated condition–action rules, hierarchical composition, parameter binding, and recursion. Examples use simulated and physical mobile robots (JAIR, 1994; individual-agent control foundation).
 
 - **[Integrating Agent Interaction into a Planner-Reactor Architecture](https://cdn.aaai.org/Workshops/1994/WS-94-02/WS94-02-015.pdf)**: Jörg P. Müller and Markus Pischel describe InteRRaP, combining reactive behavior, local planning, and a cooperation layer for joint planning and conflict resolution. Evaluation uses simulated forklifts in a grid-based loading dock with simplified mechanical control and trajectory planning (AAAI workshop report, 1994).
@@ -825,6 +827,8 @@
 - **[Strategy-Proofness and Arrow’s Conditions: Existence and Correspondence Theorems for Voting Procedures and Social Welfare Functions](https://www.kellogg.northwestern.edu/~/media/Files/Faculty/Research/ArticlesBookChaptersWorkingPapers/Strategy%20Proofness.ashx)**: Mark Allen Satterthwaite establishes limits on truthful preference aggregation under formal voting assumptions (1975).
 
 ### Multi-agent reinforcement learning
+
+- **[SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2506.24119)**: Liu et al. train shared language-model policies through online self-play in two-player, turn-based zero-sum games. Role-conditioned return baselines support policy-gradient updates. Evaluation examines unseen games and mathematical and general reasoning benchmarks (ICLR, 2026; [revised primary preprint](https://arxiv.org/html/2506.24119v3)).
 
 - **[Coordinating Multi-Agent Reinforcement Learning with Limited Communication](https://www.ifaamas.org/Proceedings/aamas2013/docs/p1101.pdf)**: Chongjie Zhang and Victor Lesser co-adapt value learning and coordination sets using estimates of loss from omitted coordination. The approach uses factored states and rewards, known interaction neighborhoods, and communication during learning. Simulated sensor-tracking experiments compare rewards and message counts; system-level degradation can exceed the local loss threshold (AAMAS, 2013).
 
