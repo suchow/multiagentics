@@ -990,6 +990,8 @@
 
 ### Communication and emergent language
 
+- **[Discourse Obligations in Dialogue Processing](https://aclanthology.org/P94-1001/)**: David R. Traum and James F. Allen model discourse obligations alongside goals and intentions to account for question responses and conversational repair. Their rule-based account permits obligations to conflict with an agent’s goals and be violated (ACL, 1994).
+
 - **[Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication](https://arxiv.org/abs/2611.29112)**: Soumyabrata Chaudhuri and Joydeep Ghosh evaluate agents with separate visual viewpoints that send word-limited messages to an image-blind listener answering spatial questions. The benchmark separates blind-answerable, single-view, and multi-view questions using model-based certification. Certification depends on the selected models; most experiments use a shared backbone (2026 preprint).
 
 - **[Flexible Protocol Specification and Execution: Applying Event Calculus Planning using Commitments](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/aamas-02-protocols.pdf)**: Pınar Yolum and Munindar P. Singh represent protocol actions as operations on social commitments and use an event-calculus planner to generate execution paths. A simplified NetBill purchasing example illustrates alternative interactions. Runtime planning requires agents capable of processing the supplied logical rules (AAMAS, 2002).
