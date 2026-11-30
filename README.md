@@ -804,6 +804,8 @@
 
 ### Multi-agent reinforcement learning
 
+- **[Half Field Offense: An Environment for Multiagent Learning and Ad Hoc Teamwork](https://www.cs.utexas.edu/~pstone/Papers/bib2html-links/ALA16-hausknecht.pdf)**: Hausknecht et al. release a RoboCup 2D soccer benchmark with configurable teammates and opponents, multiple observation and action interfaces, and inter-agent communication. Benchmark experiments evaluate learning agents on simulated scoring and defending tasks (AAMAS Adaptive Learning Agents Workshop, 2016).
+
 - **[MADiff: Offline Multi-agent Learning with Diffusion Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/07e278a120830b10aae20cc600a8c07b-Abstract-Conference.html)**: Zhu et al. train an attention-based diffusion model on offline multi-agent trajectories for decentralized policies and centralized control. Decentralized agents jointly predict their own and teammates’ trajectories (NeurIPS, 2024).
 
 - **[Sable: a Performant, Efficient and Scalable Sequence Model for MARL](https://proceedings.mlr.press/v267/mahjoub25a.html)**: Mahjoub et al. adapt retention for centralized cooperative MARL, processing joint observations and generating actions sequentially with temporal memory. Evaluation compares task performance and memory use across six suites, with separate large-agent experiments (ICML, 2025).
@@ -1549,6 +1551,8 @@
 - **[Evaluating Generalization Capabilities of LLM-Based Agents in Mixed-Motive Scenarios Using Concordia](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html)**: Smith et al. evaluate cooperation across unfamiliar partners and scenarios in the Concordia Contest (NeurIPS Datasets and Benchmarks, 2025; [preprint](https://arxiv.org/abs/2512.03318)).
 
 ### Human teamwork and collective intelligence
+
+- **[Collaborative learning in networks](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/m_w_PNAS_11.pdf)**: Winter Mason and Duncan J. Watts compare communication networks in human groups searching artificial payoff landscapes. Their experiments find better performance in shorter-path networks under the studied conditions and examine exploration and copying. Transfer to AI teams is unverified (PNAS, 2012).
 
 - **[The Jabberwocky Programming Environment for Structured Social Computing](https://hci.stanford.edu/publications/2011/Jabberwocky/jabberwocky-UIST2011.pdf)**: Ahmad, Battle, Malkani, and Kamvar combine resource management, parallel dataflow, and a scripting language for human and machine computation. Worker properties and social relationships support task routing. Application examples include product recommendations and medical-image labeling; transfer to AI teams is unverified (UIST, 2011).
 
