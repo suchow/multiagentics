@@ -595,6 +595,8 @@
 
 ### Distributed systems and consensus
 
+- **[Sharing Memory Robustly in Message-Passing Systems](https://groups.csail.mit.edu/tds/papers/Attiya/JACM95.pdf)**: Hagit Attiya, Amotz Bar-Noy, and Danny Dolev emulate atomic single-writer, multi-reader registers through labeled values and majority acknowledgments in asynchronous message-passing systems. Their processor- and link-failure models require eventual communication with a nonfaulty majority (Journal of the ACM, 1995).
+
 - **[Gossip-Based Computation of Aggregate Information](https://www.cs.cornell.edu/johannes/papers/2003/focs2003-gossip.pdf)**: Kempe, Dobra, and Gehrke develop gossip protocols for distributed sums, averages, samples, and quantiles. Push-Sum exchanges paired sums and weights and estimates averages through their ratio. The basic protocol uses synchronous rounds and uniform random targets; its message-loss handling requires detecting undelivered messages and returning their mass to the sender (FOCS, 2003).
 
 - **[EXTRA: An Exact First-Order Algorithm for Decentralized Consensus Optimization](https://epubs.siam.org/doi/10.1137/14096668X)**: Wei Shi, Qing Ling, Gang Wu, and Wotao Yin introduce synchronous decentralized consensus optimization using fixed stepsizes and successive gradient differences. Convergence depends on convexity, smoothness, mixing-matrix, and stepsize assumptions (SIAM Journal on Optimization, 2015; [author manuscript](https://ww3.math.ucla.edu/camreport/cam14-34.pdf)).
@@ -1217,6 +1219,8 @@
 - **[How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)**: Anthropic's engineering write-up describes an orchestrator-worker architecture in which a lead agent spawns subagents for parallel research (2025).
 
 ### Debate, reasoning, and aggregation
+
+- **[Graduality in Argumentation](https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume23/cayrol05a.pdf)**: Claudette Cayrol and Marie-Christine Lagasquie-Schiex define graded valuations and acceptability classes for abstract argumentation. Their local and global approaches compare arguments through attacker values and attack–defense branches. The framework uses abstract attack graphs without modeling arguments’ internal structure (JAIR, 2005).
 
 - **[Neural Network Ensembles, Cross Validation, and Active Learning](https://papers.neurips.cc/paper/1994/file/b8c37e33defde51cf91e1e03e51657da-Paper.pdf)**: Anders Krogh and Jesper Vedelsby relate a regression ensemble’s squared error to its members’ weighted average error and disagreement, using positive weights that sum to one. They use this decomposition for error estimation, ensemble weighting, and active learning (NIPS, 1994; adjacent ensemble foundation).
 
