@@ -595,6 +595,8 @@
 
 ### Distributed systems and consensus
 
+- **[Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services](https://www.comp.nus.edu.sg/~gilbert/pubs/BrewersConjecture-SigAct.pdf)**: Seth Gilbert and Nancy Lynch prove that an asynchronous read/write service cannot guarantee both linearizability and a response to every request at nonfailing nodes when partitions may lose arbitrarily many messages. They also examine weaker guarantees under partial synchrony (ACM SIGACT News, 2002).
+
 - **[Sharing Memory Robustly in Message-Passing Systems](https://groups.csail.mit.edu/tds/papers/Attiya/JACM95.pdf)**: Hagit Attiya, Amotz Bar-Noy, and Danny Dolev emulate atomic single-writer, multi-reader registers through labeled values and majority acknowledgments in asynchronous message-passing systems. Their processor- and link-failure models require eventual communication with a nonfaulty majority (Journal of the ACM, 1995).
 
 - **[Gossip-Based Computation of Aggregate Information](https://www.cs.cornell.edu/johannes/papers/2003/focs2003-gossip.pdf)**: Kempe, Dobra, and Gehrke develop gossip protocols for distributed sums, averages, samples, and quantiles. Push-Sum exchanges paired sums and weights and estimates averages through their ratio. The basic protocol uses synchronous rounds and uniform random targets; its message-loss handling requires detecting undelivered messages and returning their mass to the sender (FOCS, 2003).
@@ -819,6 +821,8 @@
 - **[Strategy-Proofness and Arrow’s Conditions: Existence and Correspondence Theorems for Voting Procedures and Social Welfare Functions](https://www.kellogg.northwestern.edu/~/media/Files/Faculty/Research/ArticlesBookChaptersWorkingPapers/Strategy%20Proofness.ashx)**: Mark Allen Satterthwaite establishes limits on truthful preference aggregation under formal voting assumptions (1975).
 
 ### Multi-agent reinforcement learning
+
+- **[MAPoRL2: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning](https://aclanthology.org/2025.acl-long.1459/)**: Park et al. co-train discussing language models through reinforcement learning with verifier rewards and incentives for answer revision and peer influence. Evaluation uses mathematical reasoning and natural-language inference tasks with 3B–8B models and majority-vote outputs (ACL, 2025).
 
 - **[Half Field Offense: An Environment for Multiagent Learning and Ad Hoc Teamwork](https://www.cs.utexas.edu/~pstone/Papers/bib2html-links/ALA16-hausknecht.pdf)**: Hausknecht et al. release a RoboCup 2D soccer benchmark with configurable teammates and opponents, multiple observation and action interfaces, and inter-agent communication. Benchmark experiments evaluate learning agents on simulated scoring and defending tasks (AAMAS Adaptive Learning Agents Workshop, 2016).
 
