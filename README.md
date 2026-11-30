@@ -768,6 +768,8 @@
 
 ### Multi-agent reinforcement learning
 
+- **[Lenient Learners in Cooperative Multiagent Systems](https://people.cs.gmu.edu/~sean/papers/aamas06variable-short.pdf)**: Panait, Sullivan, and Luke introduce variable lenience in cooperative coevolution and single-state reinforcement learning. Lower rewards are initially ignored more often, with lenience decreasing during learning. Evaluation uses two-agent coordination games, including stochastic rewards; the coevolution schedule is a proof of concept (AAMAS, 2006).
+
 - **[Extending Q-Learning to General Adaptive Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2003/hash/e71e5cd119bbc5797164fb0cd7fd94a4-Abstract.html)**: Gerald Tesauro introduces Hyper-Q, which learns values over mixed strategies and estimates other agents’ strategies from observed actions. Evaluation uses Rock-Paper-Scissors against gradient-ascent and policy-hill-climbing opponents. Opponents’ payoffs and learning algorithms are unknown (NIPS, 2003).
 
 - **[Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models](https://arxiv.org/abs/2611.31821)**: He et al. study supervised fine-tuning and reinforcement learning from rule-derived outcomes in hidden-role team games. They compare single-seat, whole-team, and self-play training, with evaluation on held-out games and an unseen opponent (2026 preprint).
