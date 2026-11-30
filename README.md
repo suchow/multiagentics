@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[An introduction to argumentation semantics](https://pietro-baroni.unibs.it/paperpages/RI-26.htm)**: Pietro Baroni, Martin Caminada, and Massimiliano Giacomin survey abstract-argumentation semantics through extension-based and labelling-based approaches. They compare acceptance criteria, evaluation properties, and notions of justification and skepticism (The Knowledge Engineering Review, 2011; author metadata and abstract).
+
 - **[Speech Acts: An Essay in the Philosophy of Language](https://www.cambridge.org/core/books/speech-acts/D2D7B03E472C8A390ED60B86E08640E7)**: John R. Searle develops a rule-based account of speech acts, distinguishing kinds of communicative acts and relating their performance conditions to semantic rules. This is philosophical background for agent communication (Cambridge University Press, 1969; publisher metadata, contents, and chapter summary).
 
 - **[Administrative Behavior](https://www.simonandschuster.com/books/Administrative-Behavior-4th-Edition/Herbert-A-Simon/9780684835822)**: Herbert A. Simon analyzes organizations through participants’ decision-making, including authority, communication, and organizational identification (originally 1947; linked fourth edition, 1997; publisher description and excerpt).
