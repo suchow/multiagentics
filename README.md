@@ -1048,6 +1048,8 @@
 
 ### Communication and emergent language
 
+- **[A Language/Action Perspective on the Design of Cooperative Work](https://perso.lisn.upsaclay.fr/mbl/ENS/CSCW/2018/papers/Winograd-HCI87.pdf)**: Terry Winograd analyzes human cooperative work through requests, promises, and conversational commitments. The Coordinator tracks conversation states through user-declared message types and human interpretation of content (Human–Computer Interaction, 1987; linked issue dated 1987–1988).
+
 - **[Synthesis of Communication Policies for Multi-Agent Systems Robust to Communication Restrictions](https://ijcai.org/proceedings/2025/30)**: Saleh Soudijani and Rayna Dimitrova jointly synthesize action and communication policies for reach-avoid objectives using supplied public information. Their finite-model approach assumes independent local transitions and a fixed limit on communicating agents. Selected agents exchange full local states. Evaluation uses four three-agent navigation scenarios (IJCAI, 2025).
 
 - **[Predicting Pragmatic Reasoning in Language Games](https://langcog.stanford.edu/papers_new/frank-2012-science.pdf)**: Michael C. Frank and Noah D. Goodman model referential interpretation through Bayesian inference about informative speakers and measured contextual salience. Evaluation uses human judgments in simple object-reference games with shared vocabulary and context (Science, 2012).
@@ -1769,6 +1771,8 @@
 - **[Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm](https://crowdsourcing-class.org/readings/downloads/ml/EM.pdf)**: Dawid and Skene estimate observer-specific errors without known true labels, providing a statistical model for aggregating fallible judgments (1979).
 
 ### Robotics, swarms, and collective control
+
+- **[CAML: Collaborative Auxiliary Modality Learning for Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d46662aa53e78a62afd980a29e0c37ed-Abstract-Conference.html)**: Liu et al. distill multimodal collaborative predictors into models using fewer sensor modalities at test time. Agents share embeddings during inference. Evaluation uses simulated connected-vehicle decisions and recorded aerial–ground robot semantic-segmentation data (NeurIPS, 2025).
 
 - **[Towards Efficient LLM Grounding for Embodied Multi-Agent Collaboration](https://aclanthology.org/2025.findings-acl.84/)**: Zhang et al. use learned joint or sequential advantage estimates to guide language-model plan revision. Evaluation uses adapted Overcooked-AI and DV-RoCoBench scenarios. Critics require collected trajectories, including expert-policy data in Overcooked (Findings of ACL, 2025).
 
