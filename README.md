@@ -1016,6 +1016,8 @@
 
 ### Communication and emergent language
 
+- **[Countering Language Drift with Seeded Iterated Learning](https://proceedings.mlr.press/v119/lu20c/lu20c.pdf)**: Lu et al. alternate task-driven teacher training with student imitation of generated examples to limit language drift in pretrained agents. Evaluation uses a one-turn Lewis signaling game and a French–German translation game (ICML, 2020).
+
 - **[Operational Specification of a Commitment-Based Agent Communication Language](https://people.lu.usi.ch/fornaran/papers/AAMAS02_fornara_colombetti.pdf)**: Nicoletta Fornara and Marco Colombetti specify social commitments as objects with explicit states and operations. Conditional commitments and precommitments define speech-act meanings. A negotiation protocol illustrates these definitions. The model uses formal temporal propositions and observable commitment objects (AAMAS, 2002).
 
 - **[Discourse Obligations in Dialogue Processing](https://aclanthology.org/P94-1001/)**: David R. Traum and James F. Allen model discourse obligations alongside goals and intentions to account for question responses and conversational repair. Their rule-based account permits obligations to conflict with an agent’s goals and be violated (ACL, 1994).
