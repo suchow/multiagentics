@@ -1194,6 +1194,8 @@
 
 ### Evaluation and failure analysis
 
+- **[From Process Loss to Assembly Bonus: Human-Grounded Diagnosis of Multi-Agent LLM Collaboration](https://aclanthology.org/2026.findings-emnlp.1341/)**: Tak et al. compare human group chats with LLM deliberation on Wason-style reasoning, matching interaction affordances. They measure gains relative to average and best initial answers, minority-signal preservation, and consensus timing, then test additional reasoning tasks (Findings of EMNLP, 2026).
+
 - **[Phantom Consensus: Measuring Social Reasoning in Multi-Agent LLM Decision-Making](https://arxiv.org/abs/2611.08971)**: Sheshanarayana et al. introduce PHANTOM-Bench to compare separately elicited judgments, public decisions after ambiguous peer signals, reported estimates of others’ judgments, and recovery after revealing recorded decisions. Evaluation uses nine models and includes neutral-text and explicit-vote controls (2026 preprint).
 
 - **[TandemBench: Benchmarking Decision Models for Multi-Agent Collaboration](https://arxiv.org/abs/2611.05827)**: Li, Feng, and Qin evaluate team-plan selection and optimality verification through 1,200 questions in multi-agent cooking scenarios. Models receive complete global information and candidate plans; reference answers use execution and exact search (2026 preprint).
