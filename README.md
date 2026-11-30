@@ -1244,6 +1244,8 @@
 
 ### Evaluation and failure analysis
 
+- **[MAGMA-Bench: Evaluating Long-Horizon Embodied Agents under Dynamic Tasks and Execution Failures](https://arxiv.org/pdf/2610.13534)**: Bernat et al. evaluate task-level planning across 12 scenario families with one to three robots under execution failures, interruptions, and changing goals. Structured observations and skill calls abstract perception and motor control. Evaluation focuses on centralized policies; frontier-model comparisons use a 215-episode coverage subset with one semantic realization (2026 preprint).
+
 - **[Patterns and problems in emerging multiagent systems](https://www.anthropic.com/research/multiagent-systems)**: Anthropic’s Frontier Red Team studies coordination, conformity, unreliable peer reports, and incompatible goals in controlled multiagent experiments. Software-search and game-development cases examine shared forums, repositories, organizational prompts, and model differences (Anthropic research report, August 2026).
 
 - **[From Process Loss to Assembly Bonus: Human-Grounded Diagnosis of Multi-Agent LLM Collaboration](https://aclanthology.org/2026.findings-emnlp.1341/)**: Tak et al. compare human group chats with LLM deliberation on Wason-style reasoning, matching interaction affordances. They measure gains relative to average and best initial answers, minority-signal preservation, and consensus timing, then test additional reasoning tasks (Findings of EMNLP, 2026).
