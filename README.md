@@ -1550,6 +1550,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[The Jabberwocky Programming Environment for Structured Social Computing](https://hci.stanford.edu/publications/2011/Jabberwocky/jabberwocky-UIST2011.pdf)**: Ahmad, Battle, Malkani, and Kamvar combine resource management, parallel dataflow, and a scripting language for human and machine computation. Worker properties and social relationships support task routing. Application examples include product recommendations and medical-image labeling; transfer to AI teams is unverified (UIST, 2011).
+
 - **[Chorus: A Crowd-Powered Conversational Assistant](https://www.cs.cmu.edu/~jbigham/pubs/pdfs/2013/chorus.pdf)**: Lasecki et al. coordinate human crowd workers through response proposals, voting, incentives, and curated shared memory to provide a single conversational interface. Evaluation uses human users and crowd workers (UIST, 2013).
 
 - **[Toward a mechanistic psychology of dialogue](https://www.pure.ed.ac.uk/ws/portalfiles/portal/11823730/Toward_a_mechanistic_psychology_of_dialogue.pdf)**: Martin J. Pickering and Simon Garrod propose an interactive-alignment account of human dialogue, in which interlocutors’ linguistic representations align at multiple levels through largely automatic processes (Behavioral and Brain Sciences, 2004).
