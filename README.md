@@ -577,6 +577,8 @@
 
 ### Distributed systems and consensus
 
+- **[Complexity of Network Synchronization](https://groups.csail.mit.edu/tds/papers/Awerbuch/JACM85.pdf)**: Baruch Awerbuch introduces synchronizers for simulating synchronous distributed algorithms on asynchronous message-passing networks and analyzes communication–time trade-offs. The model assumes reliable delivery with finite unpredictable delays and does not address failures (Journal of the ACM, 1985).
+
 - **[Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent](https://proceedings.neurips.cc/paper_files/paper/2017/hash/f75526659f31040afeb61cb7133e4e6d-Abstract.html)**: Lian et al. study decentralized parallel stochastic gradient descent through neighbor communication and local model updates. They compare computation and communication costs with centralized methods and evaluate implementations under different network conditions (NIPS, 2017; adjacent distributed-learning foundation).
 
 - **[An Improved Algorithm for Decentralized Extrema-Finding in Circular Configurations of Processes](https://www.cs.mcgill.ca/~carl/changandroberts.pdf)**: Ernest Chang and Rosemary Roberts elect the highest-numbered process in a unidirectional ring by forwarding larger identifiers and discarding smaller ones. Processes have unique identifiers and need no prior knowledge of ring size. Process failures can prevent election (Communications of the ACM, 1979).
