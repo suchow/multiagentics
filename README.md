@@ -1210,6 +1210,8 @@
 
 ### Debate, reasoning, and aggregation
 
+- **[Neural Network Ensembles, Cross Validation, and Active Learning](https://papers.neurips.cc/paper/1994/file/b8c37e33defde51cf91e1e03e51657da-Paper.pdf)**: Anders Krogh and Jesper Vedelsby relate a regression ensemble’s squared error to its members’ weighted average error and disagreement, using positive weights that sum to one. They use this decomposition for error estimation, ensemble weighting, and active learning (NIPS, 1994; adjacent ensemble foundation).
+
 - **[Stacked generalization](https://doi.org/10.1016/S0893-6080(05)80023-1)**: David H. Wolpert trains a higher-level generalizer from predictions made on held-out data by lower-level generalizers. This is an adjacent foundation for learned aggregation of multiple predictors (Neural Networks, 1992; publisher abstract).
 
 - **[GAVEL: Evidence-Contract Debate with Mechanized Scrutiny for Provenance-Grounded Fact-Checking](https://aclanthology.org/2026.findings-acl.1789/)**: Xu, Li, and Sheng bind debaters’ atomic claims to retrieved evidence units. Deterministic checks validate citation identifiers and quoted spans; an LLM scrutinizer and judge assess arguments. Evaluation uses FEVEROUS and HOVER with shared Wikipedia retrieval. Citation checks do not establish semantic entailment (Findings of ACL, 2026).
