@@ -1660,6 +1660,9 @@
 
 ### Robotics, swarms, and collective control
 
+- **[Fixed Response Thresholds and the Regulation of Division of Labor in Insect Societies](https://www.sciencedirect.com/science/article/pii/S0092824098900416)**: Eric Bonabeau, Guy Theraulaz, and Jean-Louis Deneubourg model insect division of labor through heterogeneous fixed response thresholds to task-associated stimuli (Bulletin of Mathematical Biology, 1998; publisher abstract).
+- **[Response thresholds alone cannot explain empirical patterns of division of labor in social insects](https://ctarnita.scholar.princeton.edu/sites/g/files/toruqf2676/files/journal.pbio_.3001269.pdf)**: Ulrich et al. test response-threshold predictions in clonal raider ants. Threshold variation alone misses several observed mixing effects; an expanded model adds worker-efficiency and larval-demand variation (PLOS Biology, 2021).
+
 - **[Emergent Behavior in Flocks](https://people.mpi-inf.mpg.de/~mehlhorn/SeminarEvolvability/CuckerSmale.pdf)**: Felipe Cucker and Steve Smale analyze continuous- and discrete-time velocity alignment with distance-decaying influence on a complete weighted graph. Common-velocity convergence depends on model parameters and, in some regimes, initial positions and velocities (IEEE Transactions on Automatic Control, 2007).
 
 - **[Information Flow and Cooperative Control of Vehicle Formations](https://authors.library.caltech.edu/records/kh9pq-wj662)**: J. Alexander Fax and Richard M. Murray relate communication topology to formation stability for identical vehicles with linear time-invariant dynamics. Their information-flow design separates graph-dependent coordination from individual-vehicle control under specified graph and controller assumptions (IEEE Transactions on Automatic Control, 2004).
