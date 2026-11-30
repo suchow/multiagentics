@@ -1510,6 +1510,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[We Are Dynamo: Overcoming Stalling and Friction in Collective Action for Crowd Workers](https://hci.stanford.edu/publications/2015/dynamo/DynamoCHI2015.pdf)**: Salehi et al. study collective action among Mechanical Turk workers and introduce Dynamo for proposing issues, discussion, and mobilization. Three vignettes from two cases examine loss of momentum, conflict, and organizer interventions (CHI, 2015; qualitative human evidence).
+
 - **[Facts and Figuring: An Experimental Investigation of Network Structure and Performance in Information and Solution Spaces](https://pubsonline.informs.org/doi/10.1287/orsc.2015.0980)**: Shore, Bernstein, and Lazer vary communication networks in 16-person human problem-solving experiments. They distinguish information search from solution search and examine how clustering affects these activities differently. Transfer to AI teams is unverified (Organization Science, 2015).
 
 - **[Ironies of Automation](https://tc.ifac-control.org/4/1/newsletter/ironies-of-automation/view)**: Lisanne Bainbridge examines human supervision and manual takeover in automated industrial processes, including monitoring demands and maintenance of operator skills. The paper discusses design and training implications for human–computer collaboration (Automatica, 1983).
