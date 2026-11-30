@@ -1202,6 +1202,8 @@
 
 ### Evaluation and failure analysis
 
+- **[Patterns and problems in emerging multiagent systems](https://www.anthropic.com/research/multiagent-systems)**: Anthropic’s Frontier Red Team studies coordination, conformity, unreliable peer reports, and incompatible goals in controlled multiagent experiments. Software-search and game-development cases examine shared forums, repositories, organizational prompts, and model differences (Anthropic research report, August 2026).
+
 - **[From Process Loss to Assembly Bonus: Human-Grounded Diagnosis of Multi-Agent LLM Collaboration](https://aclanthology.org/2026.findings-emnlp.1341/)**: Tak et al. compare human group chats with LLM deliberation on Wason-style reasoning, matching interaction affordances. They measure gains relative to average and best initial answers, minority-signal preservation, and consensus timing, then test additional reasoning tasks (Findings of EMNLP, 2026).
 
 - **[Phantom Consensus: Measuring Social Reasoning in Multi-Agent LLM Decision-Making](https://arxiv.org/abs/2611.08971)**: Sheshanarayana et al. introduce PHANTOM-Bench to compare separately elicited judgments, public decisions after ambiguous peer signals, reported estimates of others’ judgments, and recovery after revealing recorded decisions. Evaluation uses nine models and includes neutral-text and explicit-vote controls (2026 preprint).
