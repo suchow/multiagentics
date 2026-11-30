@@ -343,6 +343,8 @@
 
 ### Agent foundations and architectures
 
+- **[On the Complexity of Decentralized Decision Making and Detection Problems](https://www.mit.edu/~jnt/Papers/J008-85-ma-dec_compl.pdf)**: John N. Tsitsiklis and Michael Athans analyze finite decentralized decision and detection problems. They establish NP-completeness results and identify tractable restricted cases. Their two-sensor binary-message detection model admits polynomial solution under conditional independence with an AND-rule fusion center (IEEE Transactions on Automatic Control, 1985).
+
 - **[A Glimpse of Truth Maintenance](https://ijcai.org/proceedings/1979/51)**: Jon Doyle records belief justifications and updates dependent conclusions when assumptions change. Dependency-directed backtracking traces explicitly marked contradictions to supporting assumptions and records incompatible assumption sets. This is an adjacent foundation for belief maintenance (IJCAI, 1979).
 
 - **[Teleo-Reactive Programs for Agent Control](https://arxiv.org/abs/cs/9401101)**: Nils J. Nilsson introduces agent control through continuously evaluated condition–action rules, hierarchical composition, parameter binding, and recursion. Examples use simulated and physical mobile robots (JAIR, 1994; individual-agent control foundation).
@@ -1771,6 +1773,8 @@
 - **[Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm](https://crowdsourcing-class.org/readings/downloads/ml/EM.pdf)**: Dawid and Skene estimate observer-specific errors without known true labels, providing a statistical model for aggregating fallible judgments (1979).
 
 ### Robotics, swarms, and collective control
+
+- **[GauDP: Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies](https://papers.neurips.cc/paper_files/paper/2025/hash/0895de150660b6c2aef9b0f098cb1dcd-Abstract-Conference.html)**: Wang et al. reconstruct shared 3D Gaussian scene representations from multiple RGB views for collaborative diffusion policies. Reconstruction fine-tuning uses depth maps and camera poses. Evaluation uses six RoboFactory tasks with two to four arms and three physical robot tasks (NeurIPS, 2025).
 
 - **[CAML: Collaborative Auxiliary Modality Learning for Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d46662aa53e78a62afd980a29e0c37ed-Abstract-Conference.html)**: Liu et al. distill multimodal collaborative predictors into models using fewer sensor modalities at test time. Agents share embeddings during inference. Evaluation uses simulated connected-vehicle decisions and recorded aerial–ground robot semantic-segmentation data (NeurIPS, 2025).
 
