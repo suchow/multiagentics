@@ -1230,6 +1230,8 @@
 
 ### Debate, reasoning, and aggregation
 
+- **[MAGDi: Structured Distillation of Multi-Agent Interaction Graphs Improves Reasoning in Smaller Language Models](https://proceedings.mlr.press/v235/chen24ah.html)**: Chen et al. distill multi-agent discussion graphs into smaller language models using correct reasoning, incorrect reasoning, and interaction structure. Evaluation uses commonsense and mathematical reasoning benchmarks. The graph encoder is used during training and omitted for single-model inference (ICML, 2024; [primary preprint](https://arxiv.org/html/2402.01620v2)).
+
 - **[Graduality in Argumentation](https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume23/cayrol05a.pdf)**: Claudette Cayrol and Marie-Christine Lagasquie-Schiex define graded valuations and acceptability classes for abstract argumentation. Their local and global approaches compare arguments through attacker values and attack–defense branches. The framework uses abstract attack graphs without modeling arguments’ internal structure (JAIR, 2005).
 
 - **[Neural Network Ensembles, Cross Validation, and Active Learning](https://papers.neurips.cc/paper/1994/file/b8c37e33defde51cf91e1e03e51657da-Paper.pdf)**: Anders Krogh and Jesper Vedelsby relate a regression ensemble’s squared error to its members’ weighted average error and disagreement, using positive weights that sum to one. They use this decomposition for error estimation, ensemble weighting, and active learning (NIPS, 1994; adjacent ensemble foundation).
