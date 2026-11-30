@@ -1422,6 +1422,8 @@
 
 ### Social simulation and negotiation
 
+- **[Can Agents Read the Room? Benchmarking Visual Social Intelligence in Multimodal Simulation](https://aclanthology.org/2026.findings-emnlp.956/)**: Wan et al. introduce AgentViSS, using 240 scenarios derived from *Friends* with synthetic visual assets and role-level social tasks. They compare seven multimodal models using verbalized images, direct images, and text-only observations. Evaluation uses three model judges with limited human validation (Findings of EMNLP, 2026).
+
 - **[Reproducible Social Structure Emerges From Free-Form Interaction Among LLM Agents](https://arxiv.org/abs/2611.31543)**: Alisch et al. repeat a goal-free simulation of fifty persona-conditioned agents across ten worlds to study network stability and recurring interactions. Persona and memory transplants test their effects on measured behavior. Results depend on model and persona configuration; human-social validity is unestablished (2026 preprint).
 
 - **[Agent Bazaar: Enabling Economic Alignment in Multi-Agent Marketplaces](https://arxiv.org/abs/2605.17698)**: Seth Karten, Cameron Crow, and Chi Jin introduce simulated firm-price competition and consumer trading with coordinated fraudulent seller identities. They evaluate market outcomes, protective agent configurations, and reinforcement-learning interventions in these two settings. Training uses fixed-model opponents (2026 preprint).
