@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[Speech Acts: An Essay in the Philosophy of Language](https://www.cambridge.org/core/books/speech-acts/D2D7B03E472C8A390ED60B86E08640E7)**: John R. Searle develops a rule-based account of speech acts, distinguishing kinds of communicative acts and relating their performance conditions to semantic rules. This is philosophical background for agent communication (Cambridge University Press, 1969; publisher metadata, contents, and chapter summary).
+
 - **[Administrative Behavior](https://www.simonandschuster.com/books/Administrative-Behavior-4th-Edition/Herbert-A-Simon/9780684835822)**: Herbert A. Simon analyzes organizations through participants’ decision-making, including authority, communication, and organizational identification (originally 1947; linked fourth edition, 1997; publisher description and excerpt).
 
 - **[Parallel and Distributed Computation: Numerical Methods](https://www.mit.edu/~dimitrib/pdc.html)**: Dimitri P. Bertsekas and John N. Tsitsiklis develop parallel and distributed numerical methods, including synchronous and asynchronous optimization, dynamic programming, and network algorithms. They examine convergence, communication, and synchronization under explicit algorithmic models (originally 1989; author description and contents).
