@@ -1014,6 +1014,8 @@
 
 ### Communication and emergent language
 
+- **[Operational Specification of a Commitment-Based Agent Communication Language](https://people.lu.usi.ch/fornaran/papers/AAMAS02_fornara_colombetti.pdf)**: Nicoletta Fornara and Marco Colombetti specify social commitments as objects with explicit states and operations. Conditional commitments and precommitments define speech-act meanings. A negotiation protocol illustrates these definitions. The model uses formal temporal propositions and observable commitment objects (AAMAS, 2002).
+
 - **[Discourse Obligations in Dialogue Processing](https://aclanthology.org/P94-1001/)**: David R. Traum and James F. Allen model discourse obligations alongside goals and intentions to account for question responses and conversational repair. Their rule-based account permits obligations to conflict with an agent’s goals and be violated (ACL, 1994).
 
 - **[Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication](https://arxiv.org/abs/2611.29112)**: Soumyabrata Chaudhuri and Joydeep Ghosh evaluate agents with separate visual viewpoints that send word-limited messages to an image-blind listener answering spatial questions. The benchmark separates blind-answerable, single-view, and multi-view questions using model-based certification. Certification depends on the selected models; most experiments use a shared backbone (2026 preprint).
