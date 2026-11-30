@@ -1380,6 +1380,8 @@
 
 ### Safety, security, and verification
 
+- **[Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety](https://aclanthology.org/2026.emnlp-main.1005/)**: Zhou et al. examine loss of source and authority cues during delegation in a controlled two-agent, single-step harness with simulated tools. Channel-placement controls for reflective leaders distinguish reformulation from trust escalation. Their Trust Boundary Auditor evaluates delegations that pass leader filtering (EMNLP, 2026).
+
 - **[The Multi-Agent Off-Switch Game](https://ifmas.csc.liv.ac.uk/Proceedings/aamas2026/pdfs/HQQZ1937.pdf)**: Agrawal, Ebadian, and Hammond model agents choosing whether to act, seek human approval, or shut down, with human approval modeled probabilistically. Under their pure-Nash-equilibrium definition, additive joint utilities preserve individual corrigibility, while non-additive interactions can undermine it (AAMAS, 2026; formal game analysis).
 
 - **[Adversarial Policies: Attacking Deep Reinforcement Learning](https://people.eecs.berkeley.edu/~russell/papers/iclr20-adversarial.pdf)**: Gleave et al. train adversarial opponent policies against fixed, black-box victims in zero-sum simulated robotics games. Opponent actions induce observations that disrupt the victims without directly modifying their inputs (ICLR, 2020).
