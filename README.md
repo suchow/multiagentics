@@ -1658,6 +1658,8 @@
 
 ### Robotics, swarms, and collective control
 
+- **[Emergent Behavior in Flocks](https://people.mpi-inf.mpg.de/~mehlhorn/SeminarEvolvability/CuckerSmale.pdf)**: Felipe Cucker and Steve Smale analyze continuous- and discrete-time velocity alignment with distance-decaying influence on a complete weighted graph. Common-velocity convergence depends on model parameters and, in some regimes, initial positions and velocities (IEEE Transactions on Automatic Control, 2007).
+
 - **[Information Flow and Cooperative Control of Vehicle Formations](https://authors.library.caltech.edu/records/kh9pq-wj662)**: J. Alexander Fax and Richard M. Murray relate communication topology to formation stability for identical vehicles with linear time-invariant dynamics. Their information-flow design separates graph-dependent coordination from individual-vehicle control under specified graph and controller assumptions (IEEE Transactions on Automatic Control, 2004).
 
 - **[MECoBench: A Systematic Study of Multimodal Agent Collaboration in Embodied Environments](https://arxiv.org/abs/2606.31966)**: Liu et al. evaluate visually grounded household cooperation in VirtualHome through parallel tasks and room-partitioned tasks requiring object handoffs. They compare isolated, centralized, and decentralized coordination, team sizes, and communication under controlled action budgets. Default experiments provide object-location priors (2026 preprint).
