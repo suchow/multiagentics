@@ -1568,6 +1568,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[RNA design rules from a massive open laboratory](https://pmc.ncbi.nlm.nih.gov/articles/PMC3926058/)**: Lee et al. and EteRNA Participants combine community RNA design and voting with repeated wet-laboratory feedback. Participant design rules are incorporated into EteRNABot and evaluated on additional RNA secondary-structure targets. The study concerns in vitro design and selected targets (PNAS, 2014; corrected author list).
+
 - **[Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market](https://www.princeton.edu/~mjs3/salganik_dodds_watts06_full.pdf)**: Salganik, Dodds, and Watts compare music downloads with and without displayed popularity across independent experimental markets. Social influence increases inequality and variation in song success across markets under the studied conditions. The experiment uses unfamiliar songs, free downloads, and mostly teen-interest recruits; transfer to AI teams is unverified (Science, 2006).
 
 - **[The Spread of Behavior in an Online Social Network Experiment](https://ndg.asc.upenn.edu/wp-content/uploads/2016/04/Centola-2010-Science.pdf)**: Damon Centola compares clustered-lattice and random networks with matched degree in a human experiment involving registration for a health forum. Registration spreads farther and faster in clustered networks under the studied conditions, with reinforcement from multiple neighbors. Transfer to AI teams is unverified (Science, 2010).
