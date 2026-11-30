@@ -1500,6 +1500,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[Facts and Figuring: An Experimental Investigation of Network Structure and Performance in Information and Solution Spaces](https://pubsonline.informs.org/doi/10.1287/orsc.2015.0980)**: Shore, Bernstein, and Lazer vary communication networks in 16-person human problem-solving experiments. They distinguish information search from solution search and examine how clustering affects these activities differently. Transfer to AI teams is unverified (Organization Science, 2015).
+
 - **[Ironies of Automation](https://tc.ifac-control.org/4/1/newsletter/ironies-of-automation/view)**: Lisanne Bainbridge examines human supervision and manual takeover in automated industrial processes, including monitoring demands and maintenance of operator skills. The paper discusses design and training implications for human–computer collaboration (Automatica, 1983).
 
 - **[Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/)**: Eric Horvitz presents principles for combining automated assistance with direct user control, including uncertainty about goals, action costs, timing, and clarification. The LookOut scheduling assistant illustrates these principles (CHI, 1999).
@@ -1625,6 +1627,8 @@
 - **[Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm](https://crowdsourcing-class.org/readings/downloads/ml/EM.pdf)**: Dawid and Skene estimate observer-specific errors without known true labels, providing a statistical model for aggregating fallible judgments (1979).
 
 ### Robotics, swarms, and collective control
+
+- **[Information Flow and Cooperative Control of Vehicle Formations](https://authors.library.caltech.edu/records/kh9pq-wj662)**: J. Alexander Fax and Richard M. Murray relate communication topology to formation stability for identical vehicles with linear time-invariant dynamics. Their information-flow design separates graph-dependent coordination from individual-vehicle control under specified graph and controller assumptions (IEEE Transactions on Automatic Control, 2004).
 
 - **[MECoBench: A Systematic Study of Multimodal Agent Collaboration in Embodied Environments](https://arxiv.org/abs/2606.31966)**: Liu et al. evaluate visually grounded household cooperation in VirtualHome through parallel tasks and room-partitioned tasks requiring object handoffs. They compare isolated, centralized, and decentralized coordination, team sizes, and communication under controlled action budgets. Default experiments provide object-location priors (2026 preprint).
 
