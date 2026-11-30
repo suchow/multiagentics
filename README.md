@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[Agent-based computational models and generative social science](https://cdanfort.w3.uvm.edu/csc-reading-group/epstein-complexity-1999.pdf)**: Joshua M. Epstein argues for generative explanation through agent-based models, in which specified local interactions produce aggregate social patterns. He discusses empirical model selection, bounded rationality, and computational limits as methodological issues (Complexity, 1999).
+
 - **[An introduction to argumentation semantics](https://pietro-baroni.unibs.it/paperpages/RI-26.htm)**: Pietro Baroni, Martin Caminada, and Massimiliano Giacomin survey abstract-argumentation semantics through extension-based and labelling-based approaches. They compare acceptance criteria, evaluation properties, and notions of justification and skepticism (The Knowledge Engineering Review, 2011; author metadata and abstract).
 
 - **[Speech Acts: An Essay in the Philosophy of Language](https://www.cambridge.org/core/books/speech-acts/D2D7B03E472C8A390ED60B86E08640E7)**: John R. Searle develops a rule-based account of speech acts, distinguishing kinds of communicative acts and relating their performance conditions to semantic rules. This is philosophical background for agent communication (Cambridge University Press, 1969; publisher metadata, contents, and chapter summary).
@@ -1161,6 +1163,8 @@
 - **[How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)**: Anthropic's engineering write-up describes an orchestrator-worker architecture in which a lead agent spawns subagents for parallel research (2025).
 
 ### Debate, reasoning, and aggregation
+
+- **[Stacked generalization](https://doi.org/10.1016/S0893-6080(05)80023-1)**: David H. Wolpert trains a higher-level generalizer from predictions made on held-out data by lower-level generalizers. This is an adjacent foundation for learned aggregation of multiple predictors (Neural Networks, 1992; publisher abstract).
 
 - **[GAVEL: Evidence-Contract Debate with Mechanized Scrutiny for Provenance-Grounded Fact-Checking](https://aclanthology.org/2026.findings-acl.1789/)**: Xu, Li, and Sheng bind debaters’ atomic claims to retrieved evidence units. Deterministic checks validate citation identifiers and quoted spans; an LLM scrutinizer and judge assess arguments. Evaluation uses FEVEROUS and HOVER with shared Wikipedia retrieval. Citation checks do not establish semantic entailment (Findings of ACL, 2026).
 
