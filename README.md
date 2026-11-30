@@ -464,6 +464,8 @@
 
 ### Planning, task allocation, and constraints
 
+- **[Competition of Distributed and Multiagent Planners (CoDMAP)](https://cdn.aaai.org/ojs/9870/9870-13-13398-1-2-20201228.pdf)**: Štolba, Komenda, and Kovacs compare centralized and distributed cooperative planners using an extended MA-PDDL input format. Evaluation covers 240 problems across 12 domains with deterministic, non-durative actions and offline planning. Privacy requirements differ between tracks (AAAI, 2016; competition held in 2015).
+
 - **[HTN Planning: Complexity and Expressivity](https://cdn.aaai.org/AAAI/1994/AAAI94-173.pdf)**: Kutluhan Erol, James Hendler, and Dana S. Nau analyze how task decomposition, ordering, and variables affect hierarchical task-network planning complexity and expressivity. Results depend on the specified planning-language restrictions (AAAI, 1994; centralized planning foundation).
 
 - **[Algorithms for a Temporal Decoupling Problem in Multi-Agent Planning](https://cdn.aaai.org/AAAI/2002/AAAI02-071.pdf)**: Luke Hunsberger adds constraints to consistent simple temporal networks so independently chosen local schedules remain jointly consistent under a prescribed partition. Greedy and Less-Greedy variants ensure termination of the temporal-decoupling algorithm (AAAI, 2002).
