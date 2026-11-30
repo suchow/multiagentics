@@ -646,6 +646,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[The Folk Theorem in Repeated Games with Discounting or with Incomplete Information](https://jmvidal.cse.sc.edu/library/fudenberg86a.pdf)**: Drew Fudenberg and Eric Maskin establish discounted repeated-game equilibrium results for sufficiently patient players under payoff and two-player or full-dimensionality conditions. Separate results concern long finite games with incomplete information (Econometrica, 1986).
+
 - **[Epistemic Democracy: Generalizing the Condorcet Jury Theorem](https://personal.lse.ac.uk/list/PDF-files/listgoodin.pdf)**: Christian List and Robert E. Goodin extend the jury theorem to plurality voting over multiple options. With independent votes drawn from a common distribution in which the correct option is more probable than each wrong option, its probability of winning approaches one as the electorate grows (Journal of Political Philosophy, 2001; author preprint).
 
 - **[Stochastic Uncoupled Dynamics and Nash Equilibrium](https://math.huji.ac.il/~hart/papers/uncoupl-st.pdf)**: Sergiu Hart and Andreu Mas-Colell study stochastic learning in finite repeated games where players observe everyone’s actions but know only their own payoff functions. They construct stationary procedures with two-period recall that converge almost surely to pure Nash equilibria when these exist (Games and Economic Behavior, 2006).
