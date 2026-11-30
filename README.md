@@ -589,6 +589,8 @@
 
 ### Distributed systems and consensus
 
+- **[Gossip-Based Computation of Aggregate Information](https://www.cs.cornell.edu/johannes/papers/2003/focs2003-gossip.pdf)**: Kempe, Dobra, and Gehrke develop gossip protocols for distributed sums, averages, samples, and quantiles. Push-Sum exchanges paired sums and weights and estimates averages through their ratio. The basic protocol uses synchronous rounds and uniform random targets; its message-loss handling requires detecting undelivered messages and returning their mass to the sender (FOCS, 2003).
+
 - **[EXTRA: An Exact First-Order Algorithm for Decentralized Consensus Optimization](https://epubs.siam.org/doi/10.1137/14096668X)**: Wei Shi, Qing Ling, Gang Wu, and Wotao Yin introduce synchronous decentralized consensus optimization using fixed stepsizes and successive gradient differences. Convergence depends on convexity, smoothness, mixing-matrix, and stepsize assumptions (SIAM Journal on Optimization, 2015; [author manuscript](https://ww3.math.ucla.edu/camreport/cam14-34.pdf)).
 
 - **[Complexity of Network Synchronization](https://groups.csail.mit.edu/tds/papers/Awerbuch/JACM85.pdf)**: Baruch Awerbuch introduces synchronizers for simulating synchronous distributed algorithms on asynchronous message-passing networks and analyzes communication–time trade-offs. The model assumes reliable delivery with finite unpredictable delays and does not address failures (Journal of the ACM, 1985).
