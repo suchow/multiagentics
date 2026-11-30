@@ -587,6 +587,8 @@
 
 ### Distributed systems and consensus
 
+- **[EXTRA: An Exact First-Order Algorithm for Decentralized Consensus Optimization](https://epubs.siam.org/doi/10.1137/14096668X)**: Wei Shi, Qing Ling, Gang Wu, and Wotao Yin introduce synchronous decentralized consensus optimization using fixed stepsizes and successive gradient differences. Convergence depends on convexity, smoothness, mixing-matrix, and stepsize assumptions (SIAM Journal on Optimization, 2015; [author manuscript](https://ww3.math.ucla.edu/camreport/cam14-34.pdf)).
+
 - **[Complexity of Network Synchronization](https://groups.csail.mit.edu/tds/papers/Awerbuch/JACM85.pdf)**: Baruch Awerbuch introduces synchronizers for simulating synchronous distributed algorithms on asynchronous message-passing networks and analyzes communication–time trade-offs. The model assumes reliable delivery with finite unpredictable delays and does not address failures (Journal of the ACM, 1985).
 
 - **[Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent](https://proceedings.neurips.cc/paper_files/paper/2017/hash/f75526659f31040afeb61cb7133e4e6d-Abstract.html)**: Lian et al. study decentralized parallel stochastic gradient descent through neighbor communication and local model updates. They compare computation and communication costs with centralized methods and evaluate implementations under different network conditions (NIPS, 2017; adjacent distributed-learning foundation).
