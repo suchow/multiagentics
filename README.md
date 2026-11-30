@@ -1092,6 +1092,8 @@
 
 ### LLM team architectures and orchestration
 
+- **[Scaling long-running autonomous coding](https://cursor.com/blog/scaling-agents)**: Wilson Lin reports experiments with concurrent coding agents, including failures of shared-file coordination and a planner–worker–judge design. The account discusses task decomposition, model roles, conflicts, and periodic fresh starts (Cursor research report, January 2026).
+
 - **[MASkills: Continual Skills Optimization for Multi-Agent LLM Systems](https://aclanthology.org/2026.findings-emnlp.1453/)**: Yao et al. optimize procedural skill libraries through skill-conditioned feedback, refinement, induction, consolidation, and pruning. Candidate edits undergo held-out validation and rollback. Evaluation uses HotpotQA, LoCoMo, and GAIA with relatively fixed cooperative roles and topologies (Findings of EMNLP, 2026).
 
 - **[LatticeMind: A Conflict-Aware Memory Primitive for Multi-Agent Systems](https://aclanthology.org/2026.emnlp-main.1564/)**: Zhou et al. combine explicit memory-item status, symbolic conflict checks, and selective LLM reconciliation at write time. Evaluation focuses on credibility conflicts; coordination handling remains an unvalidated override, and prompt-based comparisons use one backbone (EMNLP, 2026).
@@ -1537,6 +1539,8 @@
 - **[Evaluating Generalization Capabilities of LLM-Based Agents in Mixed-Motive Scenarios Using Concordia](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html)**: Smith et al. evaluate cooperation across unfamiliar partners and scenarios in the Concordia Contest (NeurIPS Datasets and Benchmarks, 2025; [preprint](https://arxiv.org/abs/2512.03318)).
 
 ### Human teamwork and collective intelligence
+
+- **[Toward a mechanistic psychology of dialogue](https://www.pure.ed.ac.uk/ws/portalfiles/portal/11823730/Toward_a_mechanistic_psychology_of_dialogue.pdf)**: Martin J. Pickering and Simon Garrod propose an interactive-alignment account of human dialogue, in which interlocutors’ linguistic representations align at multiple levels through largely automatic processes (Behavioral and Brain Sciences, 2004).
 
 - **[The Group Polarization Phenomenon](https://pub-fb5027e0bdfb4fc4ab71242ed2116543.r2.dev/uploads/GroupPolarizationPhenomenon.pdf)**: David G. Myers and Helmut Lamm review human experiments in which discussion strengthens an initially dominant average response. They compare interpersonal-comparison and informational-influence accounts of group polarization (Psychological Bulletin, 1976; published-paper scan).
 
