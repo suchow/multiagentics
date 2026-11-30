@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[Organizations in Action: Social Science Bases of Administrative Theory](https://api.pageplace.de/preview/DT0400.9781351501101_A30394418/preview-9781351501101_A30394418.pdf)**: James D. Thompson analyzes organizational design in relation to technology, coordination demands, and environmental pressures. This is adjacent theory about human organizations (originally 1967; linked reprint preview, contents, and introductory material).
+
 - **[Agent-based computational models and generative social science](https://cdanfort.w3.uvm.edu/csc-reading-group/epstein-complexity-1999.pdf)**: Joshua M. Epstein argues for generative explanation through agent-based models, in which specified local interactions produce aggregate social patterns. He discusses empirical model selection, bounded rationality, and computational limits as methodological issues (Complexity, 1999).
 
 - **[An introduction to argumentation semantics](https://pietro-baroni.unibs.it/paperpages/RI-26.htm)**: Pietro Baroni, Martin Caminada, and Massimiliano Giacomin survey abstract-argumentation semantics through extension-based and labelling-based approaches. They compare acceptance criteria, evaluation properties, and notions of justification and skepticism (The Knowledge Engineering Review, 2011; author metadata and abstract).
