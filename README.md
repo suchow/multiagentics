@@ -337,6 +337,8 @@
 
 ### Agent foundations and architectures
 
+- **[Teleo-Reactive Programs for Agent Control](https://arxiv.org/abs/cs/9401101)**: Nils J. Nilsson introduces agent control through continuously evaluated condition–action rules, hierarchical composition, parameter binding, and recursion. Examples use simulated and physical mobile robots (JAIR, 1994; individual-agent control foundation).
+
 - **[Integrating Agent Interaction into a Planner-Reactor Architecture](https://cdn.aaai.org/Workshops/1994/WS-94-02/WS94-02-015.pdf)**: Jörg P. Müller and Markus Pischel describe InteRRaP, combining reactive behavior, local planning, and a cooperation layer for joint planning and conflict resolution. Evaluation uses simulated forklifts in a grid-based loading dock with simplified mechanical control and trajectory planning (AAAI workshop report, 1994).
 
 - **[Middle-Agents for the Internet](https://ijcai.org/proceedings/1997/85)**: Keith Decker, Katia Sycara, and Mike Williamson distinguish matchmakers, blackboards, and brokers by the requester preferences and provider capabilities they process. Initial WARREN portfolio-management experiments compare matchmaking and brokering under changing agent populations (IJCAI, 1997).
@@ -645,6 +647,8 @@
 - **[Knowledge and Common Knowledge in a Distributed Environment](https://groups.csail.mit.edu/tds/papers/Halpern/JACM90.pdf)**: Halpern and Moses formalize group knowledge and its role in coordinated action, including attainable weaker forms of common knowledge under specified communication and timing models (JACM, 1990).
 
 ### Game theory, mechanisms, and learning dynamics
+
+- **[The assignment game I: The core](https://link.springer.com/article/10.1007/BF01753437)**: Lloyd S. Shapley and Martin Shubik relate the core of a two-sided assignment market to linear-programming duality and competitive prices. The model assumes monetary utility, permitted transfers, and one-unit supply or demand (International Journal of Game Theory, 1971; [published paper](https://www.math.toronto.edu/mccann/assignments/477/ShapleyShubik72.pdf)).
 
 - **[The Folk Theorem in Repeated Games with Discounting or with Incomplete Information](https://jmvidal.cse.sc.edu/library/fudenberg86a.pdf)**: Drew Fudenberg and Eric Maskin establish discounted repeated-game equilibrium results for sufficiently patient players under payoff and two-player or full-dimensionality conditions. Separate results concern long finite games with incomplete information (Econometrica, 1986).
 
