@@ -660,6 +660,8 @@
 
 ### Game theory, mechanisms, and learning dynamics
 
+- **[Bayesian Persuasion](https://web.stanford.edu/~gentzkow/research/BayesianPersuasion.pdf)**: Emir Kamenica and Matthew Gentzkow characterize sender-optimal information signals through distributions of posterior beliefs. The main model assumes finite states, a common prior, Bayesian receiver decisions, and sender-preferred tie-breaking. The sender commits to a disclosed signal structure and truthfully communicates its realizations (American Economic Review, 2011).
+
 - **[Correlated Equilibrium as an Expression of Bayesian Rationality](https://ranger.uta.edu/~weems/NOTES6319/PAPERSTWO/aumann.corrEq.pdf)**: Robert J. Aumann derives correlated equilibrium from Bayesian payoff maximization in a finite information model with a common prior. Each player knows its own action and maximizes conditional expected payoff at every state (Econometrica, 1987).
 
 - **[The assignment game I: The core](https://link.springer.com/article/10.1007/BF01753437)**: Lloyd S. Shapley and Martin Shubik relate the core of a two-sided assignment market to linear-programming duality and competitive prices. The model assumes monetary utility, permitted transfers, and one-unit supply or demand (International Journal of Game Theory, 1971; [published paper](https://www.math.toronto.edu/mccann/assignments/477/ShapleyShubik72.pdf)).
