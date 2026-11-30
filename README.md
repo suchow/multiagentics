@@ -1032,6 +1032,8 @@
 
 ### Communication and emergent language
 
+- **[Synthesis of Communication Policies for Multi-Agent Systems Robust to Communication Restrictions](https://ijcai.org/proceedings/2025/30)**: Saleh Soudijani and Rayna Dimitrova jointly synthesize action and communication policies for reach-avoid objectives using supplied public information. Their finite-model approach assumes independent local transitions and a fixed limit on communicating agents. Selected agents exchange full local states. Evaluation uses four three-agent navigation scenarios (IJCAI, 2025).
+
 - **[Predicting Pragmatic Reasoning in Language Games](https://langcog.stanford.edu/papers_new/frank-2012-science.pdf)**: Michael C. Frank and Noah D. Goodman model referential interpretation through Bayesian inference about informative speakers and measured contextual salience. Evaluation uses human judgments in simple object-reference games with shared vocabulary and context (Science, 2012).
 
 - **[Countering Language Drift with Seeded Iterated Learning](https://proceedings.mlr.press/v119/lu20c/lu20c.pdf)**: Lu et al. alternate task-driven teacher training with student imitation of generated examples to limit language drift in pretrained agents. Evaluation uses a one-turn Lewis signaling game and a French–German translation game (ICML, 2020).
