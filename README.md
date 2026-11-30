@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[Petri Nets](https://courses.cs.umbc.edu/cmsc481/peterson.pdf)**: James L. Peterson surveys Petri nets for modeling asynchronous concurrent systems through places, transitions, and token markings. The tutorial covers execution, system-modeling examples, and analysis questions (ACM Computing Surveys, 1977; historical survey).
+
 - **[Organizations in Action: Social Science Bases of Administrative Theory](https://api.pageplace.de/preview/DT0400.9781351501101_A30394418/preview-9781351501101_A30394418.pdf)**: James D. Thompson analyzes organizational design in relation to technology, coordination demands, and environmental pressures. This is adjacent theory about human organizations (originally 1967; linked reprint preview, contents, and introductory material).
 
 - **[Agent-based computational models and generative social science](https://cdanfort.w3.uvm.edu/csc-reading-group/epstein-complexity-1999.pdf)**: Joshua M. Epstein argues for generative explanation through agent-based models, in which specified local interactions produce aggregate social patterns. He discusses empirical model selection, bounded rationality, and computational limits as methodological issues (Complexity, 1999).
@@ -157,6 +159,8 @@
 - **[KQML](https://research.cs.umbc.edu/kqml/)**: The UMBC resource hub for the Knowledge Query and Manipulation Language, an early-1990s DARPA-sponsored language and protocol for knowledge exchange among software agents.
 
 ## Environments & simulation
+
+- **[POSGGym: a library for decision-theoretic planning and learning in partially observable, multi-agent environments](https://link.springer.com/article/10.1007/s10458-025-09716-6)**: Schwartz et al. introduce partially observable multi-agent environments with dynamics models and reference co-player policies for planning and reinforcement-learning evaluation (Autonomous Agents and Multi-Agent Systems, 2025).
 
 - **[RLCard: A Platform for Reinforcement Learning in Card Games](https://ijcai.org/proceedings/2020/764)**: Daochen Zha et al. provide unified card-game interfaces with configurable state representations, action encodings, and rewards, alongside baseline algorithms and visualization tools (IJCAI Demonstrations, 2020).
 
