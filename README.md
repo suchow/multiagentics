@@ -464,6 +464,8 @@
 
 ### Planning, task allocation, and constraints
 
+- **[Synchronization of Multi-Agent Plans](https://cdn.aaai.org/AAAI/1982/AAAI82-028.pdf)**: Jeffrey S. Rosenschein introduces waiting operators and completion messages to synchronize agents executing a centrally constructed plan. The STRIPS-style framework represents capabilities and acceptance of requests; a distributed file-transfer and printing example illustrates the method (AAAI, 1982).
+
 - **[Bounded Policy Iteration for Decentralized POMDPs](https://ijcai.org/proceedings/2005/0018.pdf)**: Bernstein, Hansen, and Zilberstein optimize bounded-size stochastic controllers for infinite-horizon decentralized POMDPs using linear-program updates. A shared correlation device coordinates policies without exchanging local observations during execution. The known-model, finite-space setting uses discounted common rewards; controller value improves monotonically, but convergence can be locally suboptimal (IJCAI, 2005).
 
 - **[Competition of Distributed and Multiagent Planners (CoDMAP)](https://cdn.aaai.org/ojs/9870/9870-13-13398-1-2-20201228.pdf)**: Štolba, Komenda, and Kovacs compare centralized and distributed cooperative planners using an extended MA-PDDL input format. Evaluation covers 240 problems across 12 domains with deterministic, non-durative actions and offline planning. Privacy requirements differ between tracks (AAAI, 2016; competition held in 2015).
@@ -1571,6 +1573,8 @@
 - **[Evaluating Generalization Capabilities of LLM-Based Agents in Mixed-Motive Scenarios Using Concordia](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html)**: Smith et al. evaluate cooperation across unfamiliar partners and scenarios in the Concordia Contest (NeurIPS Datasets and Benchmarks, 2025; [preprint](https://arxiv.org/abs/2512.03318)).
 
 ### Human teamwork and collective intelligence
+
+- **[Action understanding as inverse planning](https://web.mit.edu/9.s915/www/classes/cognition2009.pdf)**: Chris L. Baker, Rebecca Saxe, and Joshua B. Tenenbaum model goal inference by Bayesian inversion of approximately rational planning. Three human experiments use animated maze trajectories to compare fixed-goal, changing-goal, and subgoal models. The models assume full perceptual access to the environment (Cognition, 2009; linked article-in-press copy).
 
 - **[Institutional Ecology, ‘Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39](https://criticalmanagement.uniud.it/fileadmin/user_upload/documents/Star__Griesemer_1989.pdf)**: Susan Leigh Star and James R. Griesemer analyze cooperation among museum researchers, amateur collectors, and administrators through standardized methods and shared artifacts interpreted differently across groups. Their historical case distinguishes repositories, ideal types, coincident boundaries, and standardized forms. This is adjacent human-coordination theory (Social Studies of Science, 1989).
 
