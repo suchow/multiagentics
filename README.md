@@ -601,6 +601,8 @@
 
 ### Distributed systems and consensus
 
+- **[Knowledge, Probability, and Adversaries (Preliminary Report)](https://groups.csail.mit.edu/tds/papers/Tuttle/PODC89.pdf)**: Joseph Y. Halpern and Mark R. Tuttle analyze probabilistic knowledge through betting games with specified adversaries. Their framework distinguishes nondeterministic scheduling, an opponent’s information, and asynchronous timing. It examines how these choices affect probabilistic coordinated-attack guarantees (PODC, 1989; preliminary report).
+
 - **[Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services](https://www.comp.nus.edu.sg/~gilbert/pubs/BrewersConjecture-SigAct.pdf)**: Seth Gilbert and Nancy Lynch prove that an asynchronous read/write service cannot guarantee both linearizability and a response to every request at nonfailing nodes when partitions may lose arbitrarily many messages. They also examine weaker guarantees under partial synchrony (ACM SIGACT News, 2002).
 
 - **[Sharing Memory Robustly in Message-Passing Systems](https://groups.csail.mit.edu/tds/papers/Attiya/JACM95.pdf)**: Hagit Attiya, Amotz Bar-Noy, and Danny Dolev emulate atomic single-writer, multi-reader registers through labeled values and majority acknowledgments in asynchronous message-passing systems. Their processor- and link-failure models require eventual communication with a nonfaulty majority (Journal of the ACM, 1995).
@@ -1283,6 +1285,8 @@
 - **[Debating with More Persuasive LLMs Leads to More Truthful Answers](https://arxiv.org/abs/2402.06782)**: Khan et al. study multi-agent debate between LLMs as a method for scalable oversight and for eliciting more truthful answers from non-expert judges (ICML 2024).
 
 ### Evaluation and failure analysis
+
+- **[TeamCraft: A Benchmark for Multi-Modal Multi-Agent Systems in Minecraft](https://arxiv.org/abs/2412.05255)**: Long et al. evaluate multimodal agent teams on building, clearing, farming, and smelting tasks in Minecraft. Planner-generated demonstrations support imitation learning, with held-out goals, scenes, and team sizes. High-level skills use a MineFlayer oracle controller (2024 preprint).
 
 - **[SwarmBench: Can Large Language Models Act as Agent Swarm Orchestrators?](https://aclanthology.org/2026.findings-emnlp.662/)**: Gao et al. evaluate dynamic orchestration through eight tasks and 400 samples targeting decomposition, delegation, and aggregation. Comparisons use a shared scaffold and subagent pool, with task accuracy, timing, monetary cost, and partly LLM-judged process metrics. The orchestrator delegates tool use and task execution to subagents (Findings of EMNLP, 2026).
 
