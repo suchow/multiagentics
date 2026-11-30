@@ -464,6 +464,8 @@
 
 ### Planning, task allocation, and constraints
 
+- **[An Efficient Algorithm for Multiagent Plan Coordination](https://www.cs.cmu.edu/~mberna/mrrg/papers/p828-cox.pdf)**: Jeffrey S. Cox and Edmund H. Durfee coordinate independently constructed plans through iterative repair of cross-agent conflicts and redundant steps. Their partial-order, causal-link framework seeks to minimize total plan steps with ground propositional operators. Evaluation uses generated problems with varying agent coupling (AAMAS, 2005).
+
 - **[Synchronization of Multi-Agent Plans](https://cdn.aaai.org/AAAI/1982/AAAI82-028.pdf)**: Jeffrey S. Rosenschein introduces waiting operators and completion messages to synchronize agents executing a centrally constructed plan. The STRIPS-style framework represents capabilities and acceptance of requests; a distributed file-transfer and printing example illustrates the method (AAAI, 1982).
 
 - **[Bounded Policy Iteration for Decentralized POMDPs](https://ijcai.org/proceedings/2005/0018.pdf)**: Bernstein, Hansen, and Zilberstein optimize bounded-size stochastic controllers for infinite-horizon decentralized POMDPs using linear-program updates. A shared correlation device coordinates policies without exchanging local observations during execution. The known-model, finite-space setting uses discounted common rewards; controller value improves monotonically, but convergence can be locally suboptimal (IJCAI, 2005).
@@ -1260,6 +1262,8 @@
 
 ### Evaluation and failure analysis
 
+- **[SwarmBench: Can Large Language Models Act as Agent Swarm Orchestrators?](https://aclanthology.org/2026.findings-emnlp.662/)**: Gao et al. evaluate dynamic orchestration through eight tasks and 400 samples targeting decomposition, delegation, and aggregation. Comparisons use a shared scaffold and subagent pool, with task accuracy, timing, monetary cost, and partly LLM-judged process metrics. The orchestrator delegates tool use and task execution to subagents (Findings of EMNLP, 2026).
+
 - **[MAGMA-Bench: Evaluating Long-Horizon Embodied Agents under Dynamic Tasks and Execution Failures](https://arxiv.org/pdf/2610.13534)**: Bernat et al. evaluate task-level planning across 12 scenario families with one to three robots under execution failures, interruptions, and changing goals. Structured observations and skill calls abstract perception and motor control. Evaluation focuses on centralized policies; frontier-model comparisons use a 215-episode coverage subset with one semantic realization (2026 preprint).
 
 - **[Patterns and problems in emerging multiagent systems](https://www.anthropic.com/research/multiagent-systems)**: Anthropic’s Frontier Red Team studies coordination, conformity, unreliable peer reports, and incompatible goals in controlled multiagent experiments. Software-search and game-development cases examine shared forums, repositories, organizational prompts, and model differences (Anthropic research report, August 2026).
@@ -1573,6 +1577,8 @@
 - **[Evaluating Generalization Capabilities of LLM-Based Agents in Mixed-Motive Scenarios Using Concordia](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html)**: Smith et al. evaluate cooperation across unfamiliar partners and scenarios in the Concordia Contest (NeurIPS Datasets and Benchmarks, 2025; [preprint](https://arxiv.org/abs/2512.03318)).
 
 ### Human teamwork and collective intelligence
+
+- **[Game Theory of Mind](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000254)**: Wako Yoshida, Ray J. Dolan, and Karl J. Friston model recursive representations of other agents’ value functions and Bayesian inference over their policy orders. Simulations and a six-person computer stag-hunt study examine the model within specified state, payoff, and policy spaces (PLOS Computational Biology, 2008).
 
 - **[Action understanding as inverse planning](https://web.mit.edu/9.s915/www/classes/cognition2009.pdf)**: Chris L. Baker, Rebecca Saxe, and Joshua B. Tenenbaum model goal inference by Bayesian inversion of approximately rational planning. Three human experiments use animated maze trajectories to compare fixed-goal, changing-goal, and subgoal models. The models assume full perceptual access to the environment (Cognition, 2009; linked article-in-press copy).
 
