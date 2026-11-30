@@ -1568,6 +1568,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[The Spread of Behavior in an Online Social Network Experiment](https://ndg.asc.upenn.edu/wp-content/uploads/2016/04/Centola-2010-Science.pdf)**: Damon Centola compares clustered-lattice and random networks with matched degree in a human experiment involving registration for a health forum. Registration spreads farther and faster in clustered networks under the studied conditions, with reinforcement from multiple neighbors. Transfer to AI teams is unverified (Science, 2010).
+
 - **[Crowds in Two Seconds: Enabling Realtime Crowd-Powered Interfaces](https://people.csail.mit.edu/msbernst/papers/adrenaline-uist2011.pdf)**: Bernstein, Brandt, Miller, and Karger recruit synchronous human crowds by paying workers to wait for task alerts on Mechanical Turk. Their rapid-refinement method narrows search using early agreement. Applications examine video-frame selection, creative generation, and low-latency voting (UIST, 2011).
 
 - **[“I Didn’t Make the Micro Decisions”: Measuring, Inducing, and Exposing Goal-Level AI Contributions in Collaboration](https://proceedings.colm.cc/paper_files/paper/2026/hash/a375e3cb803e0d78fda4bb3933bd3a3a-Abstract-Conference.html)**: Kim et al. introduce CoTRACE to trace goal requirements across human–AI dialogue. They study collaboration logs, controlled simulations, and a user study of perceived contributions (COLM, 2026 pre-proceedings).
