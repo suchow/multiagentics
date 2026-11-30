@@ -464,6 +464,8 @@
 
 ### Planning, task allocation, and constraints
 
+- **[Bounded Policy Iteration for Decentralized POMDPs](https://ijcai.org/proceedings/2005/0018.pdf)**: Bernstein, Hansen, and Zilberstein optimize bounded-size stochastic controllers for infinite-horizon decentralized POMDPs using linear-program updates. A shared correlation device coordinates policies without exchanging local observations during execution. The known-model, finite-space setting uses discounted common rewards; controller value improves monotonically, but convergence can be locally suboptimal (IJCAI, 2005).
+
 - **[Competition of Distributed and Multiagent Planners (CoDMAP)](https://cdn.aaai.org/ojs/9870/9870-13-13398-1-2-20201228.pdf)**: Štolba, Komenda, and Kovacs compare centralized and distributed cooperative planners using an extended MA-PDDL input format. Evaluation covers 240 problems across 12 domains with deterministic, non-durative actions and offline planning. Privacy requirements differ between tracks (AAAI, 2016; competition held in 2015).
 
 - **[HTN Planning: Complexity and Expressivity](https://cdn.aaai.org/AAAI/1994/AAAI94-173.pdf)**: Kutluhan Erol, James Hendler, and Dana S. Nau analyze how task decomposition, ordering, and variables affect hierarchical task-network planning complexity and expressivity. Results depend on the specified planning-language restrictions (AAAI, 1994; centralized planning foundation).
