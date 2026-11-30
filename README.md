@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[Administrative Behavior](https://www.simonandschuster.com/books/Administrative-Behavior-4th-Edition/Herbert-A-Simon/9780684835822)**: Herbert A. Simon analyzes organizations through participants’ decision-making, including authority, communication, and organizational identification (originally 1947; linked fourth edition, 1997; publisher description and excerpt).
+
 - **[Parallel and Distributed Computation: Numerical Methods](https://www.mit.edu/~dimitrib/pdc.html)**: Dimitri P. Bertsekas and John N. Tsitsiklis develop parallel and distributed numerical methods, including synchronous and asynchronous optimization, dynamic programming, and network algorithms. They examine convergence, communication, and synchronization under explicit algorithmic models (originally 1989; author description and contents).
 
 - **[Intention, Plans and Practical Reason](https://press.uchicago.edu/ucp/books/book/distributed/I/bo3629095.html)**: Michael E. Bratman develops a planning theory of intention, treating intentions as elements of partial action plans that organize practical reasoning over time and socially. This is philosophical background for planning agents (originally 1987; publisher description and contents).
@@ -1063,6 +1065,8 @@
 - **[Learning to Communicate with Deep Multi-Agent Reinforcement Learning](https://proceedings.neurips.cc/paper/2016/hash/c7635bfd99248a2cdef8249ef7bfbef4-Abstract.html)**: Foerster et al. introduce Reinforced Inter-Agent Learning (RIAL), which uses deep Q-learning, and Differentiable Inter-Agent Learning (DIAL), which propagates training gradients through noisy communication channels. Evaluation concerns shared-reward, partially observable tasks. DIAL uses centralized training and decentralized execution (NIPS, 2016).
 
 ### LLM team architectures and orchestration
+
+- **[MASkills: Continual Skills Optimization for Multi-Agent LLM Systems](https://aclanthology.org/2026.findings-emnlp.1453/)**: Yao et al. optimize procedural skill libraries through skill-conditioned feedback, refinement, induction, consolidation, and pruning. Candidate edits undergo held-out validation and rollback. Evaluation uses HotpotQA, LoCoMo, and GAIA with relatively fixed cooperative roles and topologies (Findings of EMNLP, 2026).
 
 - **[LatticeMind: A Conflict-Aware Memory Primitive for Multi-Agent Systems](https://aclanthology.org/2026.emnlp-main.1564/)**: Zhou et al. combine explicit memory-item status, symbolic conflict checks, and selective LLM reconciliation at write time. Evaluation focuses on credibility conflicts; coordination handling remains an unvalidated override, and prompt-based comparisons use one backbone (EMNLP, 2026).
 
