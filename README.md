@@ -464,6 +464,8 @@
 
 ### Planning, task allocation, and constraints
 
+- **[MALinZero: Efficient Low-Dimensional Search for Mastering Complex Multi-Agent Planning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6cd8644fab1f7837acd8298f6360864c-Abstract-Conference.html)**: Sizhe Tang, Jiayu Chen, and Tian Lan model joint-action returns through contextual linear bandits and use LinUCT for multi-agent tree search. Evaluation compares planning and reinforcement-learning baselines on matrix games, SMAC, and SMACv2. The theoretical analysis assumes low-dimensional reward structure (NeurIPS, 2025).
+
 - **[An Efficient Algorithm for Multiagent Plan Coordination](https://www.cs.cmu.edu/~mberna/mrrg/papers/p828-cox.pdf)**: Jeffrey S. Cox and Edmund H. Durfee coordinate independently constructed plans through iterative repair of cross-agent conflicts and redundant steps. Their partial-order, causal-link framework seeks to minimize total plan steps with ground propositional operators. Evaluation uses generated problems with varying agent coupling (AAMAS, 2005).
 
 - **[Synchronization of Multi-Agent Plans](https://cdn.aaai.org/AAAI/1982/AAAI82-028.pdf)**: Jeffrey S. Rosenschein introduces waiting operators and completion messages to synchronize agents executing a centrally constructed plan. The STRIPS-style framework represents capabilities and acceptance of requests; a distributed file-transfer and printing example illustrates the method (AAAI, 1982).
@@ -1589,6 +1591,8 @@
 - **[Evaluating Generalization Capabilities of LLM-Based Agents in Mixed-Motive Scenarios Using Concordia](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html)**: Smith et al. evaluate cooperation across unfamiliar partners and scenarios in the Concordia Contest (NeurIPS Datasets and Benchmarks, 2025; [preprint](https://arxiv.org/abs/2512.03318)).
 
 ### Human teamwork and collective intelligence
+
+- **[Bridging the Boundary: External Activity and Performance in Organizational Teams](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Ancona_Caldwell_1992_Bridging_the_boundary.pdf)**: Deborah G. Ancona and David F. Caldwell study how human product-development teams interact with managers and other organizational units. Interviews, activity logs, and a separate 45-team questionnaire sample distinguish resource advocacy, task coordination, and scouting activities. The observational study examines associations with performance (Administrative Science Quarterly, 1992).
 
 - **[CrowdDB: Answering Queries with Crowdsourcing](https://15799.courses.cs.cmu.edu/fall2013/static/papers/crowddb.pdf)**: Franklin et al. integrate human crowdsourced input into SQL query plans through operators for acquiring missing data, joining records, and comparing values. CrowdDB generates task interfaces and aggregates worker answers. Evaluation uses Mechanical Turk microbenchmarks and selected queries (SIGMOD, 2011).
 
