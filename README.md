@@ -22,6 +22,8 @@
 
 ## Foundations & surveys
 
+- **[Parallel and Distributed Computation: Numerical Methods](https://www.mit.edu/~dimitrib/pdc.html)**: Dimitri P. Bertsekas and John N. Tsitsiklis develop parallel and distributed numerical methods, including synchronous and asynchronous optimization, dynamic programming, and network algorithms. They examine convergence, communication, and synchronization under explicit algorithmic models (originally 1989; author description and contents).
+
 - **[Intention, Plans and Practical Reason](https://press.uchicago.edu/ucp/books/book/distributed/I/bo3629095.html)**: Michael E. Bratman develops a planning theory of intention, treating intentions as elements of partial action plans that organize practical reasoning over time and socially. This is philosophical background for planning agents (originally 1987; publisher description and contents).
 
 - **[Distributed Artificial Intelligence, Volume II](https://api.pageplace.de/preview/DT0400.9781483294810_A23889093/preview-9781483294810_A23889093.pdf)**: Edited by Les Gasser and Michael N. Huhns, this collection presents nineteen early distributed-AI papers on agent societies, negotiation, cooperative planning, architectures, and applications. Topics include organizational knowledge and heterogeneous problem solving (Pitman/Morgan Kaufmann, 1989; publisher preview).
