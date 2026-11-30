@@ -782,6 +782,8 @@
 
 ### Multi-agent reinforcement learning
 
+- **[Sable: a Performant, Efficient and Scalable Sequence Model for MARL](https://proceedings.mlr.press/v267/mahjoub25a.html)**: Mahjoub et al. adapt retention for centralized cooperative MARL, processing joint observations and generating actions sequentially with temporal memory. Evaluation compares task performance and memory use across six suites, with separate large-agent experiments (ICML, 2025).
+
 - **[Lenient Learners in Cooperative Multiagent Systems](https://people.cs.gmu.edu/~sean/papers/aamas06variable-short.pdf)**: Panait, Sullivan, and Luke introduce variable lenience in cooperative coevolution and single-state reinforcement learning. Lower rewards are initially ignored more often, with lenience decreasing during learning. Evaluation uses two-agent coordination games, including stochastic rewards; the coevolution schedule is a proof of concept (AAMAS, 2006).
 
 - **[Extending Q-Learning to General Adaptive Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2003/hash/e71e5cd119bbc5797164fb0cd7fd94a4-Abstract.html)**: Gerald Tesauro introduces Hyper-Q, which learns values over mixed strategies and estimates other agents’ strategies from observed actions. Evaluation uses Rock-Paper-Scissors against gradient-ascent and policy-hill-climbing opponents. Opponents’ payoffs and learning algorithms are unknown (NIPS, 2003).
