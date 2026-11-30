@@ -1714,6 +1714,8 @@
 
 ### Robotics, swarms, and collective control
 
+- **[Building Multirobot Coalitions Through Automated Task Solution Synthesis](https://web.eecs.utk.edu/~leparker/publications/ProcOfIEEE06.pdf)**: Lynne E. Parker and Fang Tang synthesize robot coalitions by connecting preprogrammed sensing and control schemas across robots. They present centralized ASyMTRe and distributed ASyMTRe-D, with transportation and box-pushing examples. The method assumes design-time schemas and information types and forms coalitions for a single multirobot task (Proceedings of the IEEE, 2006).
+
 - **[The Robotarium: A remotely accessible swarm robotics research testbed](https://authors.library.caltech.edu/records/c1wtz-p9z61)**: Pickem et al. describe a physical multi-robot testbed with simulation tools, remote code submission, experiment-data retrieval, and collision-avoidance routines. User controllers execute on a central server. Demonstrations include formation control, rendezvous, and attitude synchronization (ICRA, 2017; [2016 preprint](https://arxiv.org/pdf/1609.04730)).
 
 - **[Fixed Response Thresholds and the Regulation of Division of Labor in Insect Societies](https://www.sciencedirect.com/science/article/pii/S0092824098900416)**: Eric Bonabeau, Guy Theraulaz, and Jean-Louis Deneubourg model insect division of labor through heterogeneous fixed response thresholds to task-associated stimuli (Bulletin of Mathematical Biology, 1998; publisher abstract).
