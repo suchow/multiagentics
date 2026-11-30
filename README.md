@@ -1380,6 +1380,8 @@
 
 ### Safety, security, and verification
 
+- **[The Multi-Agent Off-Switch Game](https://ifmas.csc.liv.ac.uk/Proceedings/aamas2026/pdfs/HQQZ1937.pdf)**: Agrawal, Ebadian, and Hammond model agents choosing whether to act, seek human approval, or shut down, with human approval modeled probabilistically. Under their pure-Nash-equilibrium definition, additive joint utilities preserve individual corrigibility, while non-additive interactions can undermine it (AAMAS, 2026; formal game analysis).
+
 - **[Adversarial Policies: Attacking Deep Reinforcement Learning](https://people.eecs.berkeley.edu/~russell/papers/iclr20-adversarial.pdf)**: Gleave et al. train adversarial opponent policies against fixed, black-box victims in zero-sum simulated robotics games. Opponent actions induce observations that disrupt the victims without directly modifying their inputs (ICLR, 2020).
 
 - **[MADBench: Benchmarking the Security of Multi-Agent Debate](https://arxiv.org/abs/2609.39146)**: Yuwan Liu, Jiaming Zhang, Yue Huang, and Sisi Duan evaluate six attack families targeting debate inputs, external resources, retrieval data, tools, coordinated agents, and orchestrators. The benchmark measures final-answer effects, unauthorized reads and writes, and cost across question-answering and workspace tasks. Orchestrator compromise includes direct control of the final decision (2026 preprint).
