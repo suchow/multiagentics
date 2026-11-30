@@ -1588,6 +1588,10 @@
 
 ### Human teamwork and collective intelligence
 
+- **[CrowdDB: Answering Queries with Crowdsourcing](https://15799.courses.cs.cmu.edu/fall2013/static/papers/crowddb.pdf)**: Franklin et al. integrate human crowdsourced input into SQL query plans through operators for acquiring missing data, joining records, and comparing values. CrowdDB generates task interfaces and aggregates worker answers. Evaluation uses Mechanical Turk microbenchmarks and selected queries (SIGMOD, 2011).
+
+- **[Whose Vote Should Count More: Optimal Integration of Labels from Labelers of Unknown Expertise](https://proceedings.neurips.cc/paper_files/paper/2009/file/f899139df5e1059396431415e770c6dd-Paper.pdf)**: Whitehill et al. introduce GLAD, which jointly estimates binary labels, labeler abilities, and item difficulties using expectation maximization. Its probabilistic model assumes conditionally independent labels given those quantities. Evaluation uses simulations and human image-labeling tasks (NIPS, 2009).
+
 - **[Game Theory of Mind](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000254)**: Wako Yoshida, Ray J. Dolan, and Karl J. Friston model recursive representations of other agents’ value functions and Bayesian inference over their policy orders. Simulations and a six-person computer stag-hunt study examine the model within specified state, payoff, and policy spaces (PLOS Computational Biology, 2008).
 
 - **[Action understanding as inverse planning](https://web.mit.edu/9.s915/www/classes/cognition2009.pdf)**: Chris L. Baker, Rebecca Saxe, and Joshua B. Tenenbaum model goal inference by Bayesian inversion of approximately rational planning. Three human experiments use animated maze trajectories to compare fixed-goal, changing-goal, and subgoal models. The models assume full perceptual access to the environment (Cognition, 2009; linked article-in-press copy).
@@ -1743,6 +1747,8 @@
 - **[Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm](https://crowdsourcing-class.org/readings/downloads/ml/EM.pdf)**: Dawid and Skene estimate observer-specific errors without known true labels, providing a statistical model for aggregating fallible judgments (1979).
 
 ### Robotics, swarms, and collective control
+
+- **[Towards Efficient LLM Grounding for Embodied Multi-Agent Collaboration](https://aclanthology.org/2025.findings-acl.84/)**: Zhang et al. use learned joint or sequential advantage estimates to guide language-model plan revision. Evaluation uses adapted Overcooked-AI and DV-RoCoBench scenarios. Critics require collected trajectories, including expert-policy data in Overcooked (Findings of ACL, 2025).
 
 - **[Building Multirobot Coalitions Through Automated Task Solution Synthesis](https://web.eecs.utk.edu/~leparker/publications/ProcOfIEEE06.pdf)**: Lynne E. Parker and Fang Tang synthesize robot coalitions by connecting preprogrammed sensing and control schemas across robots. They present centralized ASyMTRe and distributed ASyMTRe-D, with transportation and box-pushing examples. The method assumes design-time schemas and information types and forms coalitions for a single multirobot task (Proceedings of the IEEE, 2006).
 
