@@ -446,6 +446,8 @@
 
 ### Planning, task allocation, and constraints
 
+- **[A Privacy Preserving Algorithm for Multi-Agent Planning and Search](https://ijcai.org/proceedings/2015/219)**: Ronen I. Brafman introduces SECURE-MAFS for cooperative planning with finite-domain variables. The privacy analysis distinguishes withholding private data from preventing its inference and gives sufficient conditions under an honest-but-curious threat model. Complete privacy is not guaranteed generally (IJCAI, 2015).
+
 - **[MAA*: A Heuristic Search Algorithm for Solving Decentralized POMDPs](https://arxiv.org/abs/1207.1359)**: Daniel Szer, François Charpillet, and Shlomo Zilberstein search over joint policy trees using optimistic value bounds for cooperative finite-horizon Dec-POMDPs. The model has finite state, action, and observation spaces, a known start state, and synchronous policy execution (UAI, 2005; archived 2012).
 
 - **[Algorithm portfolios](https://www.cs.cornell.edu/gomes/pdf/2001_gomes_ai_portfolios.pdf)**: Carla P. Gomes and Bart Selman study combinations of randomized search procedures executed in parallel or interleaved on one processor. Experiments analyze how runtime variability and resource allocation affect performance on hard combinatorial problems. This is an adjacent foundation for heterogeneous collective search (Artificial Intelligence, 2001).
