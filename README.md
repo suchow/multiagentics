@@ -1154,6 +1154,8 @@
 
 ### Debate, reasoning, and aggregation
 
+- **[GAVEL: Evidence-Contract Debate with Mechanized Scrutiny for Provenance-Grounded Fact-Checking](https://aclanthology.org/2026.findings-acl.1789/)**: Xu, Li, and Sheng bind debaters’ atomic claims to retrieved evidence units. Deterministic checks validate citation identifiers and quoted spans; an LLM scrutinizer and judge assess arguments. Evaluation uses FEVEROUS and HOVER with shared Wikipedia retrieval. Citation checks do not establish semantic entailment (Findings of ACL, 2026).
+
 - **[VOUCH: Counterfactual Contracts for Multi-Agent Coordination](https://aclanthology.org/2026.findings-aacl.222/)**: Abhay Bhandarkar and Vedanth Nanesha test commitments about an agent’s own and a peer’s predictions after input interventions drawn from fixed menus. Evaluation spans multimodal classification, code, and mathematics. Shared failure modes can escape these checks (Findings of IJCNLP-AACL, 2026).
 
 - **[Auditing Multi-Agent LLM Reasoning Trees Outperforms Majority Vote and LLM-as-Judge](https://aclanthology.org/2026.emnlp-main.2642/)**: Yang et al. organize agent traces into reasoning trees and compare branch-level evidence at disagreements. Evaluation replaces final aggregation across four frameworks on GSM8K, MATH, AMC, and MMLU. Recovery depends on distinguishable candidate paths, including a correct minority answer (EMNLP, 2026).
