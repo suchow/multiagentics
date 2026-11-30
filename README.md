@@ -446,6 +446,8 @@
 
 ### Planning, task allocation, and constraints
 
+- **[Algorithms for a Temporal Decoupling Problem in Multi-Agent Planning](https://cdn.aaai.org/AAAI/2002/AAAI02-071.pdf)**: Luke Hunsberger adds constraints to consistent simple temporal networks so independently chosen local schedules remain jointly consistent under a prescribed partition. Greedy and Less-Greedy variants ensure termination of the temporal-decoupling algorithm (AAAI, 2002).
+
 - **[Coordination by design and the price of autonomy](https://link.springer.com/article/10.1007/s10458-009-9086-9)**: Ter Mors et al. constrain local planning problems before agents plan independently, using concurrent or sequential decomposition. They analyze feasibility and worst-case cost relative to a globally optimal plan in task-scheduling and resource-routing models (Autonomous Agents and Multi-Agent Systems, 2010; published online 2009).
 
 - **[A Privacy Preserving Algorithm for Multi-Agent Planning and Search](https://ijcai.org/proceedings/2015/219)**: Ronen I. Brafman introduces SECURE-MAFS for cooperative planning with finite-domain variables. The privacy analysis distinguishes withholding private data from preventing its inference and gives sufficient conditions under an honest-but-curious threat model. Complete privacy is not guaranteed generally (IJCAI, 2015).
