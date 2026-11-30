@@ -1534,6 +1534,8 @@
 
 ### Human teamwork and collective intelligence
 
+- **[The Group Polarization Phenomenon](https://pub-fb5027e0bdfb4fc4ab71242ed2116543.r2.dev/uploads/GroupPolarizationPhenomenon.pdf)**: David G. Myers and Helmut Lamm review human experiments in which discussion strengthens an initially dominant average response. They compare interpersonal-comparison and informational-influence accounts of group polarization (Psychological Bulletin, 1976; published-paper scan).
+
 - **[We Are Dynamo: Overcoming Stalling and Friction in Collective Action for Crowd Workers](https://hci.stanford.edu/publications/2015/dynamo/DynamoCHI2015.pdf)**: Salehi et al. study collective action among Mechanical Turk workers and introduce Dynamo for proposing issues, discussion, and mobilization. Three vignettes from two cases examine loss of momentum, conflict, and organizer interventions (CHI, 2015; qualitative human evidence).
 
 - **[Facts and Figuring: An Experimental Investigation of Network Structure and Performance in Information and Solution Spaces](https://pubsonline.informs.org/doi/10.1287/orsc.2015.0980)**: Shore, Bernstein, and Lazer vary communication networks in 16-person human problem-solving experiments. They distinguish information search from solution search and examine how clustering affects these activities differently. Transfer to AI teams is unverified (Organization Science, 2015).
