@@ -36,6 +36,8 @@
 
 - **[Multiagent Systems: A Modern Approach to Distributed Artificial Intelligence](https://mitpress.mit.edu/9780262232036/multiagent-systems/)**: Edited by Gerhard Weiss, this collection introduces multiagent systems and distributed artificial intelligence through theoretical and applied contributions from multiple researchers. It is intended for teaching, self-study, and reference (MIT Press, 1999).
 
+- **[Multi-Agent Reinforcement Learning: Foundations and Modern Approaches](https://www.marl-book.com/)**: Stefano V. Albrecht, Filippos Christianos, and Lukas Schäfer introduce game models, solution concepts, foundational algorithms, and deep multi-agent reinforcement learning. Topics include centralized training with decentralized execution, value decomposition, parameter sharing, self-play, and experimental practice. The book includes accompanying Python implementations (MIT Press, 2024).
+
 - **[A Comprehensive Survey of Multiagent Reinforcement Learning](https://csc.csudh.edu/btang/seminar/multiagent/survey1.pdf)**: Bușoniu, Babuška, and De Schutter classify multiagent reinforcement learning across cooperative, competitive, and mixed tasks, distinguishing stability from adaptation as learning goals (2008).
 
 - **[Autonomous agents modelling other agents: A comprehensive survey and open problems](https://www.cs.utexas.edu/~pstone/Papers/bib2html-links/AIJ18-Albrecht.pdf)**: Stefano V. Albrecht and Peter Stone survey methods for modelling other agents’ actions, goals, and beliefs. They compare assumptions across policy reconstruction, type-based reasoning, plan recognition, recursive reasoning, graphical models, and group modelling (Artificial Intelligence, 2018).
