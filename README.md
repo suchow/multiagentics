@@ -1759,6 +1759,8 @@
 
 - **[CrowdForge: Crowdsourcing Complex Work](https://smus.com/crowdforge/crowdforge-uist-11.pdf)**: Kittur, Smus, Khamkar, and Kraut organize complex human crowdsourced work through nested partition, map, and reduce tasks, with case studies in writing, decision making, and science journalism (UIST, 2011).
 
+- **[Feedback Gerrymandering: Steering Learned Judgments with Honest Feedback](https://arxiv.org/abs/2611.40097)**: Jiayuan Liu, Mingyu Guo, and Vincent Conitzer study strategic assignment of truthful human evaluators under fixed participation and panel constraints. Theory characterizes attainable majority patterns and reassignment costs. Offline experiments reuse recorded safety and video-hazard judgments to study effects on learned scorers; outcomes and mitigation effects depend on the task and scoring rule (2026 preprint; adjacent research on human feedback collection).
+
 - **[Expert Crowdsourcing with Flash Teams](https://stanfordhci.github.io/flash-teams/files/flash-teams-uist2014.pdf)**: Retelny et al. introduce Foundry to coordinate paid crowd experts through linked modular tasks, structured handoffs, pipelining, and staffing changes. Evaluation uses selected human design, animation, and educational tasks (UIST, 2014).
 
 - **[Psychological Strategies for Winning a Geopolitical Forecasting Tournament](https://www.psychologicalscience.org/journals/psychological-science/0956797614524255/)**: Mellers et al. evaluate probability training, collaborative teams, and grouping high-performing forecasters in a two-year human forecasting tournament. These interventions improved calibration and resolution under the studied conditions; team conditions also included collaboration training (Psychological Science, 2014).
