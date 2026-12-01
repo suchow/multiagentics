@@ -266,11 +266,11 @@
 
 ## Observability & trace tooling
 
-- **[OpenTelemetry GenAI semantic conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)**: Standard schema under OpenTelemetry defining attributes, spans, metrics, and events for generative AI and agent telemetry.
+- **[OpenTelemetry GenAI semantic conventions](https://github.com/open-telemetry/semantic-conventions-genai)**: Semantic conventions under OpenTelemetry defining attributes, spans, metrics, and events for generative AI and agent telemetry.
 - **[LangSmith](https://www.langchain.com/langsmith)**: Framework-agnostic SaaS platform from LangChain for tracing, evaluating, and monitoring LLM and agent applications.
 - **[Langfuse](https://github.com/langfuse/langfuse)**: Open-source (self-hostable) LLM engineering platform offering tracing, evaluation, prompt management, and datasets, with OpenTelemetry integration.
 - **[AgentOps](https://github.com/AgentOps-AI/agentops)**: Open-source Python SDK for monitoring AI agents, with session replay, LLM cost tracking, and integrations for CrewAI, AutoGen, LangChain, and the OpenAI Agents SDK.
-- **[Arize Phoenix](https://github.com/Arize-ai/phoenix)**: Open-source AI observability and evaluation tool with native OpenTelemetry support for tracing LLM and agent applications.
+- **[Arize Phoenix](https://github.com/Arize-ai/phoenix)**: AI observability and evaluation tool under Elastic License 2.0, with native OpenTelemetry support for tracing LLM and agent applications.
 - **[Inspect log viewer](https://github.com/UKGovernmentBEIS/inspect_ai)**: The UK AI Security Institute's evaluation framework, including a web-based log viewer for inspecting agent and evaluation transcripts.
 - **[OpenInference](https://github.com/Arize-ai/openinference)**: Specification and instrumentation libraries from Arize that complement OpenTelemetry to standardize tracing of AI applications.
 - **[Weights & Biases Weave](https://github.com/wandb/weave)**: Open-source toolkit from Weights & Biases for logging, tracing, and evaluating LLM application inputs, outputs, and calls.
