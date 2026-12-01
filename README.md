@@ -381,6 +381,8 @@
 
 - **[Towards Flexible Teamwork](https://arxiv.org/abs/cs/9709101)**: Milind Tambe introduces STEAM, an implemented teamwork model with team monitoring, reorganization, and selective communication (JAIR, 1997).
 
+- **[Planned team activity](https://link.springer.com/chapter/10.1007/3-540-58266-5_13)**: David Kinny, Elizabeth Sonenberg, Magnus Ljungberg, Gil Tidhar, Anand Rao, and Eric Werner introduce a language for joint plans, formation of suitably skilled teams, and synchronized plan execution. Agents use plan repertoires supplied in advance (Artificial Social Systems, 1994; MAAMAW 1992).
+
 - **[Ad Hoc Autonomous Agent Teams: Collaboration without Pre-Coordination](https://www.cs.utexas.edu/~pstone/Papers/bib2html/b2hd-AAAI10-adhoc.html)**: Peter Stone, Gal A. Kaminka, Sarit Kraus, and Jeffrey S. Rosenschein define cooperation with previously unfamiliar teammates without jointly designed strategies. The paper proposes an evaluation paradigm and research challenge for ad hoc teamwork (AAAI, 2010).
 
 - **[Intention Is Choice with Commitment](https://cs.stanford.edu/~epacuit/classes/lori-spr09/cohenlevesque-intention-aij90.pdf)**: Cohen and Levesque formalize relationships among beliefs, goals, actions, and persistent commitments, including conditions for abandoning intentions (1990).
