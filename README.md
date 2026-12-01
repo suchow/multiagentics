@@ -184,7 +184,7 @@
 - **[The Neural MMO Platform for Massively Multiagent Research](https://arxiv.org/abs/2110.07594)**: Suarez, Du, Zhu, Mordatch, and Isola describe the 2021 MMO-inspired platform combining large agent populations, long horizons, open-ended tasks, and modular game systems (2021).
 - **[POSGGym: a library for decision-theoretic planning and learning in partially observable, multi-agent environments](https://link.springer.com/article/10.1007/s10458-025-09716-6)**: Schwartz et al. introduce partially observable multi-agent environments with dynamics models and reference co-player policies for planning and reinforcement-learning evaluation (Autonomous Agents and Multi-Agent Systems, 2025).
 - **[AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society](https://www.sciopen.com/article/10.26599/IF.2026.9710004)**: Piao et al. simulate large populations of language-model agents in social environments for experiments on collective behavior and policy interventions (iFuture, 2026, accepted article; [preprint](https://arxiv.org/abs/2502.08691)).
-- **[How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis](https://arxiv.org/abs/2402.05863)**: Bianchi et al. introduce multi-turn ultimatum, trading, and price-negotiation games between language agents (2024).
+- **[How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis](https://proceedings.mlr.press/v235/bianchi24a.html)**: Bianchi et al. introduce multi-turn ultimatum, trading, and price-negotiation games between language agents (ICML, 2024).
 - **[MAgent2](https://github.com/Farama-Foundation/MAgent2)**: A Farama Foundation engine and reference environments for gridworld scenarios with very large numbers of agents.
 - **[AgentVerse](https://github.com/OpenBMB/AgentVerse)**: A framework for deploying multiple LLM agents in task-solving and social-simulation environments.
 - **[VirtualHome](https://github.com/xavierpuigf/virtualhome)**: A Python and Unity platform for simulating multi-agent household activities via programs.
@@ -1203,7 +1203,7 @@
 
 - **[Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence](https://proceedings.iclr.cc/paper_files/paper/2025/hash/59c27bf8d56d3d50c7aeaf7535dee975-Abstract-Conference.html)**: Chen et al. integrate heterogeneous agents through client wrappers, a central discovery and messaging server, and dynamic group conversations. Evaluation uses GAIA validation tasks, open-ended instructions, simulated robot planning, and retrieval-augmented question answering (ICLR, 2025).
 
-- **[A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration](https://arxiv.org/abs/2310.02170)**: Liu et al. introduce DyLAN, which selects agent teams through preliminary trials and adjusts communication during task solving (2024).
+- **[A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration](https://openreview.net/forum?id=XII0Wp1XA9)**: Liu et al. introduce DyLAN, which selects agent teams through preliminary trials and adjusts communication during task solving (COLM, 2024).
 
 - **[AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration](https://aclanthology.org/2025.acl-long.1170/)**: Wang et al. learn round-specific collaboration graphs that remove redundant agents and messages. They evaluate task performance and token use (ACL, 2025).
 
