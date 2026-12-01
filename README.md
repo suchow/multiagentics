@@ -72,9 +72,13 @@
 
 - **[Autonomous agents modelling other agents: A comprehensive survey and open problems](https://www.cs.utexas.edu/~pstone/Papers/bib2html-links/AIJ18-Albrecht.pdf)**: Stefano V. Albrecht and Peter Stone survey methods for modelling other agents’ actions, goals, and beliefs. They compare assumptions across policy reconstruction, type-based reasoning, plan recognition, recursive reasoning, graphical models, and group modelling (Artificial Intelligence, 2018).
 
+- **[A Survey of Learning in Multiagent Environments: Dealing with Non-Stationarity](https://arxiv.org/abs/1707.09183)**: Pablo Hernandez-Leal, Michael Kaisers, Tim Baarslag, and Enrique Munoz de Cote survey learning with changing opponents across game theory, reinforcement learning, and multi-armed bandits. Their taxonomy distinguishes ignoring changes, forgetting, responding to target opponents, learning opponent models, and recursive reasoning (2017 preprint; revised 2019).
+
 - **[Algorithmic Game Theory](https://www.cs.cornell.edu/~eva/algorithmic-game-theory.pdf)**: Edited by Noam Nisan, Tim Roughgarden, Éva Tardos, and Vijay V. Vazirani, this collection covers equilibrium computation, algorithmic mechanism design, auctions, and equilibrium inefficiency, including applications to networks and information markets (Cambridge University Press, 2007).
 
 - **[A Concise Introduction to Decentralized POMDPs](https://www.fransoliehoek.net/pub-html/htmlfiles/b2hd-OliehoekAmato16book.html)**: Frans A. Oliehoek and Christopher Amato introduce cooperative planning with decentralized observations and survey exact and approximate solution methods (Springer, 2016).
+
+- **[A Survey of Research in Distributed, Continual Planning](https://www.sri.com/publication/artificial-intelligence-pubs/a-survey-of-research-in-distributed-continual-planning/)**: Marie E. desJardins, Edmund H. Durfee, Charles L. Ortiz, Jr., and Michael J. Wolverton review distributed planning with interleaved execution, uncertainty, and replanning. The survey includes collaboration among computational agents and human planners in dynamic environments (AI Magazine, 1999).
 
 - **[Cooperative Multi-Agent Learning: The State of the Art](https://link.springer.com/article/10.1007/s10458-005-2631-2)**: Liviu Panait and Sean Luke survey cooperative learning across reinforcement learning, evolutionary computation, game theory, and robotics. They distinguish single-learner team optimization from concurrent learning and examine communication, task decomposition, scalability, and adaptive dynamics (Autonomous Agents and Multi-Agent Systems, 2005; publisher abstract).
 
