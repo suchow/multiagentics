@@ -158,7 +158,7 @@
 ## Orchestration frameworks
 
 - **[LangGraph](https://github.com/langchain-ai/langgraph)**: A low-level orchestration framework from LangChain for building stateful, long-running multi-agent systems as graphs.
-- **[Microsoft AutoGen](https://github.com/microsoft/autogen)**: A multi-agent conversation framework from Microsoft, now in maintenance mode with development continuing in the Microsoft Agent Framework.
+- **[Microsoft AutoGen](https://github.com/microsoft/autogen)**: A multi-agent conversation framework from Microsoft, now archived. Microsoft directs users to Microsoft Agent Framework.
 - **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)**: OpenAI's Python SDK for building multi-agent workflows with handoffs, guardrails, and tracing across many LLM providers.
 
 - **[CrewAI](https://github.com/crewAIInc/crewAI)**: A Python framework for orchestrating role-playing autonomous agents that collaborate through Crews and event-driven Flows.
