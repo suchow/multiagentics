@@ -1197,7 +1197,7 @@
 
 - **[Multi-agent Architecture Search via Agentic Supernet](https://proceedings.mlr.press/v267/zhang25bi.html)**: Zhang et al. introduce MaAS, which samples query-dependent multi-agent architectures from a learned distribution. They evaluate task performance and inference costs across six benchmarks, including transfer across datasets and language-model backbones (ICML, 2025).
 
-- **[AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors](https://arxiv.org/abs/2308.10848)**: Chen et al. propose a framework that dynamically adjusts agent group composition and studies emergent social behaviors during collaboration (2023).
+- **[AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors](https://proceedings.iclr.cc/paper_files/paper/2024/hash/578e65cdee35d00c708d4c64bce32971-Abstract-Conference.html)**: Chen et al. recruit task-specific roles, coordinate group decisions, execute actions, and use evaluation feedback to revise group composition. Evaluation covers text understanding, reasoning, coding, tool use, and simulated embodied tasks (ICLR, 2024).
 
 - **[Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence](https://proceedings.iclr.cc/paper_files/paper/2025/hash/59c27bf8d56d3d50c7aeaf7535dee975-Abstract-Conference.html)**: Chen et al. integrate heterogeneous agents through client wrappers, a central discovery and messaging server, and dynamic group conversations. Evaluation uses GAIA validation tasks, open-ended instructions, simulated robot planning, and retrieval-augmented question answering (ICLR, 2025).
 
@@ -1276,6 +1276,8 @@
 - **[Should we be going MAD? A Look at Multi-Agent Debate Strategies for LLMs](https://proceedings.mlr.press/v235/smit24a.html)**: Smit et al. compare debate and prompting strategies through accuracy, cost, and time. They examine sensitivity to protocol settings and agent agreement (ICML, 2024).
 
 - **[Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/934252acd87f254d5d4672fbde283bd2-Abstract-Conference.html)**: Choi, Zhu, and Li separate voting from inter-agent discussion across seven NLP benchmarks and examine their respective contributions to debate performance (NeurIPS, 2025).
+
+- **[Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://openreview.net/references/pdf?id=xIxIkdndPl)**: Wang et al. sample multiple reasoning paths from one language model and aggregate their final answers by majority vote. Evaluation covers arithmetic and commonsense reasoning. The method is a single-model sampling baseline for collaboration studies (ICLR, 2023).
 
 - **[More Agents Is All You Need](https://arxiv.org/abs/2402.05120)**: Li et al. introduce Agent Forest, which aggregates repeated model or workflow outputs through answer voting and similarity-based code selection. Evaluation varies ensemble size across arithmetic, general reasoning, and code-generation benchmarks. Token use increases with ensemble size (TMLR, 2024; linked revised preprint).
 
