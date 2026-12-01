@@ -874,6 +874,8 @@
 
 - **[On the Utility of Learning about Humans for Human-AI Coordination](https://proceedings.neurips.cc/paper/2019/hash/f5b1b89d98b7286673128a5fb112cb9a-Abstract.html)**: Carroll et al. compare self-play and population-based training with agents trained to coordinate with a learned human model in Overcooked. A human user study also favors human-aware training, with a weaker effect than the model-based comparison (NeurIPS, 2019).
 
+- **[Cooperative Inverse Reinforcement Learning](https://proceedings.neurips.cc/paper/2016/hash/c3395dd46c34fa7fd8d729d8cf88b7a8-Abstract.html)**: Hadfield-Menell et al. model human–robot cooperation as a two-player shared-reward game with reward parameters initially known only to the human. They reduce joint-policy optimization to a POMDP. An approximate teaching policy is evaluated in simulated grid navigation (NIPS, 2016).
+
 - **[Nash Q-Learning for General-Sum Stochastic Games](https://www.jmlr.org/papers/v4/hu03a.html)**: Hu and Wellman extend Q-learning through joint-action values and Nash-equilibrium updates, with convergence guarantees restricted to specified stage games (JMLR, 2003).
 
 - **[Multiagent Learning Using a Variable Learning Rate](https://publications.ri.cmu.edu/multiagent-learning-using-a-variable-learning-rate)**: Bowling and Veloso introduce the WoLF principle for varying learning rates against adapting opponents. Their theoretical self-play convergence result concerns a restricted class of iterated matrix games (2002).
@@ -1173,7 +1175,7 @@
 
 ### LLM team architectures and orchestration
 
-- **[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155)**: Wu et al. present an open-source framework for building applications from customizable, conversable LLM agents (2023).
+- **[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversations](https://openreview.net/forum?id=BAakY1hNKS)**: Wu et al. introduce customizable agents combining LLMs, human inputs, and tools. Conversation patterns are programmed in natural language and code (COLM, 2024).
 
 - **[MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework](https://arxiv.org/abs/2308.00352)**: Hong et al. encode standardized operating procedures into an assembly-line multi-agent framework for software tasks (2023).
 
