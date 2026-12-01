@@ -673,6 +673,8 @@
 
 - **[Knowledge and Common Knowledge in a Distributed Environment](https://groups.csail.mit.edu/tds/papers/Halpern/JACM90.pdf)**: Halpern and Moses formalize group knowledge and its role in coordinated action, including attainable weaker forms of common knowledge under specified communication and timing models (JACM, 1990).
 
+- **[The Electronic Mail Game: Strategic Behavior Under “Almost Common Knowledge”](https://arielrubinstein.org/papers/32.pdf)**: Ariel Rubinstein analyzes two-player coordination after automatic acknowledgment exchanges over an unreliable channel. Under specified priors, payoffs, and an equilibrium restriction, arbitrarily many successful exchanges fail to induce the coordinated action available under common knowledge (American Economic Review, 1989).
+
 - **[Linearizability: A Correctness Condition for Concurrent Objects](https://www.cs.columbia.edu/~wing/publications/HerlihyWing90.pdf)**: Maurice P. Herlihy and Jeannette M. Wing define linearizability for concurrent objects: operations appear to take effect between invocation and response, preserving the order of non-overlapping operations. They provide methods for reasoning about implementations using sequential specifications (ACM Transactions on Programming Languages and Systems, 1990).
 
 - **[Consensus in the Presence of Partial Synchrony](https://cs.nyu.edu/~apanda/classes/sp25/papers/dwork88consensus.pdf)**: Cynthia Dwork, Nancy Lynch, and Larry Stockmeyer define partial synchrony and establish consensus protocols and resilience bounds under several timing and failure models. Timing bounds may be unknown or become valid after an unknown stabilization time (Journal of the ACM, 1988).
@@ -1609,6 +1611,8 @@
 - **[Alternating-Time Temporal Logic](https://www.cis.upenn.edu/~alur/Jacm02.pdf)**: Rajeev Alur, Thomas A. Henzinger, and Orna Kupferman introduce logics for specifying strategic abilities in open systems. Selective path quantifiers describe outcomes that coalitions can enforce within concurrent game structures (Journal of the ACM, 2002; expanded journal version of a 1997 conference paper).
 
 - **[MCMAS: A Model Checker for the Verification of Multi-Agent Systems](https://www.doc.ic.ac.uk/~alessio/papers/09/CAV-AL%2B.pdf)**: Alessio Lomuscio, Hongyang Qu, and Franco Raimondi present a symbolic model checker for temporal, epistemic, cooperation, and correctness properties. Verification operates on formal interpreted-system models of agents and their environment (CAV, 2009).
+
+- **[Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems](https://arxiv.org/abs/2607.09766)**: Yaowen Ye and Jacob Steinhardt study adversarial peer reporting across three simulated competitive environments. Their EscRepVote mechanism combines historical reporter reliability with asymmetric, escalating reputation penalties. Evaluation compares five enforcement mechanisms and prompted or fine-tuned adversaries; direct attacks on the LLM verifier are outside the threat model (NeurIPS, 2026).
 
 - **[Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety](https://aclanthology.org/2026.emnlp-main.1005/)**: Zhou et al. examine loss of source and authority cues during delegation in a controlled two-agent, single-step harness with simulated tools. Channel-placement controls for reflective leaders distinguish reformulation from trust escalation. Their Trust Boundary Auditor evaluates delegations that pass leader filtering (EMNLP, 2026).
 
