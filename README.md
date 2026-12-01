@@ -1120,6 +1120,8 @@
 
 - **[Desiderata for Agent Communication Languages](https://research.cs.umbc.edu/kqml/papers/desiderata-acl/root.html)**: Mayfield, Labrou, and Finin propose requirements for agent communication languages across syntax, content, semantics, implementation, networking, environment, and reliability. They assess KQML against these requirements (AAAI Spring Symposium, 1995).
 
+- **[A Protocol-Based Semantics for an Agent Communication Language](https://ijcai.org/proceedings/1999/70)**: Jeremy Pitt and E. H. Mamdani define acceptable message replies through protocols and conversation state. Normative and informative specifications connect these rules to intentions in two illustrative BDI-style agents (IJCAI, 1999).
+
 - **[Operational Specification of a Commitment-Based Agent Communication Language](https://people.lu.usi.ch/fornaran/papers/AAMAS02_fornara_colombetti.pdf)**: Nicoletta Fornara and Marco Colombetti specify social commitments as objects with explicit states and operations. Conditional commitments and precommitments define speech-act meanings. A negotiation protocol illustrates these definitions. The model uses formal temporal propositions and observable commitment objects (AAMAS, 2002).
 
 - **[Flexible Protocol Specification and Execution: Applying Event Calculus Planning using Commitments](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/aamas-02-protocols.pdf)**: Pınar Yolum and Munindar P. Singh represent protocol actions as operations on social commitments and use an event-calculus planner to generate execution paths. A simplified NetBill purchasing example illustrates alternative interactions. Runtime planning requires agents capable of processing the supplied logical rules (AAMAS, 2002).
@@ -1426,6 +1428,8 @@
 - **[The Illusion of Multi-Agent Advantage](https://arxiv.org/abs/2606.13003)**: Jwalapuram et al. compare automatically generated agent systems with chain-of-thought self-consistency baselines on reasoning and interactive workflows. A synthetic benchmark tests decomposition, context separation, and parallelization, including comparisons with expert-designed teams (2026 preprint).
 
 - **[Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs](https://proceedings.mlr.press/v306/li26ej.html)**: Li, Naito, and Shirado introduce HiddenBench, using 65 hidden-profile tasks to study whether agent groups discover and combine separately held information (ICML, 2026).
+
+- **[SOTOPIA-TOM: Evaluating Privacy and Information Management in Multi-Agent Interaction with Theory of Mind](https://proceedings.colm.cc/paper_files/paper/2026/hash/02c080341e534c5a02566c8af0bf7137-Abstract-Conference.html)**: Yashwanth YS et al. introduce 160 human-reviewed scenarios with three to five agents, partitioned knowledge, and channel-dependent sharing permissions. Model-based evaluation measures disclosure, information requests, coordination efficiency, and privacy violations (COLM, 2026 pre-proceedings).
 
 - **[Multi-Agent Teams Hold Experts Back](https://proceedings.mlr.press/v306/pappu26a.html)**: Pappu et al. evaluate whether self-organizing LLM teams match their strongest member and examine failures to use identified expertise across tested teams and benchmarks (ICML, 2026).
 
