@@ -2051,6 +2051,7 @@
 
 - **[Foerster Lab for AI Research (FLAIR)](https://foersterlab.com/)**: Research on reinforcement learning in multi-agent, meta-learning, and open-ended settings.
 - **[Foundations of Cooperative AI Lab (FOCAL)](https://www.cs.cmu.edu/~focal/)**: Vincent Conitzer’s lab develops game-theoretic foundations for cooperation among autonomous AI agents.
+- **[Electronic Marketplaces Laboratory](https://www.cs.cmu.edu/~amem/)**: Tuomas Sandholm’s Carnegie Mellon University group studies equilibrium computation, automated negotiation, market design, combinatorial auctions, and AI for imperfect-information games.
 - **[Prorok Lab](https://www.proroklab.org/)**: Research on decentralized robot coordination, learned communication, multi-agent reinforcement learning, and collective intelligence; develops VMAS and other multi-robot research tools.
 - **[Kumar Robotics](https://kumarrobotics.org/)**: A group within Penn’s GRASP laboratory studying autonomous ground and aerial robots, bio-inspired collective behavior, and robot swarms.
 - **[Center for Human-Compatible Artificial Intelligence (CHAI)](https://humancompatible.ai/)**: Research on beneficial AI, including learning when autonomous agents should act or request expert assistance.
@@ -2058,6 +2059,7 @@
 
 - **[IIIA-CSIC Multiagent Systems group](https://www.iiia.csic.es/es/research/grupos-de-investigacion/sistemas-multiagente/)**: Research on computational negotiation, coordination and organization, trust and reputation, optimization, and human-centered multi-agent systems.
 - **[TU Delft Sequential Decision Making](https://research.tudelft.nl/en/organisations/sequential-decision-making/)**: Research on planning and reinforcement learning under uncertainty, including multiagent planning, interactive learning, and coordination.
+- **[Intelligent Systems Lab (ISLa)](https://isla-lab.github.io/)**: A University of Verona group studying multi-agent coordination, reinforcement learning, planning under uncertainty, and multi-agent path finding.
 - **[DFKI Agents and Simulated Reality](https://www.dfki.de/en/web/research/research-departments/agents-and-simulated-reality)**: Research on distributed and hybrid planning, model-driven multiagent systems, semantic technologies, and coordination of data and services.
 - **[BIGAI Multi-Agent System research](https://eng.bigai.ai/research-direction/mas/)**: Research on multi-agent reinforcement learning, cooperation in social dilemmas, social simulation, mechanism design, and agent-system evaluation.
 
