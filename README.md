@@ -1653,6 +1653,8 @@
 
 - **[Pooling of Unshared Information in Group Decision Making: Biased Information Sampling During Discussion](https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf)**: Garold Stasser and William Titus study biased information sampling in human group discussions through a simulated political caucus. Shared information and existing preferences dominate discussion in the studied setting (Journal of Personality and Social Psychology, 1985).
 
+- **[Bias in Judgment: Comparing Individuals and Groups](https://kar.kent.ac.uk/41331/1/KerrMcCounKramer.1996.BiasPaper.pdf)**: Kerr, MacCoun, and Kramer review human individual–group differences in systematic judgment bias and analyze them through social decision schemes. Relative bias depends on the judgment process, group size, initial judgments, and bias type. Transfer to AI teams is unverified (Psychological Review, 1996).
+
 - **[Transactive Memory: A Contemporary Analysis of the Group Mind](https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner%20Transactive%20Memory.pdf)**: Daniel M. Wegner describes human-group memory as individual memory systems linked by communication, including knowledge of who stores particular information (1987).
 
 - **[Cognition in the Wild](https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/)**: Edwin Hutchins analyzes ship navigation as cognition distributed across a human team, its instruments, and its organizational practices. The book develops an ethnographic account of collective cognition (MIT Press, 1995; linked paperback edition, 1996).
