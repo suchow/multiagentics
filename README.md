@@ -28,6 +28,16 @@
   - [Human teamwork and collective intelligence](#human-teamwork-and-collective-intelligence)
   - [Robotics, swarms, and collective control](#robotics-swarms-and-collective-control)
 - [Researchers & labs](#researchers--labs)
+  - [Social simulation researchers](#social-simulation-researchers)
+  - [Cooperative AI and game theory researchers](#cooperative-ai-and-game-theory-researchers)
+  - [Classical multi-agent systems researchers](#classical-multi-agent-systems-researchers)
+  - [Multi-agent learning researchers](#multi-agent-learning-researchers)
+  - [LLM collaboration researchers](#llm-collaboration-researchers)
+  - [Self-play and negotiation researchers](#self-play-and-negotiation-researchers)
+  - [Agent safety and social intelligence researchers](#agent-safety-and-social-intelligence-researchers)
+  - [Computational social science researchers](#computational-social-science-researchers)
+  - [Cooperative agents and robustness researchers](#cooperative-agents-and-robustness-researchers)
+  - [Research labs and groups](#research-labs-and-groups)
 - [Funders, programs & RFPs](#funders-programs--rfps)
 - [Workshops, venues & communities](#workshops-venues--communities)
   - [Conferences and journals](#conferences-and-journals)
@@ -1919,20 +1929,38 @@
 
 ## Researchers & labs
 
-*Generative social simulation & cooperative AI*
+### Social simulation researchers
+
 - **[Joel Z. Leibo](https://www.jzleibo.com/)**: Google DeepMind; creator of Melting Pot and Concordia, and a cultural-evolution framing of multi-agent cooperation.
 - **[Alexander Vezhnevets](https://www.vezhnick.com/)**: Google DeepMind; lead of Concordia and generative agent-based modeling.
 - **[Allan Dafoe](https://www.allandafoe.com/)**: Google DeepMind; founder of the Centre for the Governance of AI and the Cooperative AI Foundation.
 - **[Edgar A. Duéñez-Guzmán](https://scholar.google.com/citations?user=Hl5wdRMAAAAJ&hl=en)**: Game theory and multi-agent reinforcement learning; contributor to Melting Pot and Concordia.
 
-*Cooperative AI & game theory*
+- **[Michael S. Bernstein](https://hci.stanford.edu/msb/)**: Research on social computing, human collaboration, and generative agent simulations.
+- **[Joon Sung Park](https://www.joonsungpark.com/)**: Research on generative agents with memory, reflection, and planning, including simulations grounded in human self-reports.
+
+### Cooperative AI and game theory researchers
+
 - **[Vincent Conitzer](https://www.cs.cmu.edu/~conitzer/)**: Carnegie Mellon University; directs FOCAL, on game-theoretic foundations of cooperative AI.
 - **[Michael P. Wellman](https://strategicreasoning.org/michael-p-wellman/)**: University of Michigan; empirical game-theoretic analysis and market games.
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Cooperative AI Foundation / Center on Long-Term Risk; bargaining and conflict.
 
-*Multi-agent reinforcement learning*
+- **[Kevin Leyton-Brown and UBC’s Game Theory & Decision Theory group](https://www.cs.ubc.ca/cs-research/lci/research-groups/game-theory-decision-theory)**: Research on algorithmic game theory, multiagent systems, mechanism design, auctions, and decision processes.
+
+### Classical multi-agent systems researchers
+
+- **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
+- **[Nick Jennings](https://www.lboro.ac.uk/services/vco/smt/vc-prof-jennings/)**: Research on agent-based computing and engineering systems containing humans and software agents in open, dynamic environments.
+- **[Milind Tambe and Teamcore](https://seas.harvard.edu/person/milind-tambe)**: Research on multiagent reasoning, game theory, reinforcement learning, and resource allocation for public health, conservation, and security.
+- **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
+- **[Makoto Yokoo and the Multi-Agent Laboratory](https://agent.inf.kyushu-u.ac.jp/yokoo-lab/?lang=en&page_id=38)**: Research on distributed constraint reasoning, auctions, matching, and mechanism design for coordinating humans and software agents.
+- **[William Yeoh](https://engineering.washu.edu/faculty/William-Yeoh.html)**: Research on distributed constraint optimization, planning, and scheduling for human-aware agent systems.
+- **[Edmund Durfee](https://arc.engin.umich.edu/faculty/ed-durfee/)**: Research on multiagent planning and coordination, human–agent teaming, and automated decision-making.
+
+### Multi-agent learning researchers
+
 - **[Jakob Foerster](https://www.jakobfoerster.com/)**: University of Oxford (FLAIR) and Meta FAIR; deep multi-agent reinforcement learning.
 - **[Natasha Jaques](https://natashajaques.ai/)**: University of Washington / Google DeepMind; social reinforcement learning.
 - **[Eugene Vinitsky](https://www.eugenevinitsky.com/)**: New York University; multi-agent reinforcement learning at scale.
@@ -1941,24 +1969,55 @@
 - **[Christian Schroeder de Witt](https://wittlab.ai/)**: University of Oxford; multi-agent security and covert communication.
 - **[Max Kleiman-Weiner](http://faculty.washington.edu/maxkw/)**: University of Washington; computational models of cooperation and social learning.
 
-*Self-play & negotiation*
+- **[Shimon Whiteson and WhiRL](https://whirl.cs.ox.ac.uk/pages/research.html)**: Research on cooperative multi-agent reinforcement learning, including value factorization, credit assignment, exploration, and learned communication.
+- **[Peter Stone and LARG](https://www.cs.utexas.edu/~pstone/research.shtml)**: The Learning Agents Research Group studies multiagent learning, ad hoc teamwork, autonomous agents, and robot soccer.
+- **[Stefano V. Albrecht](https://agents-lab.org/stefano-albrecht/)**: Leads the Autonomous Agents Research Group at Nanyang Technological University, studying multi-agent interaction, reinforcement learning, game theory, and decision-making under uncertainty.
+- **[Frans A. Oliehoek](https://www.tudelft.nl/en/staff/f.a.oliehoek/)**: Research on interactive learning, planning under uncertainty, and multiagent systems.
+- **[Christopher Amato](https://www.khoury.northeastern.edu/people/chris-amato/)**: Research on planning and reinforcement learning in partially observable multi-agent and multi-robot systems.
+- **[Chongjie Zhang](https://engineering.washu.edu/faculty/Chongjie-Zhang.html)**: Research on deep reinforcement learning, multi-agent collaboration, and human–AI interaction.
+- **[Yaodong Yang](https://yangyaodong.com/)**: Research on reinforcement learning, multi-agent systems, game theory, and alignment, including cooperative learning, self-play, and opponent modeling.
+- **[Michael Bowling](https://www.amii.ca/people/michael-bowling)**: Research on multiagent learning, planning, and imperfect-information games, including computer poker.
+
+### LLM collaboration researchers
+
+- **[Qingyun Wu](https://qingyun-wu.github.io/)**: Research on multi-agent LLM systems and automated machine learning; contributor to AutoGen and FLAML.
+- **[Chi Wang](https://github.com/sonichi)**: Research and open-source development on agent collaboration and automated model selection, including AutoGen, AG2, and FLAML.
+- **[Guohao Li](https://ghli.org/)**: Research on communicative agents, embodied AI, and graph learning; founder and core lead of CAMEL-AI.
+- **[Weize Chen](https://weizechen.com/)**: Research on LLM agent communication, cooperation, and self-evolution; contributor to AgentVerse and Internet of Agents.
+- **[Cheng Yang](https://yangchengbupt.github.io/)**: Research on LLM collaboration and graph learning; contributor to AgentVerse, Internet of Agents, and MacNet.
+- **[Diyi Yang and Stanford SALT Lab](https://saltlab.stanford.edu/)**: Research on socially aware language technologies and human–agent collaboration, including DyLAN and CollabSkill.
+
+### Self-play and negotiation researchers
+
 - **[Noam Brown](https://noambrown.com/)**: OpenAI; self-play, search, and strategic reasoning (CICERO).
 - **[Tim Baarslag](https://homepages.cwi.nl/~baarslag/)**: CWI and Utrecht University; automated negotiation and the ANAC competition.
 
-*Failure modes, collusion & social intelligence*
+### Agent safety and social intelligence researchers
+
 - **[Maarten Sap](https://maartensap.com/)**: Carnegie Mellon University / Allen Institute for AI; social intelligence in language agents (SOTOPIA).
 - **[Mert Cemri](https://people.eecs.berkeley.edu/~mert_cemri/)**: UC Berkeley; multi-agent failure taxonomy (MAST).
 - **[Sara Fish](https://sara-fish.github.io/)**: Harvard University; algorithmic collusion among LLM agents.
 - **[Emilio Calvano](https://emiliocalvano.wixsite.com/emiliocalvano)**: LUISS / Toulouse School of Economics; algorithmic pricing and collusion.
 
-*Computational social science of agents*
+### Computational social science researchers
+
 - **[Iyad Rahwan](https://www.rahwan.me/)**: Max Planck Institute for Human Development; machine behavior and cooperative AI.
 - **[Andrea Baronchelli](https://www.andreabaronchelli.com/)**: City St George's, University of London; emergence of social conventions in human and LLM populations.
 
-*Cooperative agents & robustness (adjacent)*
+### Cooperative agents and robustness researchers
+
 - **[Adam Gleave](https://www.gleave.me/)**: FAR AI; multi-agent robustness and adversarial policies.
 - **[Sheila McIlraith](https://www.cs.toronto.edu/~sheila/)**: University of Toronto; theory of mind for cooperative agents.
 - **[Susmit Jha](https://susmitjha.github.io/)**: SRI International; assured autonomy and trustworthy AI.
+
+### Research labs and groups
+
+- **[Foerster Lab for AI Research (FLAIR)](https://foersterlab.com/)**: Research on reinforcement learning in multi-agent, meta-learning, and open-ended settings.
+- **[Foundations of Cooperative AI Lab (FOCAL)](https://www.cs.cmu.edu/~focal/)**: Vincent Conitzer’s lab develops game-theoretic foundations for cooperation among autonomous AI agents.
+- **[Prorok Lab](https://www.proroklab.org/)**: Research on decentralized robot coordination, learned communication, multi-agent reinforcement learning, and collective intelligence; develops VMAS and other multi-robot research tools.
+- **[Kumar Robotics](https://kumarrobotics.org/)**: A group within Penn’s GRASP laboratory studying autonomous ground and aerial robots, bio-inspired collective behavior, and robot swarms.
+- **[Center for Human-Compatible Artificial Intelligence (CHAI)](https://humancompatible.ai/)**: Research on beneficial AI, including learning when autonomous agents should act or request expert assistance.
+- **[MARBLE](https://edinburgh-rl.github.io/)**: Edinburgh’s Multi-Agent, Reinforcement, Behavior and Learning interest group, formerly the Autonomous Agents Research Group; organizes research talks and reading-group meetings.
 
 ## Funders, programs & RFPs
 
