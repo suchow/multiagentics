@@ -2052,6 +2052,8 @@
 - **[Distributed Artificial Intelligence (DAI)](https://adai.ai/index.html)**: A conference series on distributed AI, including multi-agent systems, distributed learning, and computational game theory.
 - **[GameSec](https://www.gamesec-conf.org/)**: The Conference on Game Theory and AI for Security studies strategic decision-making, adversarial reasoning, mechanism design, and learning for security and privacy.
 
+- **[PAAMS](https://paams.net/)**: The International Conference on Practical Applications of Agents and Multi-Agent Systems presents research on applying, validating, and deploying agent-based models, methods, and technologies.
+
 ### Recurring workshops
 
 - **[Cooperative AI Workshop](https://www.cooperativeai.com/events)**: The Cooperative AI Foundation’s recurring workshops at NeurIPS and other machine-learning conferences.
