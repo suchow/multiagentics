@@ -946,6 +946,8 @@
 
 - **[R-MAX - A General Polynomial Time Algorithm for Near-Optimal Reinforcement Learning](https://www.jmlr.org/papers/v3/brafman02a.html)**: Ronen I. Brafman and Moshe Tennenholtz develop optimistic model-based reinforcement learning with near-optimal average-reward guarantees covering zero-sum stochastic games. The bounds depend on finite state/action spaces and return mixing time (JMLR, 2002).
 
+- **[MATCHA: Bridging the Gap between Sample and Wall-Clock Efficiency in Model-Based Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.40255)**: Ye et al. combine accelerator-resident model-based training with batched Path-Guided Frontier Search. Evaluation compares training throughput and sample efficiency in SMAX, Overcooked, and MPE, including search-method ablations within the same architecture (2026 preprint).
+
 - **[AWESOME: A General Multiagent Learning Algorithm that Converges in Self-Play and Learns a Best Response Against Stationary Opponents](https://arxiv.org/abs/cs/0307002)**: Vincent Conitzer and Tuomas Sandholm introduce an algorithm with self-play Nash-convergence and stationary-opponent best-response guarantees in finite repeated games. The method assumes a known game, observed actions, and a common precomputed equilibrium for self-play (ICML, 2003; [journal extension](https://www.cs.cmu.edu/~sandholm/www/awesome.ml07.pdf), Machine Learning, 2007).
 
 - **[Superhuman AI for multiplayer poker](https://noambrown.com/papers/19-Science-Superhuman.pdf)**: Noam Brown and Tuomas Sandholm introduce Pluribus, combining a self-play blueprint strategy with real-time search for six-player no-limit Texas hold’em. They evaluate play against professional human players (Science, 2019).
@@ -1682,6 +1684,8 @@
 ### Human teamwork and collective intelligence
 
 - **[When combinations of humans and AI are useful: A systematic review and meta-analysis](https://www.nature.com/articles/s41562-024-02024-1)**: Michelle Vaccaro, Abdullah Almaatouq, and Thomas Malone synthesize 106 experiments comparing human–AI combinations with humans and AI alone. They distinguish improvement over humans alone from improvement over the stronger individual component (Nature Human Behaviour, 2024; [author manuscript](https://arxiv.org/html/2405.06087)).
+
+- **[Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance](https://idl.uw.edu/papers/ai-explanations-team-performance)**: Bansal et al. compare explanation formats and confidence displays in human–AI decision tasks with comparable human and AI accuracy. Explanations do not significantly improve team accuracy over confidence displays in their crowdsourced text-classification and reasoning studies (CHI, 2021).
 
 - **[Information Sharing and Team Performance: A Meta-Analysis](https://atlas.northwestern.edu/wp-content/uploads/2017/03/Mesmer-Magnus-et-al.-2009.pdf)**: Jessica R. Mesmer-Magnus and Leslie A. DeChurch synthesize 72 studies of information sharing in human teams. They distinguish sharing unique information from broader communication openness and examine associations with performance across task types and discussion structures. Transfer to AI teams is unverified (Journal of Applied Psychology, 2009).
 
