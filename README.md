@@ -1987,6 +1987,9 @@
 - **[Makoto Yokoo and the Multi-Agent Laboratory](https://agent.inf.kyushu-u.ac.jp/yokoo-lab/?lang=en&page_id=38)**: Research on distributed constraint reasoning, auctions, matching, and mechanism design for coordinating humans and software agents.
 - **[William Yeoh](https://engineering.washu.edu/faculty/William-Yeoh.html)**: Research on distributed constraint optimization, planning, and scheduling for human-aware agent systems.
 - **[Edmund Durfee](https://arc.engin.umich.edu/faculty/ed-durfee/)**: Research on multiagent planning and coordination, human–agent teaming, and automated decision-making.
+- **[Kate Larson](https://cs.uwaterloo.ca/~klarson/)**: University of Waterloo; research on multiagent systems, strategic reasoning under computational limits, mechanism design, negotiation, and cooperation.
+- **[Shlomo Zilberstein](https://www.cics.umass.edu/about/directory/shlomo-zilberstein)**: University of Massachusetts Amherst; research on planning and decision-making under uncertainty and computational limits, including collaborative and adversarial multi-agent settings. Directs the Resource-Bounded Reasoning Lab.
+- **[Sarit Kraus](https://cs.biu.ac.il/node/81)**: Bar-Ilan University; research on multi-agent systems, automated negotiation, human–agent interaction, AI security, and language models.
 
 ### Multi-agent learning researchers
 
