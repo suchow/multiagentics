@@ -1945,7 +1945,7 @@
 - **[Michael P. Wellman](https://strategicreasoning.org/michael-p-wellman/)**: University of Michigan; empirical game-theoretic analysis and market games.
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
-- **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Cooperative AI Foundation / Center on Long-Term Risk; bargaining and conflict.
+- **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
 - **[Kevin Leyton-Brown and UBC’s Game Theory & Decision Theory group](https://www.cs.ubc.ca/cs-research/lci/research-groups/game-theory-decision-theory)**: Research on algorithmic game theory, multiagent systems, mechanism design, auctions, and decision processes.
 
@@ -1966,7 +1966,7 @@
 - **[Eugene Vinitsky](https://www.eugenevinitsky.com/)**: New York University; multi-agent reinforcement learning at scale.
 - **[Dylan Hadfield-Menell](https://people.csail.mit.edu/dhm/)**: MIT CSAIL; cooperative inverse reinforcement learning and alignment.
 - **[Stuart Russell](https://people.eecs.berkeley.edu/~russell/)**: UC Berkeley; directs CHAI, on assistance games and provably beneficial AI.
-- **[Christian Schroeder de Witt](https://wittlab.ai/)**: University of Oxford; multi-agent security and covert communication.
+- **[Christian Schroeder de Witt](https://wittlab.ai/)**: UCL Computer Science and UCL AI Centre; multi-agent security and covert communication.
 - **[Max Kleiman-Weiner](http://faculty.washington.edu/maxkw/)**: University of Washington; computational models of cooperation and social learning.
 
 - **[Shimon Whiteson and WhiRL](https://whirl.cs.ox.ac.uk/pages/research.html)**: Research on cooperative multi-agent reinforcement learning, including value factorization, credit assignment, exploration, and learned communication.
@@ -2008,7 +2008,7 @@
 
 - **[Adam Gleave](https://www.gleave.me/)**: FAR AI; multi-agent robustness and adversarial policies.
 - **[Sheila McIlraith](https://www.cs.toronto.edu/~sheila/)**: University of Toronto; theory of mind for cooperative agents.
-- **[Susmit Jha](https://susmitjha.github.io/)**: SRI International; assured autonomy and trustworthy AI.
+- **[Susmit Jha](https://www.darpa.mil/about/people/susmit-jha)**: DARPA; research on trustworthy and steerable generative AI, controllable multi-agent systems, and adversarial robustness.
 
 ### Research labs and groups
 
