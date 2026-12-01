@@ -476,6 +476,8 @@
 
 - **[Using Partial Global Plans to Coordinate Distributed Problem Solvers](https://ijcai.org/proceedings/1987/183)**: Durfee and Lesser coordinate distributed problem solvers through selectively exchanged local-plan summaries (IJCAI, 1987).
 
+- **[Cooperative Multi-Agent Planning: A Survey](https://arxiv.org/abs/1711.09057)**: Torreño et al. survey deterministic cooperative planning and classify solvers by agent distribution, plan synthesis, communication, heuristics, and privacy. Their comparison emphasizes the 2015 CoDMAP competition (ACM Computing Surveys, 2017; author manuscript).
+
 - **[The Complexity of Decentralized Control of Markov Decision Processes](https://people.cs.umass.edu/~immerman/pub/bgiz.pdf)**: Bernstein, Givan, Immerman, and Zilberstein establish computational complexity limits for decentralized multi-agent decision-making under partial information (2002).
 
 - **[The Distributed Constraint Satisfaction Problem: Formalization and Algorithms](https://jmvidal.cse.sc.edu/library/yokoo98a.pdf)**: Yokoo, Durfee, Ishida, and Kuwabara formalize distributed constraint satisfaction and develop asynchronous backtracking and weak-commitment search for coordinating consistent agent decisions (1998).
