@@ -44,6 +44,7 @@
   - [Recurring workshops](#recurring-workshops)
   - [Communities and summer schools](#communities-and-summer-schools)
   - [Competitions and past contests](#competitions-and-past-contests)
+  - [Historical conference series](#historical-conference-series)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1949,6 +1950,8 @@
 
 - **[Kevin Leyton-Brown and UBC’s Game Theory & Decision Theory group](https://www.cs.ubc.ca/cs-research/lci/research-groups/game-theory-decision-theory)**: Research on algorithmic game theory, multiagent systems, mechanism design, auctions, and decision processes.
 
+- **[Bo An and the Agent Mediated Intelligence Research Group](https://personal.ntu.edu.sg/boan/index.html)**: Research on multi-agent systems, computational game theory, reinforcement learning, automated negotiation, and resource allocation.
+
 ### Classical multi-agent systems researchers
 
 - **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
@@ -2024,6 +2027,8 @@
 - **[DFKI Agents and Simulated Reality](https://www.dfki.de/en/web/research/research-departments/agents-and-simulated-reality)**: Research on distributed and hybrid planning, model-driven multiagent systems, semantic technologies, and coordination of data and services.
 - **[BIGAI Multi-Agent System research](https://eng.bigai.ai/research-direction/mas/)**: Research on multi-agent reinforcement learning, cooperation in social dilemmas, social simulation, mechanism design, and agent-system evaluation.
 
+- **[AI and Autonomy Lab](https://cis.unimelb.edu.au/research/artificial-intelligence/research/agentlab)**: A University of Melbourne group studying multi-agent programming and planning languages, joint task achievement, and human–agent collaboration.
+
 ## Funders, programs & RFPs
 
 - **[Cooperative AI Foundation](https://www.cooperativeai.com/foundation)**: A charitable foundation, backed by a philanthropic commitment from Macroscopic Ventures, that funds research aimed at improving the cooperative intelligence of advanced AI systems.
@@ -2080,6 +2085,11 @@
 - **[ANAC (Automated Negotiating Agents Competition)](https://ii.tudelft.nl/nego/node/7)**: An international competition, held in conjunction with AAMAS or IJCAI since 2010, in which researchers develop and benchmark automated negotiation agents.
 - **[Melting Pot Contest (2023)](https://www.cooperativeai.com/contests/melting-pot-2023)**: A NeurIPS competition, run with Google DeepMind and MIT, evaluating multi-agent reinforcement learning agents on mixed-motive cooperation problems.
 - **[Concordia Contest (2024)](https://www.cooperativeai.com/contests/concordia-2024)**: A NeurIPS competition challenging participants to build language-model agents that exhibit cooperative intelligence in text-based mixed-motive scenarios.
+
+### Historical conference series
+
+- **[Agreement Technologies (AT)](https://www.agreement-technologies.eu/home)**: A conference series on designing, implementing, and verifying open distributed systems through agreement among computational agents. The official archive lists seven editions from 2012 through 2020.
+- **[Multiagent System Technologies (MATES)](https://link.springer.com/conference/mates)**: A German conference series on agent and multi-agent theory and applications, held from 2003 through 2017. The series has ended; the link provides its proceedings archive.
 
 ## Contributing
 
