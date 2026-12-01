@@ -320,10 +320,10 @@
 
 ## Safety, security & failure modes
 
-- **[Multi-Agent Risks from Advanced AI](https://arxiv.org/abs/2502.14143)**: A Cooperative AI Foundation technical report presenting a taxonomy of risks that arise when advanced AI agents interact, along with a research agenda.
+- **[Multi-Agent Risks from Advanced AI](https://arxiv.org/abs/2502.14143)**: Hammond et al. present a taxonomy of risks arising from interactions among advanced AI agents and a research agenda for addressing them (Cooperative AI Foundation Technical Report 1, 2025).
 
 - **[Why Do Multi-Agent LLM Systems Fail? (MAST)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html)**: Cemri et al. develop a 14-mode failure taxonomy from human review of execution traces. Categories cover system design, inter-agent misalignment, and task verification. They extend annotation across seven frameworks with an LLM pipeline to construct MAST-Data (NeurIPS Datasets and Benchmarks, 2025).
-- **[Open Challenges in Multi-Agent Security](https://arxiv.org/abs/2505.02077)**: A paper defining multi-agent security as a field and presenting a threat taxonomy and research agenda for securing networks of interacting AI agents.
+- **[Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents](https://arxiv.org/abs/2505.02077)**: Schroeder de Witt et al. define multi-agent security as a field and present a threat taxonomy and research agenda for securing networks of interacting AI agents (2025 preprint; revised 2026).
 
 - **[Multi-Agent Systems Execute Arbitrary Malicious Code](https://arxiv.org/abs/2503.12188)**: Triedman, Jha, and Shmatikov demonstrate control-flow hijacking through untrusted content in tested multi-agent frameworks, including code execution and data exfiltration (2025).
 
