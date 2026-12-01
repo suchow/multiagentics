@@ -2019,6 +2019,11 @@
 - **[Center for Human-Compatible Artificial Intelligence (CHAI)](https://humancompatible.ai/)**: Research on beneficial AI, including learning when autonomous agents should act or request expert assistance.
 - **[MARBLE](https://edinburgh-rl.github.io/)**: Edinburgh’s Multi-Agent, Reinforcement, Behavior and Learning interest group, formerly the Autonomous Agents Research Group; organizes research talks and reading-group meetings.
 
+- **[IIIA-CSIC Multiagent Systems group](https://www.iiia.csic.es/es/research/grupos-de-investigacion/sistemas-multiagente/)**: Research on computational negotiation, coordination and organization, trust and reputation, optimization, and human-centered multi-agent systems.
+- **[TU Delft Sequential Decision Making](https://research.tudelft.nl/en/organisations/sequential-decision-making/)**: Research on planning and reinforcement learning under uncertainty, including multiagent planning, interactive learning, and coordination.
+- **[DFKI Agents and Simulated Reality](https://www.dfki.de/en/web/research/research-departments/agents-and-simulated-reality)**: Research on distributed and hybrid planning, model-driven multiagent systems, semantic technologies, and coordination of data and services.
+- **[BIGAI Multi-Agent System research](https://eng.bigai.ai/research-direction/mas/)**: Research on multi-agent reinforcement learning, cooperation in social dilemmas, social simulation, mechanism design, and agent-system evaluation.
+
 ## Funders, programs & RFPs
 
 - **[Cooperative AI Foundation](https://www.cooperativeai.com/foundation)**: A charitable foundation, backed by a philanthropic commitment from Macroscopic Ventures, that funds research aimed at improving the cooperative intelligence of advanced AI systems.
@@ -2044,6 +2049,9 @@
 - **[COORDINATION](https://www.discotec.org/2026/coordination.html)**: The International Conference on Coordination Models and Languages studies models, languages, architectures, and tools for distributed coordination, including agent systems, swarms, and collective intelligence.
 - **[AIIDE](https://aaai.org/conference/aiide-2/)**: AAAI’s conference on Artificial Intelligence and Interactive Digital Entertainment is an adjacent venue for game AI, planning, agent behavior, and interactive simulation.
 
+- **[Distributed Artificial Intelligence (DAI)](https://adai.ai/index.html)**: A conference series on distributed AI, including multi-agent systems, distributed learning, and computational game theory.
+- **[GameSec](https://www.gamesec-conf.org/)**: The Conference on Game Theory and AI for Security studies strategic decision-making, adversarial reasoning, mechanism design, and learning for security and privacy.
+
 ### Recurring workshops
 
 - **[Cooperative AI Workshop](https://www.cooperativeai.com/events)**: The Cooperative AI Foundation’s recurring workshops at NeurIPS and other machine-learning conferences.
@@ -2052,6 +2060,9 @@
 - **[Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems (COINE)](https://coin-workshop.github.io/)**: A workshop series on governance of open multi-agent systems through social coordination, organizations, institutions, norms, and ethics.
 - **[Games, Agents, and Incentives Workshop (GAIW)](https://gtep-workshops.github.io/gaiw2026/)**: A recurring AAMAS workshop connecting game theory, computational social choice, mechanism design, fair division, and agent-mediated commerce.
 - **[Explainable, Trustworthy, and Responsible AI and Multi-Agent Systems (EXTRAAMAS)](https://extraamas.histlab.hevs.ch/)**: A workshop series on explainable AI, including explanations within and between agents and interdisciplinary perspectives.
+
+- **[Computational Social Choice Workshop (COMSOC)](https://comsoc-community.org/workshops.html)**: A recurring interdisciplinary workshop on collective decision-making at the interface of computer science, AI, and economics.
+- **[Multi-Agent-Based Simulation (MABS)](https://mabsworkshop.github.io/)**: A workshop series connecting multi-agent systems and social science through simulation methodology, empirical applications, and models of social behavior.
 
 ### Communities and summer schools
 
