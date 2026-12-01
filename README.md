@@ -290,7 +290,7 @@
 
 - **[Multi-Agent Risks from Advanced AI](https://arxiv.org/abs/2502.14143)**: A Cooperative AI Foundation technical report presenting a taxonomy of risks that arise when advanced AI agents interact, along with a research agenda.
 
-- **[Why Do Multi-Agent LLM Systems Fail? (MAST)](https://arxiv.org/abs/2503.13657)**: A study introducing the Multi-Agent System Failure Taxonomy, identifying 14 failure modes across popular multi-agent LLM frameworks.
+- **[Why Do Multi-Agent LLM Systems Fail? (MAST)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html)**: Cemri et al. develop a 14-mode failure taxonomy from human review of execution traces. Categories cover system design, inter-agent misalignment, and task verification. They extend annotation across seven frameworks with an LLM pipeline to construct MAST-Data (NeurIPS Datasets and Benchmarks, 2025).
 - **[Open Challenges in Multi-Agent Security](https://arxiv.org/abs/2505.02077)**: A paper defining multi-agent security as a field and presenting a threat taxonomy and research agenda for securing networks of interacting AI agents.
 
 - **[Multi-Agent Systems Execute Arbitrary Malicious Code](https://arxiv.org/abs/2503.12188)**: Triedman, Jha, and Shmatikov demonstrate control-flow hijacking through untrusted content in tested multi-agent frameworks, including code execution and data exfiltration (2025).
@@ -487,6 +487,8 @@
 - **[Conflict-based search for optimal multi-agent pathfinding](https://doi.org/10.1016/j.artint.2014.11.006)**: Guni Sharon, Roni Stern, Ariel Felner, and Nathan R. Sturtevant introduce a two-level centralized pathfinding algorithm. High-level search resolves inter-agent conflicts through constraints; low-level searches compute individual paths. Optimality concerns the paper’s discrete multi-agent pathfinding formulation (Artificial Intelligence, 2015).
 
 - **[The increasing cost tree search for optimal multi-agent pathfinding](https://www.bgu.ac.il/en/researcher/ron-shtern/publications/327403272/)**: Sharon et al. introduce ICTS, which searches vectors of individual path costs and tests for compatible paths using multi-value decision diagrams. Optimality concerns the discrete sum-of-costs model. Evaluation uses open grids and benchmark game maps (Artificial Intelligence, 2013; [2012 author manuscript](https://tzin.bgu.ac.il/~felner/2013/icts-aij.pdf#page=1)).
+
+- **[Subdimensional Expansion for Multirobot Path Planning](https://publications.ri.cmu.edu/subdimensional-expansion-for-multirobot-path-planning)**: Glenn Wagner and Howie Choset start with individual robot paths and couple search locally when collisions arise. Their `M*` algorithm adapts `A*` for complete, minimum-cost planning in the paper’s graph model with positive edge costs. Evaluation uses simulated multirobot pathfinding (Artificial Intelligence, 2015; [author manuscript](https://publications.ri.cmu.edu/storage/publications/pub_files/2015/2/subdim_journal.pdf)).
 
 - **[Multiagent Planning with Factored MDPs](https://proceedings.neurips.cc/paper_files/paper/2001/file/7af6266cc52234b5aa339b16695f7fc4-Paper.pdf)**: Guestrin, Koller, and Parr use factored value functions and coordination-graph message passing to select cooperative joint actions under an approximate value function (NeurIPS, 2001).
 
