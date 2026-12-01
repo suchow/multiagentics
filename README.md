@@ -166,11 +166,11 @@
 - **[Google Agent Development Kit (ADK)](https://github.com/google/adk-python)**: Google's code-first Python toolkit for building, evaluating, and deploying agents and multi-agent systems.
 - **[CAMEL](https://github.com/camel-ai/camel)**: A Python framework for building and studying communicative multi-agent systems and large-scale agent societies.
 - **[MetaGPT](https://github.com/geekan/MetaGPT)**: A multi-agent framework that assigns software-company roles to LLM agents to turn a one-line requirement into software artifacts.
-- **[ChatDev](https://github.com/OpenBMB/ChatDev)**: A multi-agent platform that simulates a virtual software company in which LLM agents collaborate to develop software.
+- **[ChatDev](https://github.com/OpenBMB/ChatDev)**: A configurable multi-agent orchestration platform for workflows such as data visualization, 3D generation, and research. The legacy ChatDev 1.0 simulates a virtual software company.
 - **[AgentScope](https://github.com/agentscope-ai/agentscope)**: A Python agent framework supporting asynchronous agent interaction, team coordination, evaluation, and deployment.
 - **[Pydantic AI](https://github.com/pydantic/pydantic-ai)**: The Pydantic team's typed Python agent framework supports agent delegation, programmatic handoffs, and graph-based coordination.
 - **[Strands Agents](https://github.com/strands-agents/harness-sdk)**: An open-source agent SDK supporting agents-as-tools, graph coordination, and autonomous handoffs. Execution and handoff limits are configurable.
-- **[AG2](https://github.com/ag2ai/ag2)**: A community-governed fork of the original AutoGen for building conversable agents and multi-agent workflows.
+- **[AG2](https://github.com/ag2ai/ag2)**: A fork of the original AutoGen for building conversable agents and multi-agent workflows.
 - **[Magentic-One](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/magentic-one.html)**: A generalist multi-agent system built on AutoGen AgentChat that uses an orchestrator plus specialized agents to solve open-ended web and file tasks.
 - **[Microsoft Semantic Kernel](https://github.com/microsoft/semantic-kernel)**: A model-agnostic SDK from Microsoft for integrating LLMs and building agents in C#, Python, and Java.
 - **[LangChain](https://github.com/langchain-ai/langchain)**: A Python framework for building LLM applications and agents by chaining together models, tools, and integrations.
