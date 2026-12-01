@@ -1813,6 +1813,8 @@
 
 - **[A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems](https://ai.stanford.edu/~gerkey/research/final_papers/mrta-taxonomy.pdf)**: Gerkey and Matarić classify multi-robot task-allocation problems and relate them to optimization methods. The analysis assumes independently assignable tasks (2004).
 
+- **[Market-Based Multirobot Coordination: A Survey and Analysis](https://publications.ri.cmu.edu/market-based-multirobot-coordination-a-survey-and-analysis-2)**: Dias et al. review market-based robot coordination through task and resource allocation. They compare planning, solution quality, scalability, dynamic environments, and heterogeneity across existing approaches (Proceedings of the IEEE, 2006).
+
 - **[Consensus and Cooperation in Networked Multi-Agent Systems](https://murray.cds.caltech.edu/index.php/Consensus_and_Cooperation_in_Networked_Multi-Agent_Systems)**: Reza Olfati-Saber, J. Alex Fax, and Richard M. Murray organize consensus analysis around graph structure, directed information flow, changing topology, communication delays, and convergence speed. Guarantees depend on the graph and timing conditions of each model (Proceedings of the IEEE, 2007).
 
 - **[Flocks, Herds, and Schools: A Distributed Behavioral Model](https://www.red3d.com/cwr/papers/1987/boids.html)**: Craig W. Reynolds demonstrates coordinated group motion from independent actors with local perception and simple behavioral rules (SIGGRAPH, 1987).
