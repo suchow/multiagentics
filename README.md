@@ -178,7 +178,7 @@
 
 - **[Generative Agents (Smallville)](https://github.com/joonspk-research/generative_agents)**: The Stanford research codebase for generative agents that simulate human behavior in the Smallville environment.
 - **[Concordia](https://github.com/google-deepmind/concordia)**: A DeepMind library for generative agent-based social simulation using a game-master pattern.
-- **[JaxMARL](https://github.com/FLAIROx/JaxMARL)**: A JAX library of GPU-accelerated multi-agent reinforcement learning environments and baseline algorithms.
+- **[JaxMARL](https://github.com/FLAIROx/JaxMARL)**: A JAX library of GPU-accelerated multi-agent reinforcement learning environments and baseline algorithms. Rutherford et al. describe the library in [NeurIPS, 2024](https://proceedings.neurips.cc/paper_files/paper/2024/hash/5aee125f052c90e326dcf6f380df94f6-Abstract-Datasets_and_Benchmarks_Track.html).
 
 - **[Google Research Football: A Novel Reinforcement Learning Environment](https://cdn.aaai.org/ojs/5878/5878-13-9103-1-10-20200513.pdf)**: Kurach et al. provide a football simulator with multiplayer and multi-agent support, full-game benchmarks, and simpler Football Academy scenarios (AAAI, 2020).
 - **[The Neural MMO Platform for Massively Multiagent Research](https://arxiv.org/abs/2110.07594)**: Suarez, Du, Zhu, Mordatch, and Isola describe the 2021 MMO-inspired platform combining large agent populations, long horizons, open-ended tasks, and modular game systems (2021).
@@ -1327,7 +1327,7 @@
 
 - **[The StarCraft Multi-Agent Challenge](https://arxiv.org/abs/1902.04043)**: Samvelyan et al. introduce StarCraft II micromanagement tasks in which each allied unit acts from local observations. SMAC provides cooperative challenge maps, evaluation recommendations, and the PyMARL learning framework (AAMAS extended abstract, 2019; expanded preprint).
 
-- **[Scalable Evaluation of Multi-Agent Reinforcement Learning with Melting Pot](https://arxiv.org/abs/2107.06857)**: Leibo et al. introduce a multi-agent reinforcement learning evaluation suite of test scenarios measuring generalization to novel social situations (ICML, 2021).
+- **[Scalable Evaluation of Multi-Agent Reinforcement Learning with Melting Pot](https://proceedings.mlr.press/v139/leibo21a.html)**: Leibo et al. introduce a multi-agent reinforcement learning evaluation suite of test scenarios measuring generalization to novel social situations (ICML, 2021).
 
 - **[PettingZoo: A Standard API for Multi-Agent Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2021/file/803f7c4c3ff61b71be53a0c803bfb57f-Paper.pdf)**: Terry et al. introduce the Agent Environment Cycle game model and a shared Python interface for multi-agent environments. They relate the model to partially observable stochastic games and examine implementation bugs caused by ambiguous environment-step semantics (NeurIPS, 2021; proceedings record titled *PettingZoo: Gym for Multi-Agent Reinforcement Learning*).
 
