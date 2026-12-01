@@ -1177,7 +1177,7 @@
 
 - **[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversations](https://openreview.net/forum?id=BAakY1hNKS)**: Wu et al. introduce customizable agents combining LLMs, human inputs, and tools. Conversation patterns are programmed in natural language and code (COLM, 2024).
 
-- **[MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework](https://arxiv.org/abs/2308.00352)**: Hong et al. encode standardized operating procedures into an assembly-line multi-agent framework for software tasks (2023).
+- **[MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html)**: Hong et al. encode standardized operating procedures into prompt sequences and assign specialized roles in an assembly-line framework for software tasks (ICLR, 2024).
 
 - **[CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](https://arxiv.org/abs/2303.17760)**: Li et al. propose a role-playing framework using inception prompting to drive autonomous cooperation between two LLM agents (2023).
 
