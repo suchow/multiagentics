@@ -1179,13 +1179,13 @@
 
 - **[MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html)**: Hong et al. encode standardized operating procedures into prompt sequences and assign specialized roles in an assembly-line framework for software tasks (ICLR, 2024).
 
-- **[CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](https://arxiv.org/abs/2303.17760)**: Li et al. propose a role-playing framework using inception prompting to drive autonomous cooperation between two LLM agents (2023).
+- **[CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](https://proceedings.neurips.cc/paper/2023/hash/a3621ee907def47c1b952ade25c67698-Abstract-Conference.html)**: Li et al. propose a role-playing framework using inception prompting to drive autonomous cooperation between two LLM agents (NeurIPS, 2023).
 
 - **[Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks](https://arxiv.org/abs/2411.04468)**: Fourney et al. present a modular orchestrator-led multi-agent system for open-ended web and file-based tasks (2024).
 
 - **[How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)**: Anthropic's engineering write-up describes an orchestrator-worker architecture in which a lead agent spawns subagents for parallel research (2025).
 
-- **[ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924)**: Qian et al. organize LLM agents into a virtual software company with chat-driven design, coding, testing, and documentation stages (2023).
+- **[ChatDev: Communicative Agents for Software Development](https://aclanthology.org/2024.acl-long.810/)**: Qian et al. organize specialized LLM agents into chat-driven design, coding, and testing phases. A chat chain divides phases into subtasks. Agents request details before responding through a communicative dehallucination procedure (ACL, 2024).
 
 - **[GPTSwarm: Language Agents as Optimizable Graphs](https://proceedings.mlr.press/v235/zhuge24a.html)**: Zhuge et al. represent language agents as composable computational graphs and optimize prompts and inter-agent connections (ICML, 2024).
 
