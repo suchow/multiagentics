@@ -74,6 +74,8 @@
 
 - **[A Survey of Learning in Multiagent Environments: Dealing with Non-Stationarity](https://arxiv.org/abs/1707.09183)**: Pablo Hernandez-Leal, Michael Kaisers, Tim Baarslag, and Enrique Munoz de Cote survey learning with changing opponents across game theory, reinforcement learning, and multi-armed bandits. Their taxonomy distinguishes ignoring changes, forgetting, responding to target opponents, learning opponent models, and recursive reasoning (2017 preprint; revised 2019).
 
+- **[Emergent Multi-Agent Communication in the Deep Learning Era](https://arxiv.org/abs/2006.02419)**: Angeliki Lazaridou and Marco Baroni survey learned communication among deep-learning agents, including language emergence and interactive problem solving (2020 preprint).
+
 - **[Algorithmic Game Theory](https://www.cs.cornell.edu/~eva/algorithmic-game-theory.pdf)**: Edited by Noam Nisan, Tim Roughgarden, Éva Tardos, and Vijay V. Vazirani, this collection covers equilibrium computation, algorithmic mechanism design, auctions, and equilibrium inefficiency, including applications to networks and information markets (Cambridge University Press, 2007).
 
 - **[A Concise Introduction to Decentralized POMDPs](https://www.fransoliehoek.net/pub-html/htmlfiles/b2hd-OliehoekAmato16book.html)**: Frans A. Oliehoek and Christopher Amato introduce cooperative planning with decentralized observations and survey exact and approximate solution methods (Springer, 2016).
@@ -99,6 +101,8 @@
 - **[A survey of multi-agent organizational paradigms](https://mas.cs.umass.edu/Documents/bhorling/horling-paradigms.pdf)**: Bryan Horling and Victor Lesser survey hierarchies, holarchies, coalitions, teams, congregations, societies, federations, markets, and matrix organizations. They compare organizational characteristics and describe construction and maintenance approaches (The Knowledge Engineering Review, 2004 issue; linked May 2005 author version).
 
 - **[Automated Negotiation: Prospects, Methods and Challenges](https://jmvidal.cse.sc.edu/library/jennings01a.pdf)**: N. R. Jennings, P. Faratin, A. R. Lomuscio, S. Parsons, M. Wooldridge, and C. Sierra organize automated negotiation around interaction protocols, negotiation objects, and agents’ decision models. They assess game-theoretic, heuristic, and argumentation-based approaches, with emphasis on their own research (Group Decision and Negotiation, 2001).
+
+- **[Trust in multi-agent systems](https://www.cambridge.org/core/journals/knowledge-engineering-review/article/abs/trust-in-multiagent-systems/C5B2F5A2B8D66354CB04F2148BF144F2)**: Sarvapali D. Ramchurn, Dong Huynh, and Nicholas R. Jennings survey computational trust in open multi-agent systems. They compare major models’ strengths and weaknesses and identify research gaps (The Knowledge Engineering Review, 2004 issue; published online 2005).
 
 - **[Swarm Intelligence: From Natural to Artificial Systems](https://academic.oup.com/book/40811)**: Eric Bonabeau, Marco Dorigo, and Guy Theraulaz connect social-insect coordination with algorithms, multiagent systems, and robotics. Topics include foraging, task allocation, sorting, construction, and cooperative transport (Oxford University Press, 1999).
 
