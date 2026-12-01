@@ -514,6 +514,8 @@
 
 - **[A Scalable Method for Multiagent Constraint Optimization](https://ijcai.org/proceedings/2005/21)**: Petcu and Faltings introduce DPOP’s pseudotree-based utility propagation. Message count is linear, and maximum message size depends on induced width (IJCAI, 2005).
 
+- **[Asymmetric Distributed Constraint Optimization Problems](https://arxiv.org/abs/1402.0587)**: Grinshpoun et al. introduce ADCOPs, which permit different costs for agents participating in the same constraint. They develop complete search and local-search algorithms for cooperative minimization of summed costs across finite-domain assignments (JAIR, 2013; archived 2014).
+
 - **[Conflict-based search for optimal multi-agent pathfinding](https://doi.org/10.1016/j.artint.2014.11.006)**: Guni Sharon, Roni Stern, Ariel Felner, and Nathan R. Sturtevant introduce a two-level centralized pathfinding algorithm. High-level search resolves inter-agent conflicts through constraints; low-level searches compute individual paths. Optimality concerns the paper’s discrete multi-agent pathfinding formulation (Artificial Intelligence, 2015).
 
 - **[The increasing cost tree search for optimal multi-agent pathfinding](https://www.bgu.ac.il/en/researcher/ron-shtern/publications/327403272/)**: Sharon et al. introduce ICTS, which searches vectors of individual path costs and tests for compatible paths using multi-value decision diagrams. Optimality concerns the discrete sum-of-costs model. Evaluation uses open grids and benchmark game maps (Artificial Intelligence, 2013; [2012 author manuscript](https://tzin.bgu.ac.il/~felner/2013/icts-aij.pdf#page=1)).
@@ -1844,6 +1846,8 @@
 ### Robotics, swarms, and collective control
 
 - **[A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems](https://ai.stanford.edu/~gerkey/research/final_papers/mrta-taxonomy.pdf)**: Gerkey and Matarić classify multi-robot task-allocation problems and relate them to optimization methods. The analysis assumes independently assignable tasks (2004).
+
+- **[Swarm robotics: a review from the swarm engineering perspective](https://link.springer.com/article/10.1007/s11721-012-0075-2)**: Brambilla et al. review swarm robotics through taxonomies of design and analysis methods and collective behaviors. They examine systematic modeling, verification, validation, and deployment of robot swarms coordinated through local interactions (Swarm Intelligence, 2013; review).
 
 - **[Market-Based Multirobot Coordination: A Survey and Analysis](https://publications.ri.cmu.edu/market-based-multirobot-coordination-a-survey-and-analysis-2)**: Dias et al. review market-based robot coordination through task and resource allocation. They compare planning, solution quality, scalability, dynamic environments, and heterogeneity across existing approaches (Proceedings of the IEEE, 2006).
 
