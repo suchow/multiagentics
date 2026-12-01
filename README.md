@@ -2078,6 +2078,8 @@
 
 - **[AAMAS (via IFAAMAS)](https://www.ifaamas.org/)**: The International Foundation for Autonomous Agents and Multiagent Systems sponsors the annual AAMAS conference for agents and multi-agent systems research. The [2026 edition](https://cyprusconferences.org/aamas2026/) was held in Paphos, Cyprus.
 - **[Autonomous Agents and Multi-Agent Systems](https://link.springer.com/journal/10458)**: IFAAMAS’s official journal publishes foundational, theoretical, and applied research on autonomous agents and multi-agent systems.
+- **[ICAPS](https://www.icaps-conference.org/)**: The International Conference on Automated Planning and Scheduling includes research on distributed and multi-agent planning, scheduling, and plan execution.
+- **[KR](https://kr.org/)**: The International Conference on Principles of Knowledge Representation and Reasoning includes research on reasoning in multi-agent systems, knowledge, beliefs, actions, and change.
 - **[EUMAS](https://euramas.github.io/eumas2026/)**: The European Conference on Multi-Agent Systems provides a forum for theoretical and applied research on autonomous agents and multi-agent systems.
 - **[PRIMA](https://link.springer.com/conference/prima)**: The International Conference on Principles and Practice of Multi-Agent Systems publishes research on multi-agent foundations, methods, and applications.
 - **[COORDINATION](https://www.discotec.org/2026/coordination.html)**: The International Conference on Coordination Models and Languages studies models, languages, architectures, and tools for distributed coordination, including agent systems, swarms, and collective intelligence.
@@ -2093,6 +2095,7 @@
 - **[Cooperative AI Workshop](https://www.cooperativeai.com/events)**: The Cooperative AI Foundation’s recurring workshops at NeurIPS and other machine-learning conferences.
 - **[Engineering Multi-Agent Systems (EMAS)](https://emas-workshop.github.io/)**: A workshop series on agent architectures, programming languages, platforms, and engineering methods, with editions at AAMAS since 2013.
 - **[Adaptive and Learning Agents (ALA)](https://alaworkshop2026.github.io/)**: A recurring AAMAS workshop on learning and adaptation in single- and multi-agent systems, including reinforcement learning, coordination, communication, and game theory.
+- **[Multiagent Sequential Decision Making under Uncertainty (MSDM)](https://northumbria23.github.io/MSDM23/)**: A workshop series on multiagent planning, reasoning, learning, and agent modelling under uncertainty. The link describes its eleventh edition, held at AAMAS 2023.
 - **[Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems (COINE)](https://coin-workshop.github.io/)**: A workshop series on governance of open multi-agent systems through social coordination, organizations, institutions, norms, and ethics.
 - **[Games, Agents, and Incentives Workshop (GAIW)](https://gtep-workshops.github.io/gaiw2026/)**: A recurring AAMAS workshop connecting game theory, computational social choice, mechanism design, fair division, and agent-mediated commerce.
 - **[Explainable, Trustworthy, and Responsible AI and Multi-Agent Systems (EXTRAAMAS)](https://extraamas.histlab.hevs.ch/)**: A workshop series on explainable AI, including explanations within and between agents and interdisciplinary perspectives.
