@@ -1998,7 +1998,7 @@
 
 ### Multi-agent learning researchers
 
-- **[Jakob Foerster](https://www.jakobfoerster.com/)**: University of Oxford (FLAIR) and Meta FAIR; deep multi-agent reinforcement learning.
+- **[Jakob Foerster](https://www.jakobfoerster.com/)**: University of Oxford (BOLD) and Meta FAIR; deep multi-agent reinforcement learning.
 - **[Natasha Jaques](https://natashajaques.ai/)**: University of Washington / Google DeepMind; social reinforcement learning.
 - **[Eugene Vinitsky](https://www.eugenevinitsky.com/)**: New York University; multi-agent reinforcement learning at scale.
 - **[Dylan Hadfield-Menell](https://people.csail.mit.edu/dhm/)**: MIT CSAIL; cooperative inverse reinforcement learning and alignment.
@@ -2006,7 +2006,7 @@
 - **[Christian Schroeder de Witt](https://wittlab.ai/)**: UCL Computer Science and UCL AI Centre; multi-agent security and covert communication.
 - **[Max Kleiman-Weiner](http://faculty.washington.edu/maxkw/)**: University of Washington; computational models of cooperation and social learning.
 
-- **[Shimon Whiteson and WhiRL](https://whirl.cs.ox.ac.uk/pages/research.html)**: Research on cooperative multi-agent reinforcement learning, including value factorization, credit assignment, exploration, and learned communication.
+- **[Shimon Whiteson and WhiRL](https://whirl.cs.ox.ac.uk/pages/research.html)**: Research on cooperative multi-agent reinforcement learning, including value factorization, credit assignment, exploration, and learned communication. WhiRL became part of BOLD in 2026.
 - **[Peter Stone and LARG](https://www.cs.utexas.edu/~pstone/research.shtml)**: The Learning Agents Research Group studies multiagent learning, ad hoc teamwork, autonomous agents, and robot soccer.
 - **[Stefano V. Albrecht](https://agents-lab.org/stefano-albrecht/)**: Leads the Autonomous Agents Research Group at Nanyang Technological University, studying multi-agent interaction, reinforcement learning, game theory, and decision-making under uncertainty.
 - **[Frans A. Oliehoek](https://www.tudelft.nl/en/staff/f.a.oliehoek/)**: Research on interactive learning, planning under uncertainty, and multiagent systems.
@@ -2049,7 +2049,7 @@
 
 ### Research labs and groups
 
-- **[Foerster Lab for AI Research (FLAIR)](https://foersterlab.com/)**: Research on reinforcement learning in multi-agent, meta-learning, and open-ended settings.
+- **[British Open-ended Learning and Discovery (BOLD)](https://eng.ox.ac.uk/news/british-open-ended-learning-and-discovery-lab-festival-launches)**: An Oxford-led lab combining FLAIR, WhiRL, DARK, LASP, and AIRL across Oxford, UCL, and Imperial College London. Research includes population-based optimization, decentralized model training, and embodied learning.
 - **[Foundations of Cooperative AI Lab (FOCAL)](https://www.cs.cmu.edu/~focal/)**: Vincent Conitzer’s lab develops game-theoretic foundations for cooperation among autonomous AI agents.
 - **[Electronic Marketplaces Laboratory](https://www.cs.cmu.edu/~amem/)**: Tuomas Sandholm’s Carnegie Mellon University group studies equilibrium computation, automated negotiation, market design, combinatorial auctions, and AI for imperfect-information games.
 - **[Prorok Lab](https://www.proroklab.org/)**: Research on decentralized robot coordination, learned communication, multi-agent reinforcement learning, and collective intelligence; develops VMAS and other multi-robot research tools.
