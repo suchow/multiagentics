@@ -1016,6 +1016,8 @@
 
 - **[Extending Q-Learning to General Adaptive Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2003/hash/e71e5cd119bbc5797164fb0cd7fd94a4-Abstract.html)**: Gerald Tesauro introduces Hyper-Q, which learns values over mixed strategies and estimates other agents’ strategies from observed actions. Evaluation uses Rock-Paper-Scissors against gradient-ascent and policy-hill-climbing opponents. Opponents’ payoffs and learning algorithms are unknown (NIPS, 2003).
 
+- **[Bayes’ Bluff: Opponent Modelling in Poker](https://poker.cs.ualberta.ca/publications/UAI05.pdf)**: Southey, Bowling, Larson, Piccione, Burch, Billings, and Rayner develop Bayesian models of opponent strategies and compare posterior-based response methods in Leduc and Texas hold’em. Their model assumes stationary opponents and independent player strategies; the experiments examine different priors (UAI, 2005).
+
 - **[Correlated-Q Learning](https://cdn.aaai.org/ICML/2003/ICML03-034.pdf)**: Amy Greenwald and Keith Hall introduce CE-Q, a multi-agent Q-learning algorithm based on correlated equilibrium. They compare four equilibrium-selection variants and report empirical convergence on a testbed of general-sum Markov games (ICML, 2003).
 
 - **[Multiagent Reinforcement Learning in the Iterated Prisoner’s Dilemma](https://mas.cs.umass.edu/Documents/lesser/biosystems95.pdf)**: Tuomas W. Sandholm and Robert H. Crites compare Q-learning agents with different history windows, memory representations, and exploration schedules against Tit-for-Tat and other learners. Their experiments examine the difficulties of simultaneous adaptation in a mixed-payoff repeated game (Biosystems, 1996).
