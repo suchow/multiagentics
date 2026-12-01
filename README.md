@@ -930,6 +930,8 @@
 
 - **[Open-ended learning in symmetric zero-sum games](https://proceedings.mlr.press/v97/balduzzi19a.html)**: Balduzzi et al. develop a geometric framework for evaluating populations in nontransitive symmetric zero-sum games. Their rectified Nash-response algorithm uses game-theoretic niches to construct diverse populations. Evaluation uses two resource-allocation games (ICML, 2019).
 
+- **[Multiagent cooperation and competition with deep reinforcement learning](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0172395)**: Tampuu et al. train independent Deep Q-Network agents from visual observations in two-player Pong. They vary scoring rewards to study competitive, cooperative, and intermediate behavior, and compare adaptation against learned and fixed opponents (PLOS ONE, 2017).
+
 - **[Multi-agent Reinforcement Learning in Sequential Social Dilemmas](https://www.ifaamas.org/Proceedings/aamas2017/pdfs/p464.pdf)**: Leibo et al. introduce sequential social dilemmas and study how learned cooperation changes with environmental conditions in Gathering and Wolfpack games (AAMAS, 2017).
 
 - **[Inequity aversion improves cooperation in intertemporal social dilemmas](https://proceedings.neurips.cc/paper_files/paper/2018/hash/7fea637fd6d02b8f0adf6f7dc36aed93-Abstract.html)**: Hughes et al. incorporate inequity-averse preferences into Markov-game agents and examine their effects on cooperation and temporal credit assignment (NeurIPS, 2018).
