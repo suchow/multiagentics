@@ -574,6 +574,8 @@
 
 - **[Cooperative Pathfinding](https://cdn.aaai.org/AIIDE/2005/AIIDE05-020.pdf)**: David Silver introduces Cooperative A*, Hierarchical Cooperative A*, and Windowed Hierarchical Cooperative A* for non-colliding routes, assuming access to other agents’ planned routes (AIIDE, 2005).
 
+- **[Priority Inheritance with Backtracking for Iterative Multi-agent Path Finding](https://ijcai.org/proceedings/2019/76)**: Okumura et al. introduce PIBT, combining changing priorities, priority inheritance, and backtracking in discrete-time iterative pathfinding. The finite-time individual-goal guarantee assumes every adjacent vertex pair belongs to a simple cycle of length at least three. Simultaneous arrival at all goals is not guaranteed. Evaluation uses simulated pathfinding and warehouse pickup-and-delivery tasks (IJCAI, 2019).
+
 - **[PRIMAL: Pathfinding via Reinforcement and Imitation Multi-Agent Learning](https://arxiv.org/abs/1809.03531)**: Sartoretti et al. combine reinforcement learning, expert-planner demonstrations, reward shaping, and environment sampling to train decentralized pathfinding policies from local observations. Evaluation uses randomized worlds and a hybrid physical/simulated factory demonstration (IEEE Robotics and Automation Letters, 2019).
 
 - **[Push and Rotate: Cooperative Multi-Agent Path Planning](https://www.ifaamas.org/Proceedings/aamas2013/docs/p87.pdf)**: Boris de Wilde, Adriaan W. ter Mors, and Cees Witteveen identify incompleteness cases in Push and Swap and introduce an adapted algorithm. Their completeness result concerns solvable connected-graph instances with at least two vacant vertices and sequential moves into adjacent empty vertices (AAMAS, 2013).
@@ -1192,6 +1194,8 @@
 - **[Multi-agent Architecture Search via Agentic Supernet](https://proceedings.mlr.press/v267/zhang25bi.html)**: Zhang et al. introduce MaAS, which samples query-dependent multi-agent architectures from a learned distribution. They evaluate task performance and inference costs across six benchmarks, including transfer across datasets and language-model backbones (ICML, 2025).
 
 - **[AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors](https://arxiv.org/abs/2308.10848)**: Chen et al. propose a framework that dynamically adjusts agent group composition and studies emergent social behaviors during collaboration (2023).
+
+- **[Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence](https://proceedings.iclr.cc/paper_files/paper/2025/hash/59c27bf8d56d3d50c7aeaf7535dee975-Abstract-Conference.html)**: Chen et al. integrate heterogeneous agents through client wrappers, a central discovery and messaging server, and dynamic group conversations. Evaluation uses GAIA validation tasks, open-ended instructions, simulated robot planning, and retrieval-augmented question answering (ICLR, 2025).
 
 - **[A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration](https://arxiv.org/abs/2310.02170)**: Liu et al. introduce DyLAN, which selects agent teams through preliminary trials and adjusts communication during task solving (2024).
 
