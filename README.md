@@ -486,6 +486,8 @@
 
 - **[Conflict-based search for optimal multi-agent pathfinding](https://doi.org/10.1016/j.artint.2014.11.006)**: Guni Sharon, Roni Stern, Ariel Felner, and Nathan R. Sturtevant introduce a two-level centralized pathfinding algorithm. High-level search resolves inter-agent conflicts through constraints; low-level searches compute individual paths. Optimality concerns the paper’s discrete multi-agent pathfinding formulation (Artificial Intelligence, 2015).
 
+- **[The increasing cost tree search for optimal multi-agent pathfinding](https://www.bgu.ac.il/en/researcher/ron-shtern/publications/327403272/)**: Sharon et al. introduce ICTS, which searches vectors of individual path costs and tests for compatible paths using multi-value decision diagrams. Optimality concerns the discrete sum-of-costs model. Evaluation uses open grids and benchmark game maps (Artificial Intelligence, 2013; [2012 author manuscript](https://tzin.bgu.ac.il/~felner/2013/icts-aij.pdf#page=1)).
+
 - **[Multiagent Planning with Factored MDPs](https://proceedings.neurips.cc/paper_files/paper/2001/file/7af6266cc52234b5aa339b16695f7fc4-Paper.pdf)**: Guestrin, Koller, and Parr use factored value functions and coordination-graph message passing to select cooperative joint actions under an approximate value function (NeurIPS, 2001).
 
 - **[A Framework for Sequential Planning in Multi-Agent Settings](https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume24/gmytrasiewicz05a.pdf)**: Piotr J. Gmytrasiewicz and Prashant Doshi introduce interactive POMDPs with Bayesian beliefs over physical states and models of other agents, including their beliefs. Finite nesting supports computable approximations to the generally difficult nested-belief problem (JAIR, 2005).
@@ -1272,6 +1274,8 @@
 - **[Should we be going MAD? A Look at Multi-Agent Debate Strategies for LLMs](https://proceedings.mlr.press/v235/smit24a.html)**: Smit et al. compare debate and prompting strategies through accuracy, cost, and time. They examine sensitivity to protocol settings and agent agreement (ICML, 2024).
 
 - **[Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/934252acd87f254d5d4672fbde283bd2-Abstract-Conference.html)**: Choi, Zhu, and Li separate voting from inter-agent discussion across seven NLP benchmarks and examine their respective contributions to debate performance (NeurIPS, 2025).
+
+- **[More Agents Is All You Need](https://arxiv.org/abs/2402.05120)**: Li et al. introduce Agent Forest, which aggregates repeated model or workflow outputs through answer voting and similarity-based code selection. Evaluation varies ensemble size across arithmetic, general reasoning, and code-generation benchmarks. Token use increases with ensemble size (TMLR, 2024; linked revised preprint).
 
 - **[ReConcile: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs](https://aclanthology.org/2024.acl-long.381/)**: Chen, Saha, and Bansal combine discussion among different LLMs with confidence-weighted voting. They evaluate reasoning on seven benchmarks and examine the contribution of model diversity (ACL, 2024).
 
