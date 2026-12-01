@@ -1699,6 +1699,8 @@
 
 - **[Is there a “Big Five” in Teamwork?](https://doi.org/10.1177/1046496405277134)**: Salas, Sims, and Burke synthesize human-team research into five teamwork components: leadership, mutual performance monitoring, backup behavior, adaptability, and team orientation (2005).
 
+- **[Situation Awareness in Team Performance: Implications for Measurement and Training](https://www.air.org/sites/default/files/2021-06/sit_awrns_teamprf_0.pdf)**: Eduardo Salas, Carolyn Prince, David P. Baker, and Lisa Shrestha review processes and behaviors associated with situation awareness in human teams. They outline measurement and training questions, largely grounded in aviation. Transfer to AI teams is unverified (Human Factors, 1995).
+
 - **[Optimally Interacting Minds](https://pure.au.dk/ws/files/51720586/BahramiSci2010.pdf)**: Bahrami et al. study communicating human pairs in a visual decision task. Pairs with similar sensitivity outperform either member; pairs with markedly different sensitivities can underperform their better member. Transfer to AI teams is unverified (Science, 2010).
 
 - **[How Social Influence Can Undermine the Wisdom of Crowd Effect](https://pmc.ncbi.nlm.nih.gov/articles/PMC3107299/)**: Lorenz, Rauhut, Schweitzer, and Helbing find that exposure to others’ estimates reduces diversity without improving collective error in their human estimation experiment (PNAS, 2011).
