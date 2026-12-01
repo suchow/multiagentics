@@ -1989,6 +1989,9 @@
 - **[Nick Jennings](https://www.lboro.ac.uk/services/vco/smt/vc-prof-jennings/)**: Research on agent-based computing and engineering systems containing humans and software agents in open, dynamic environments.
 - **[Milind Tambe and Teamcore](https://seas.harvard.edu/person/milind-tambe)**: Research on multiagent reasoning, game theory, reinforcement learning, and resource allocation for public health, conservation, and security.
 - **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
+- **[Victor Lesser](https://www.cics.umass.edu/about/directory/victor-lesser)**: University of Massachusetts Amherst, Distinguished Professor Emeritus; research on multi-agent systems, distributed AI, and the control and organization of complex AI systems.
+- **[Munindar P. Singh](https://www.csc2.ncsu.edu/faculty/mpsingh/mps/)**: North Carolina State University; research on multiagent communication protocols, social commitments, and sociotechnical systems.
+- **[Cristiano Castelfranchi](https://www.istc.cnr.it/it/people/cristiano-castelfranchi)**: Associate researcher at ISTC-CNR; research on autonomous agency, social norms, trust, delegation, and collective action.
 - **[Makoto Yokoo and the Multi-Agent Laboratory](https://agent.inf.kyushu-u.ac.jp/yokoo-lab/?lang=en&page_id=38)**: Research on distributed constraint reasoning, auctions, matching, and mechanism design for coordinating humans and software agents.
 - **[William Yeoh](https://engineering.washu.edu/faculty/William-Yeoh.html)**: Research on distributed constraint optimization, planning, and scheduling for human-aware agent systems.
 - **[Edmund Durfee](https://arc.engin.umich.edu/faculty/ed-durfee/)**: Research on multiagent planning and coordination, human–agent teaming, and automated decision-making.
