@@ -532,6 +532,8 @@
 
 - **[Communication and Interaction in Multi-Agent Planning](https://cdn.aaai.org/AAAI/1983/AAAI83-003.pdf)**: Michael Georgeff combines separately generated plans by analyzing conflicting actions and unsafe interactions, then inserting synchronization communications. The method assumes STRIPS-style persistence and sufficiently decoupled agent effects (AAAI, 1983).
 
+- **[Decentralized Communication Strategies for Coordinated Multi-Agent Policies](https://www.cs.cmu.edu/~mmv/papers/05nrl-maayan.pdf)**: Roth, Simmons, and Veloso introduce DEC-COMM, which executes a centrally generated POMDP policy through reasoning over possible joint beliefs. Agents communicate observation histories when expected action values indicate a benefit. Evaluation uses a simulated two-agent tiger problem with simultaneous actions and shared rewards (Multi-Robot Systems workshop, 2005).
+
 - **[An Efficient Algorithm for Multiagent Plan Coordination](https://www.cs.cmu.edu/~mberna/mrrg/papers/p828-cox.pdf)**: Jeffrey S. Cox and Edmund H. Durfee coordinate independently constructed plans through iterative repair of cross-agent conflicts and redundant steps. Their partial-order, causal-link framework seeks to minimize total plan steps with ground propositional operators. Evaluation uses generated problems with varying agent coupling (AAMAS, 2005).
 
 - **[Partial-Order Planning with Concurrent Interacting Actions](https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume14/boutilier01a.pdf)**: Boutilier and Brafman introduce POMP, a sound and complete partial-order planner for concurrent interacting actions under their STRIPS-style model. Planning is centralized for cooperative agent teams (JAIR, 2001).
@@ -1171,6 +1173,8 @@
 - **[ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924)**: Qian et al. organize LLM agents into a virtual software company with chat-driven design, coding, testing, and documentation stages (2023).
 
 - **[GPTSwarm: Language Agents as Optimizable Graphs](https://proceedings.mlr.press/v235/zhuge24a.html)**: Zhuge et al. represent language agents as composable computational graphs and optimize prompts and inter-agent connections (ICML, 2024).
+
+- **[Scaling Large Language Model-based Multi-Agent Collaboration](https://proceedings.iclr.cc/paper_files/paper/2025/hash/66a026c0d17040889b50f0dfa650e5e0-Abstract-Conference.html)**: Qian et al. introduce MacNet, with actor nodes and critic edges in directed acyclic collaboration networks. Revised artifacts pass between interactions. Evaluation compares six network topologies across reasoning, code generation, software development, and constrained text generation (ICLR, 2025).
 
 - **[Mixture-of-Agents Enhances Large Language Model Capabilities](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5434be94e82c54327bb9dcaf7fca52b6-Abstract-Conference.html)**: Wang et al. arrange language-model agents in layers, with each layer receiving the previous layer’s responses for synthesis and refinement. The method uses prompting without fine-tuning and is evaluated on AlpacaEval 2.0, Arena-Hard, MT-Bench, and FLASK (ICLR, 2025).
 
