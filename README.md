@@ -923,6 +923,8 @@
 
 - **[Nash Q-Learning for General-Sum Stochastic Games](https://www.jmlr.org/papers/v4/hu03a.html)**: Hu and Wellman extend Q-learning through joint-action values and Nash-equilibrium updates, with convergence guarantees restricted to specified stage games (JMLR, 2003).
 
+- **[Friend-or-Foe Q-learning in General-Sum Games](https://jmvidal.cse.sc.edu/library/littman01a.pdf)**: Michael L. Littman introduces joint-action Q-learning with supplied friend/foe classifications and cooperative or minimax updates. Value-convergence results assume standard learning-rate conditions; Nash-equilibrium values require specified game classes (ICML, 2001).
+
 - **[Multiagent Learning Using a Variable Learning Rate](https://publications.ri.cmu.edu/multiagent-learning-using-a-variable-learning-rate)**: Bowling and Veloso introduce the WoLF principle for varying learning rates against adapting opponents. Their theoretical self-play convergence result concerns a restricted class of iterated matrix games (2002).
 
 - **[Multi-Agent Reinforcement Learning: Independent vs. Cooperative Agents](https://web.mit.edu/16.412j/www/html/Advanced%20lectures/2004/Multi-AgentReinforcementLearningIndependentVersusCooperativeAgents.pdf)**: Ming Tan compares independent learners with agents sharing sensations, episodes, or learned policies and examines learning gains and communication costs (ICML, 1993).
