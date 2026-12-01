@@ -1371,6 +1371,8 @@
 
 - **[The Hanabi Challenge: A New Frontier for AI Research](https://research.google/pubs/the-hanabi-challenge-a-new-frontier-for-ai-research/)**: Bard et al. establish Hanabi as an imperfect-information cooperation challenge, release its learning environment, and propose evaluation protocols for agent teams (Artificial Intelligence, 2020).
 
+- **[VGC-Bench: Towards Mastering Diverse Team Strategies in Competitive Pokémon](https://ifaamas.org/Proceedings/aamas2026/pdfs/BOUG5148.pdf)**: Cameron L. Angliss, Jiaxun Cui, Jiaheng Hu, Arrasy Rahman, and Peter Stone provide infrastructure, human-play logs, baselines, and evaluation protocols for competitive Pokémon. Evaluation examines strategic generalization across team configurations in a two-player, partially observable game. The study addresses team usage; team construction remains outside its scope (AAMAS, 2026).
+
 - **[MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents](https://aclanthology.org/2025.acl-long.421/)**: Zhu et al. introduce a benchmark with milestone-based metrics across collaborative and competitive scenarios and coordination topologies (ACL, 2025; [preprint](https://arxiv.org/abs/2503.01935)).
 
 - **[Benchmarking Multi-Agent Deep Reinforcement Learning Algorithms in Cooperative Tasks](https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/a8baa56554f96369ab93e4f3bb068c22-Abstract-round1.html)**: Papoudakis et al. compare independent learning, centralized policy-gradient methods, and value decomposition across cooperative tasks. They release EPyMARL and two environments focused on coordination under sparse rewards (NeurIPS Datasets and Benchmarks, 2021).
