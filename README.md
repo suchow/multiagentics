@@ -30,6 +30,10 @@
 - [Researchers & labs](#researchers--labs)
 - [Funders, programs & RFPs](#funders-programs--rfps)
 - [Workshops, venues & communities](#workshops-venues--communities)
+  - [Conferences and journals](#conferences-and-journals)
+  - [Recurring workshops](#recurring-workshops)
+  - [Communities and summer schools](#communities-and-summer-schools)
+  - [Competitions and past contests](#competitions-and-past-contests)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1972,13 +1976,38 @@
 
 ## Workshops, venues & communities
 
-- **[AAMAS (via IFAAMAS)](https://www.ifaamas.org/)**: The International Foundation for Autonomous Agents and Multiagent Systems, which sponsors the annual AAMAS conference for agents and multi-agent systems research.
-- **[Cooperative AI Workshop (NeurIPS)](https://www.cooperativeai.com/events)**: The Cooperative AI Foundation's recurring workshops at NeurIPS and other machine learning conferences.
-- **[ANAC (Automated Negotiating Agents Competition)](https://ii.tudelft.nl/nego/node/7)**: An annual international competition, held in conjunction with AAMAS or IJCAI since 2010, in which researchers develop and benchmark automated negotiation agents.
-- **[Cooperative AI Summer School](https://www.cooperativeai.com/summer-school/summer-school-2025)**: An annual residential program run by the Cooperative AI Foundation for students and early-career researchers entering the field.
-- **[AAMAS 2026](https://cyprusconferences.org/aamas2026/)**: The 25th International Conference on Autonomous Agents and Multiagent Systems, held in Paphos, Cyprus, in May 2026.
-- **[Melting Pot Contest](https://www.cooperativeai.com/contests/melting-pot-2023)**: A NeurIPS competition, run with Google DeepMind and MIT, evaluating multi-agent reinforcement learning agents on mixed-motive cooperation problems.
-- **[Concordia Contest](https://www.cooperativeai.com/contests/concordia-2024)**: A NeurIPS competition challenging participants to build language-model agents that exhibit cooperative intelligence in text-based mixed-motive scenarios.
+### Conferences and journals
+
+- **[AAMAS (via IFAAMAS)](https://www.ifaamas.org/)**: The International Foundation for Autonomous Agents and Multiagent Systems sponsors the annual AAMAS conference for agents and multi-agent systems research. The [2026 edition](https://cyprusconferences.org/aamas2026/) was held in Paphos, Cyprus.
+- **[Autonomous Agents and Multi-Agent Systems](https://link.springer.com/journal/10458)**: IFAAMAS’s official journal publishes foundational, theoretical, and applied research on autonomous agents and multi-agent systems.
+- **[EUMAS](https://euramas.github.io/eumas2026/)**: The European Conference on Multi-Agent Systems provides a forum for theoretical and applied research on autonomous agents and multi-agent systems.
+- **[PRIMA](https://link.springer.com/conference/prima)**: The International Conference on Principles and Practice of Multi-Agent Systems publishes research on multi-agent foundations, methods, and applications.
+- **[COORDINATION](https://www.discotec.org/2026/coordination.html)**: The International Conference on Coordination Models and Languages studies models, languages, architectures, and tools for distributed coordination, including agent systems, swarms, and collective intelligence.
+- **[AIIDE](https://aaai.org/conference/aiide-2/)**: AAAI’s conference on Artificial Intelligence and Interactive Digital Entertainment is an adjacent venue for game AI, planning, agent behavior, and interactive simulation.
+
+### Recurring workshops
+
+- **[Cooperative AI Workshop](https://www.cooperativeai.com/events)**: The Cooperative AI Foundation’s recurring workshops at NeurIPS and other machine-learning conferences.
+- **[Engineering Multi-Agent Systems (EMAS)](https://emas-workshop.github.io/)**: A workshop series on agent architectures, programming languages, platforms, and engineering methods, with editions at AAMAS since 2013.
+- **[Adaptive and Learning Agents (ALA)](https://alaworkshop2026.github.io/)**: A recurring AAMAS workshop on learning and adaptation in single- and multi-agent systems, including reinforcement learning, coordination, communication, and game theory.
+- **[Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems (COINE)](https://coin-workshop.github.io/)**: A workshop series on governance of open multi-agent systems through social coordination, organizations, institutions, norms, and ethics.
+- **[Games, Agents, and Incentives Workshop (GAIW)](https://gtep-workshops.github.io/gaiw2026/)**: A recurring AAMAS workshop connecting game theory, computational social choice, mechanism design, fair division, and agent-mediated commerce.
+- **[Explainable, Trustworthy, and Responsible AI and Multi-Agent Systems (EXTRAAMAS)](https://extraamas.histlab.hevs.ch/)**: A workshop series on explainable AI, including explanations within and between agents and interdisciplinary perspectives.
+
+### Communities and summer schools
+
+- **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
+- **[ACM SIGecom](https://www.sigecom.org/)**: The ACM community for economics and computation, including mechanism design, auctions, and strategic interaction. Activities include the Economics and Computation conference, seminars, and SIGecom Exchanges.
+- **[IEEE SMC Technical Committee on Distributed Intelligent Systems](https://www.ieeesmc.org/technical-activities/systems-science-and-engineering/distributed-intelligent-systems/)**: A research community for collaborative multi-agent systems, including agent architectures, simulation, optimization, and human–machine collaboration.
+- **[European Agent Systems Summer School (EASSS)](https://euramas.github.io/past-events.html)**: EURAMAS’s recurring school offers courses and research exchange across theoretical and practical aspects of autonomous agents and multi-agent systems.
+- **[Cooperative AI Summer School](https://www.cooperativeai.com/summer-school/summer-school-2025)**: A residential program run by the Cooperative AI Foundation for students and early-career researchers entering the field; the link describes the 2025 edition.
+
+### Competitions and past contests
+
+- **[RoboCup and RoboCup Symposium](https://robocup.org/symposium)**: An international robotics and AI competition community with an annual scientific symposium. Soccer, rescue, home, and industrial leagues study robot teamwork, coordination, perception, and control.
+- **[ANAC (Automated Negotiating Agents Competition)](https://ii.tudelft.nl/nego/node/7)**: An international competition, held in conjunction with AAMAS or IJCAI since 2010, in which researchers develop and benchmark automated negotiation agents.
+- **[Melting Pot Contest (2023)](https://www.cooperativeai.com/contests/melting-pot-2023)**: A NeurIPS competition, run with Google DeepMind and MIT, evaluating multi-agent reinforcement learning agents on mixed-motive cooperation problems.
+- **[Concordia Contest (2024)](https://www.cooperativeai.com/contests/concordia-2024)**: A NeurIPS competition challenging participants to build language-model agents that exhibit cooperative intelligence in text-based mixed-motive scenarios.
 
 ## Contributing
 
