@@ -2096,6 +2096,7 @@
 
 - **[AAMAS (via IFAAMAS)](https://www.ifaamas.org/)**: The International Foundation for Autonomous Agents and Multiagent Systems sponsors the annual AAMAS conference for agents and multi-agent systems research. The [2026 edition](https://cyprusconferences.org/aamas2026/) was held in Paphos, Cyprus.
 - **[Autonomous Agents and Multi-Agent Systems](https://link.springer.com/journal/10458)**: IFAAMAS’s official journal publishes foundational, theoretical, and applied research on autonomous agents and multi-agent systems.
+- **[IJCAI](https://ijcai.org/all_proceedings/)**: The International Joint Conference on Artificial Intelligence publishes research across AI, including agent-based and multi-agent systems, agent communication, and computational game theory.
 - **[ICAPS](https://www.icaps-conference.org/)**: The International Conference on Automated Planning and Scheduling includes research on distributed and multi-agent planning, scheduling, and plan execution.
 - **[KR](https://kr.org/)**: The International Conference on Principles of Knowledge Representation and Reasoning includes research on reasoning in multi-agent systems, knowledge, beliefs, actions, and change.
 - **[EUMAS](https://euramas.github.io/eumas2026/)**: The European Conference on Multi-Agent Systems provides a forum for theoretical and applied research on autonomous agents and multi-agent systems.
@@ -2107,6 +2108,8 @@
 - **[GameSec](https://www.gamesec-conf.org/)**: The Conference on Game Theory and AI for Security studies strategic decision-making, adversarial reasoning, mechanism design, and learning for security and privacy.
 
 - **[PAAMS](https://paams.net/)**: The International Conference on Practical Applications of Agents and Multi-Agent Systems presents research on applying, validating, and deploying agent-based models, methods, and technologies.
+
+- **[ICAART](https://icaart.scitevents.org/)**: The International Conference on Agents and Artificial Intelligence covers agent architectures, communication, coordination, negotiation, multi-agent systems, and distributed problem solving.
 
 ### Recurring workshops
 
