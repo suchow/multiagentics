@@ -2275,6 +2275,8 @@
 - **[Prorok Lab](https://www.proroklab.org/)**: Research on decentralized robot coordination, learned communication, multi-agent reinforcement learning, and collective intelligence; develops VMAS and other multi-robot research tools.
 - **[Radhika Nagpal’s Self-Organizing Swarms & Robotics Lab](https://ssr.princeton.edu/research)**: A Princeton University group studying decentralized coordination, collective construction, bio-inspired robot collectives, and underwater robot swarms.
 
+- **[Michael Rubenstein](https://users.cs.northwestern.edu/~mrubenst/)**: Northwestern University; research on control and design of multi-robot systems, swarm shape formation, and modular robotics.
+
 - **[Collective Embodied Intelligence Lab](https://www.duffield.cornell.edu/people/kirstin-hagelskjaer-petersen/)**: Kirstin Petersen’s Cornell University group studies the design and coordination of robot collectives, including autonomous construction, human-swarm interaction, and soft robots.
 
 - **[Sabine Hauert’s lab](https://hauertlab.com/research/)**: A University of Bristol group studying swarm engineering, including robot coordination for logistics and environmental monitoring, expressive swarms, and human supervisory control.
