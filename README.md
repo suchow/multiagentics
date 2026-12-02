@@ -990,6 +990,8 @@
 
 - **[Trust Region Policy Optimisation in Multi-Agent Reinforcement Learning](https://discovery.ucl.ac.uk/id/eprint/10167464/)**: Kuba et al. introduce HATRPO and HAPPO, using advantage decomposition and sequential policy updates for cooperative agents without shared policy parameters. Evaluation uses Multi-Agent MuJoCo and StarCraft II tasks (ICLR, 2022; [preprint](https://arxiv.org/abs/2109.11251)).
 
+- **[Heterogeneous-Agent Reinforcement Learning](https://jmlr.org/papers/v25/23-0488.html)**: Zhong et al. introduce Heterogeneous-Agent Mirror Learning, a template for sequential policy updates in cooperative multi-agent reinforcement learning without parameter sharing. They derive additional actor–critic algorithms and evaluate heterogeneous agents across six simulation benchmarks (JMLR, 2024).
+
 - **[QPLEX: Duplex Dueling Multi-Agent Q-Learning](https://arxiv.org/abs/2008.01062)**: Jianhao Wang, Zhizhou Ren, Terry Liu, Yang Yu, and Chongjie Zhang introduce a duplex dueling architecture for value factorization under the individual–global-max condition, linking joint and decentralized action selection. Evaluation uses StarCraft II micromanagement (ICLR, 2021).
 
 - **[QTRAN: Learning to Factorize with Transformation for Cooperative Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v97/son19a.html)**: Son et al. transform joint action values into a factorization that preserves optimal actions in centralized training with decentralized execution. Evaluation uses modified predator-prey and multi-domain Gaussian-squeeze tasks (ICML, 2019).
