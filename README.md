@@ -2136,6 +2136,8 @@
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
 - **[Jakob Foerster](https://www.jakobfoerster.com/)**: University of Oxford (BOLD) and Meta FAIR; deep multi-agent reinforcement learning.
 - **[Natasha Jaques](https://natashajaques.ai/)**: University of Washington / Google DeepMind; social reinforcement learning.
+- **[Marco Baroni](https://www.icrea.cat/community/icreas/23751/marco-baroni/)**: ICREA and Universitat Pompeu Fabra; research on emergent communication among neural agents and language-mediated cooperation.
+- **[Angeliki Lazaridou](https://angelikilazaridou.github.io/)**: Research on emergent multi-agent communication, grounded language learning, and communication with humans in referential games.
 - **[Karl Tuyls](https://www.imec-int.com/en/articles/meet-imec-fellow-karl-tuyls)**: Imec fellow and CTO AI; research on multi-agent AI, game theory, reinforcement learning, and learning in cooperative and competitive environments.
 - **[Eugene Vinitsky](https://www.eugenevinitsky.com/)**: New York University; multi-agent reinforcement learning at scale.
 - **[Dylan Hadfield-Menell](https://people.csail.mit.edu/dhm/)**: MIT CSAIL; cooperative inverse reinforcement learning and alignment.
