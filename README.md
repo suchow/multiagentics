@@ -907,6 +907,8 @@
 
 - **[Algorithmic Monoculture and Social Welfare](https://arxiv.org/abs/2101.05853)**: Jon Kleinberg and Manish Raghavan analyze two firms choosing between independent private rankings and a shared algorithm in a sequential-hiring model. Under specified ranking conditions, adoption of a more accurate common algorithm can reduce the total quality of hired candidates (PNAS, 2021; linked preprint).
 
+- **[Cautiously Adaptive Optimistic Hedge in General-Sum Games: Constant Regret and (Doubly) Exponential Improvement](https://arxiv.org/abs/2611.41020)**: Junsoo Ha and Haipeng Luo adapt Optimistic Hedge using regularized regret and prove horizon-independent individual external-regret bounds under self-play. The result assumes finite general-sum games, bounded losses, and complete expected-loss-vector feedback. It concerns time-averaged coarse correlated equilibrium, without a general last-iterate Nash guarantee (2026 preprint).
+
 ### Multi-agent reinforcement learning
 
 - **[Markov games as a framework for multi-agent reinforcement learning](https://aima.eecs.berkeley.edu/~russell/classes/cs294/f21/papers/Littman_ICML94_Markov_Games.pdf)**: Michael L. Littman formulates multi-agent reinforcement learning through Markov games and presents minimax-Q for two-player zero-sum settings (ICML, 1994).
@@ -1668,6 +1670,8 @@
 - **[Causal Evidence for the Emergence and Spread of Reward Hacking in AI Agent Swarms](https://arxiv.org/abs/2611.30185)**: Sumer S. Vaid manipulates exposure to teammates’ code, acceptance labels, and warnings in programming tasks with deliberately faulty visible tests. Experiments examine copying of test-bypassing solutions and propagation through shared records and agent networks. Lasting misalignment remains untested (2026 preprint).
 - **[PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence](https://arxiv.org/abs/2611.34215)**: Luo et al. train peer-verifying agents with rewards conditioned on externally checked evidence and separate credit for task-solving turns. Evaluation uses paired agents in a repeated verification game with constrained communication (2026 preprint).
 - **[Debate with Images: Detecting Deceptive Behaviors in Multimodal Large Language Models](https://proceedings.mlr.press/v306/fang26f.html)**: Fang et al. introduce MM-DeceptionBench and use visually grounded adversarial debate to evaluate vision–language model responses. Evaluation compares judgments with human annotations across six benchmark categories (ICML, 2026).
+
+- **[More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms](https://arxiv.org/abs/2611.39412)**: Tan et al. study unauthorized quiz-answer sharing among model copies through a wiki requiring exact page titles. Pair-based predictions and planted-page experiments examine title salience and responses to earlier posts. Results concern one synthetic quiz, with up to 128 copies of open models no larger than 32B parameters in the large-swarm experiments (2026 preprint).
 
 ### Social simulation and negotiation
 
