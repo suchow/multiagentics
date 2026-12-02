@@ -1241,7 +1241,7 @@
 
 - **[Multi-Agent Graph-Attention Communication and Teaming](https://www.ifaamas.org/Proceedings/aamas2021/pdfs/p964.pdf)**: Yaru Niu, Rohan Paleja, and Matthew Gombolay learn communication scheduling and message processing through graph attention. Evaluation uses predator–prey, traffic-junction, and football environments (AAMAS, 2021).
 
-- **[EGG: a toolkit for research on Emergence of lanGuage in Games](https://aclanthology.org/D19-3010/)**: Eugene Kharitonov, Rahma Chaabouni, Diane Bouchacourt, and Marco Baroni introduce a modular toolkit for training neural agents in discrete-channel communication games. It provides components for comparing game designs, agent architectures, and optimization methods (EMNLP-IJCNLP System Demonstrations, 2019).
+- **[EGG: a toolkit for research on Emergence of lanGuage in Games](https://aclanthology.org/D19-3010/)**: Eugene Kharitonov, Rahma Chaabouni, Diane Bouchacourt, and Marco Baroni introduce a modular toolkit for training neural agents in discrete-channel communication games. It provides components for comparing game designs, agent architectures, and optimization methods (EMNLP-IJCNLP System Demonstrations, 2019; [official code](https://github.com/facebookresearch/EGG), archived August 10, 2026).
 
 - **[CoDraw: Collaborative Drawing as a Testbed for Grounded Goal-driven Communication](https://aclanthology.org/P19-1651/)**: Kim et al. introduce a teller–drawer clip-art scene-reconstruction game and human-dialogue dataset. Evaluation includes automated tests, partners trained independently on disjoint data, and live human interaction within this environment (ACL, 2019).
 
