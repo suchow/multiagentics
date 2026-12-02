@@ -1317,6 +1317,8 @@
 
 - **[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversations](https://openreview.net/forum?id=BAakY1hNKS)**: Wu et al. introduce customizable agents combining LLMs, human inputs, and tools. Conversation patterns are programmed in natural language and code (COLM, 2024).
 
+- **[OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html)**: Wang et al. introduce an event-stream platform with sandboxed code execution, web browsing, and delegation to specialist agents. Evaluation covers software-engineering and browsing tasks (ICLR, 2025; [current project](https://github.com/OpenHands/OpenHands)).
+
 - **[MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html)**: Hong et al. encode standardized operating procedures into prompt sequences and assign specialized roles in an assembly-line framework for software tasks (ICLR, 2024).
 
 - **[CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](https://proceedings.neurips.cc/paper/2023/hash/a3621ee907def47c1b952ade25c67698-Abstract-Conference.html)**: Li et al. propose a role-playing framework using inception prompting to drive autonomous cooperation between two LLM agents (NeurIPS, 2023).
