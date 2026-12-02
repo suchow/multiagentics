@@ -130,6 +130,8 @@
 
 - **[Amorphous Computing](https://ssr.princeton.edu/publications/amorphous-computing)**: Abelson et al. set out a research agenda for programming large collections of unreliable, irregularly placed computing elements through local interactions. They describe biologically inspired methods for spatial organization and pattern formation (Communications of the ACM, 2000).
 
+- **[Aggregate Programming for the Internet of Things](https://jakebeal.github.io/Publications/Computer-AggregateProgramming-2015.pdf)**: Beal, Pianini, and Viroli describe field calculus and building-block APIs for programming collections of spatially distributed devices. They illustrate service composition with crowd-estimation and warning simulations using recorded movement traces (Computer, 2015).
+
 - **[Swarm Robotics: A Formal Approach](https://link.springer.com/book/10.1007/978-3-032-10584-4)**: Heiko Hamann introduces swarm-system modeling, formal design methods, and collective decision-making, with examples of aggregation, flocking, task allocation, and self-assembly (Springer, 2018; linked second edition, 2026; publisher preview and contents).
 
 - **[Distributed Algorithms](https://groups.csail.mit.edu/tds/distalgs.html)**: Nancy A. Lynch develops automata-based models for distributed algorithms, including consensus, communication, resource allocation, and synchronization. Results are organized by timing assumptions and by shared-memory or message-passing communication (Morgan Kaufmann, 1996).
