@@ -2115,6 +2115,8 @@
 
 ### Human–AI collaboration and crowdsourcing researchers
 
+- **[Thomas W. Malone](https://cci.mit.edu/malone/)**: MIT Sloan School of Management; founding director of the MIT Center for Collective Intelligence. Research on collective-intelligence measurement, organizational coordination, and combinations of human and machine intelligence.
+- **[Anita Williams Woolley](https://scholars.cmu.edu/418-anita-woolley/about)**: Carnegie Mellon University’s Tepper School of Business; research on collective intelligence in human teams and human–computer collaboration, including AI support for distributed teamwork.
 - **[Aniket Kittur](https://www.hcii.cmu.edu/people/aniket-kittur)**: Carnegie Mellon University; research on AI-augmented cognition, group sensemaking, and collective intelligence.
 - **[Jeffrey P. Bigham](https://www.cs.cmu.edu/~jbigham/bio.html)**: Carnegie Mellon University; research on interactive systems combining machine learning and real-time crowdsourcing, including accessibility, dialogue systems, and support for crowd workers.
 
