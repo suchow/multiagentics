@@ -104,6 +104,8 @@
 
 - **[The Theory of Learning in Games](https://mitpress.mit.edu/9780262061940/the-theory-of-learning-in-games/)**: Drew Fudenberg and David K. Levine examine learning processes in games and their relationship to equilibrium. The book develops models in which players adapt their behavior over time under limited rationality (MIT Press, 1998).
 
+- **[Population Games and Evolutionary Dynamics](https://mitpress.mit.edu/9780262195874/population-games-and-evolutionary-dynamics/)**: William H. Sandholm develops population-game models and deterministic and stochastic evolutionary dynamics, including stability, convergence, and nonconvergence (MIT Press, 2010; publisher description and author contents).
+
 - **[Distributed Constraint Optimization Problems and Applications: A Survey](https://wyeoh.github.io/assets/pdf/jair-FiorettoPY18.pdf)**: Fioretto, Pontelli, and Yeoh classify DCOP models, solution methods, and applications, including extensions for dynamic and uncertain environments (JAIR, 2018).
 
 - **[Empirical Game-Theoretic Analysis: A Survey](https://arxiv.org/abs/2403.04018)**: Michael P. Wellman, Karl Tuyls, and Amy Greenwald survey empirical game-theoretic analysis, which estimates game models through interaction with procedural environments. They organize methods for analyzing complex strategic settings, including markets, games, and cybersecurity (JAIR, 2025).
