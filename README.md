@@ -1342,6 +1342,8 @@
 
 - **[What it Takes for Coding Agents to Complete Large Software Tasks](https://factory.com/news/what-it-takes-for-coding-agents-to-complete-large-software-tasks)**: Factory Research and Theo Luan compare single coding agents with orchestrator, implementer, and validator roles on 24 selected ProgramBench tasks. The validator constructs private behavioral checks before implementation and reports findings through the orchestrator. Campaigns are not compute-matched (Factory research report, August 27, 2026).
 
+- **[Rewriting Prime Agent in Rust](https://www.primeintellect.ai/blog/prime-agent-rust)**: Kevin Thomas, Sebastian Müller, and Seth Karten describe a multi-agent Rust rewrite using dependency-ordered tasks and separate planning, implementation, review, and verification roles. Humans established parity checks and directed follow-up fixes. Runtime comparisons use scripted model responses and exclude inference (Prime Intellect engineering report, October 9, 2026).
+
 - **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://proceedings.mlr.press/v306/ke26c.html)**: Ke et al. train orchestration through function-calling reinforcement learning and introduce MASBENCH to evaluate task depth, horizon, breadth, parallelism, and robustness (ICML, 2026).
 
 - **[A Two-Tier Perspective on Inference-Time Parallelism in Multi-Agent LLM Systems](https://proceedings.mlr.press/v306/xu26bb.html)**: Xu, Tian, and Jiang distinguish parallel complete-solution replicas from concurrent subtasks within a solution. They evaluate combinations through TIPEX on GAIA, examining accuracy, latency, and token use (ICML, 2026).
