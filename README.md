@@ -240,6 +240,9 @@
 - **[RLCard: A Platform for Reinforcement Learning in Card Games](https://ijcai.org/proceedings/2020/764)**: Daochen Zha et al. provide unified card-game interfaces with configurable state representations, action encodings, and rewards, alongside baseline algorithms and visualization tools (IJCAI Demonstrations, 2020).
 - **[AgentSims](https://github.com/py499372727/AgentSims)**: A sandbox infrastructure for evaluating LLM agents through task-based simulations in an interactive town environment.
 - **[AI Town](https://github.com/a16z-infra/ai-town)**: A deployable starter kit for a virtual town where AI characters live, chat, and socialize.
+- **[NetLogo](https://www.netlogo.org/)**: An open-source agent-based modeling environment for simulating local interactions and collective patterns in natural and social systems, with a programmable modeling language and a library of example models.
+- **[Mesa](https://mesa.readthedocs.io/stable/)**: An open-source Python framework for agent-based modeling, with agent and model management, spatial components, browser-based visualization, and data collection and analysis tools.
+- **[GAMA](https://gama-platform.org/)**: An open-source platform for spatially explicit agent-based simulation, with the GAML modeling language, GIS data support, visualization, and tools for exploring model parameters.
 
 ## Benchmarks & evaluation
 
