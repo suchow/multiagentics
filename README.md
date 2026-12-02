@@ -68,6 +68,8 @@
 
 - **[A Comprehensive Survey of Multiagent Reinforcement Learning](https://csc.csudh.edu/btang/seminar/multiagent/survey1.pdf)**: Bușoniu, Babuška, and De Schutter classify multiagent reinforcement learning across cooperative, competitive, and mixed tasks, distinguishing stability from adaptation as learning goals (2008).
 
+- **[A Survey and Critique of Multiagent Deep Reinforcement Learning](https://arxiv.org/abs/1810.05587)**: Pablo Hernandez-Leal, Bilal Kartal, and Matthew E. Taylor survey deep multiagent reinforcement learning, including adaptations of earlier learning methods, benchmarks, and practical challenges in implementation and computation. The overview covers literature through 2019 (Autonomous Agents and Multi-Agent Systems, 2019; linked revised preprint).
+
 - **[Multi-Agent Reinforcement Learning: A Selective Overview of Theories and Algorithms](https://arxiv.org/abs/1911.10635)**: Kaiqing Zhang, Zhuoran Yang, and Tamer Başar review convergence and complexity analyses for cooperative, competitive, and mixed MARL. Topics include Markov and extensive-form games, networked agents, mean-field models, and policy-learning dynamics (Handbook of Reinforcement Learning and Control, 2021; linked revised preprint).
 
 - **[Autonomous agents modelling other agents: A comprehensive survey and open problems](https://www.cs.utexas.edu/~pstone/Papers/bib2html-links/AIJ18-Albrecht.pdf)**: Stefano V. Albrecht and Peter Stone survey methods for modelling other agents’ actions, goals, and beliefs. They compare assumptions across policy reconstruction, type-based reasoning, plan recognition, recursive reasoning, graphical models, and group modelling (Artificial Intelligence, 2018).
