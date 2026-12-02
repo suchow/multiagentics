@@ -2034,6 +2034,8 @@
 - **[Éva Tardos](https://www.cs.cornell.edu/people/tardos)**: Cornell University; research on algorithmic game theory, network games, auctions, and equilibrium efficiency.
 - **[Noam Nisan](https://iias.huji.ac.il/people/noam-nisan-0)**: Hebrew University of Jerusalem; research on algorithmic game theory, electronic markets, and auctions.
 - **[Michael Kearns](https://www.cis.upenn.edu/~mkearns/)**: University of Pennsylvania; research on machine learning, algorithmic game theory, microeconomics, and strategic interaction in social networks.
+- **[Ariel Procaccia](https://seas.harvard.edu/person/ariel-procaccia)**: Harvard University; research on computational social choice, algorithmic fairness, resource allocation, and collective decision-making.
+- **[Edith Elkind](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/elkind-edith.html)**: Northwestern University; research on algorithmic collective decision-making, voting, participatory budgeting, and coalition formation.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
@@ -2046,6 +2048,8 @@
 - **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
 - **[Yoav Shoham](https://profiles.stanford.edu/yoav-shoham)**: Stanford University, professor emeritus; research on multi-agent learning, game theory, agent-oriented programming, and logical foundations of multi-agent systems.
 - **[Joseph Y. Halpern](https://www.cs.cornell.edu/home/halpern/)**: Cornell University researcher, deceased in 2026; work on reasoning about knowledge and uncertainty, game and decision theory, causality, and fault-tolerant distributed computing.
+- **[Yoram Moses](https://cris.technion.ac.il/en/persons/yoram-moses/)**: Professor emeritus at Technion; research on knowledge, coordination, distributed systems, and multi-agent systems.
+- **[Moshe Y. Vardi](https://profiles.rice.edu/faculty/moshe-y-vardi)**: Rice University; research on logic, automated reasoning, knowledge in multi-agent systems, and formal verification.
 - **[Nick Jennings](https://www.lboro.ac.uk/services/vco/smt/vc-prof-jennings/)**: Research on agent-based computing and engineering systems containing humans and software agents in open, dynamic environments.
 - **[Milind Tambe and Teamcore](https://seas.harvard.edu/person/milind-tambe)**: Research on multiagent reasoning, game theory, reinforcement learning, and resource allocation for public health, conservation, and security.
 - **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
