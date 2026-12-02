@@ -917,6 +917,8 @@
 
 - **[Cautiously Adaptive Optimistic Hedge in General-Sum Games: Constant Regret and (Doubly) Exponential Improvement](https://arxiv.org/abs/2611.41020)**: Junsoo Ha and Haipeng Luo adapt Optimistic Hedge using regularized regret and prove horizon-independent individual external-regret bounds under self-play. The result assumes finite general-sum games, bounded losses, and complete expected-loss-vector feedback. It concerns time-averaged coarse correlated equilibrium, without a general last-iterate Nash guarantee (2026 preprint).
 
+- **[Convergence of Pacing Dynamics in Second-Price Auction Markets](https://arxiv.org/abs/2611.39388)**: Salam Afiouni and Christian Kroer identify own-spend dominance conditions for unique pacing equilibrium and convergent best responses in smooth fluid auction markets. Stochastic pacing convergence requires stronger domain-wide conditions and specified sampling and step-size assumptions (2026 preprint).
+
 ### Multi-agent reinforcement learning
 
 - **[Markov games as a framework for multi-agent reinforcement learning](https://aima.eecs.berkeley.edu/~russell/classes/cs294/f21/papers/Littman_ICML94_Markov_Games.pdf)**: Michael L. Littman formulates multi-agent reinforcement learning through Markov games and presents minimax-Q for two-player zero-sum settings (ICML, 1994).
