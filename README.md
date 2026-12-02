@@ -2141,6 +2141,8 @@
 ### Robotics and distributed control researchers
 
 - **[Francesco Bullo](https://www.engineering.ucsb.edu/people/francesco-bullo)**: University of California, Santa Barbara; research on multi-agent network systems, distributed control, and robotic coordination.
+- **[Jorge Cortés](https://jacobsschool.ucsd.edu/node/3286)**: University of California, San Diego; research on cooperative control, network optimization, distributed decision-making, and multi-agent coordination in robotic, transportation, and power networks.
+- **[Sonia Martínez](https://jacobsschool.ucsd.edu/faculty/profile?id=239)**: University of California, San Diego; research on distributed motion coordination, robotic-network deployment and formation control, distributed estimation, and cooperative robot localization.
 - **[Nora Ayanian](https://vivo.brown.edu/display/nayanian)**: Brown University; directs the Automatic Coordination of Teams Lab, with research on multi-robot task assignment, path planning, and control from high-level specifications.
 - **[Mac Schwager](https://profiles.stanford.edu/mac-schwager)**: Stanford University; research on distributed control, sensing, and learning in multi-robot systems, including coordinated control and multi-robot manipulation.
 - **[Magnus Egerstedt](https://www.cecs.uci.edu/people/magnus-egerstedt/)**: Research on control and coordination of multi-robot systems, mobile sensor networks, and cyber-physical systems. Moved from UC Irvine to UNC–Chapel Hill as provost in March 2026; the linked UCI research profile predates that move.
