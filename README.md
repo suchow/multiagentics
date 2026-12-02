@@ -2061,6 +2061,8 @@
 - **[Michael Kearns](https://www.cis.upenn.edu/~mkearns/)**: University of Pennsylvania; research on machine learning, algorithmic game theory, microeconomics, and strategic interaction in social networks.
 - **[Ariel Procaccia](https://seas.harvard.edu/person/ariel-procaccia)**: Harvard University; research on computational social choice, algorithmic fairness, resource allocation, and collective decision-making.
 - **[Edith Elkind](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/elkind-edith.html)**: Northwestern University; research on algorithmic collective decision-making, voting, participatory budgeting, and coalition formation.
+- **[Ulle Endriss](https://staff.fnwi.uva.nl/u.endriss/)**: University of Amsterdam; leads the COMSOC Group, with research on computational social choice, formal methods for multi-agent systems, and knowledge representation.
+- **[Felix Brandt](https://www.professoren.tum.de/en/brandt-felix)**: Technical University of Munich; research on mathematical and computational foundations of autonomous-agent interaction, algorithmic game theory, and computational social choice.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
@@ -2075,6 +2077,8 @@
 - **[Joseph Y. Halpern](https://www.cs.cornell.edu/home/halpern/)**: Cornell University researcher, deceased in 2026; work on reasoning about knowledge and uncertainty, game and decision theory, causality, and fault-tolerant distributed computing.
 - **[Yoram Moses](https://cris.technion.ac.il/en/persons/yoram-moses/)**: Professor emeritus at Technion; research on knowledge, coordination, distributed systems, and multi-agent systems.
 - **[Moshe Y. Vardi](https://profiles.rice.edu/faculty/moshe-y-vardi)**: Rice University; research on logic, automated reasoning, knowledge in multi-agent systems, and formal verification.
+- **[Alessio Lomuscio](https://www.doc.ic.ac.uk/~alessio/about.html)**: Imperial College London; research on formal verification of autonomous and multi-agent systems, including swarms and learning-enabled agents. His work addresses temporal, epistemic, and strategic properties.
+- **[Rineke Verbrugge](https://www.rug.nl/staff/l.c.verbrugge/?lang=en)**: University of Groningen; research on logic for multi-agent systems, higher-order social cognition, and formal approaches to teamwork.
 - **[Nick Jennings](https://www.lboro.ac.uk/services/vco/smt/vc-prof-jennings/)**: Research on agent-based computing and engineering systems containing humans and software agents in open, dynamic environments.
 - **[Milind Tambe and Teamcore](https://seas.harvard.edu/person/milind-tambe)**: Research on multiagent reasoning, game theory, reinforcement learning, and resource allocation for public health, conservation, and security.
 - **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
