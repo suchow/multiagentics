@@ -255,7 +255,7 @@
 - **[GAIA](https://huggingface.co/spaces/gaia-benchmark/leaderboard)**: A benchmark of real-world questions for general AI assistants requiring reasoning, multimodal understanding, web browsing, and tool use, with a public Hugging Face leaderboard.
 
 - **[AgentBench](https://github.com/THUDM/AgentBench)**: An ICLR 2024 benchmark that evaluates LLMs as autonomous agents across eight distinct interactive environments.
-- **[τ-bench / tau2-bench](https://github.com/sierra-research/tau2-bench)**: A benchmark from Sierra for tool-agent-user interaction that evaluates agents conversing with a simulated user across domains such as airline, retail, telecom, and banking.
+- **[τ-bench](https://github.com/sierra-research/tau2-bench)**: Sierra’s simulation framework for evaluating customer-service agents through tool use and conversations with simulated users. Version 2.0 supports text and voice evaluation across six languages in airline, retail, and telecom tasks. Additional domains include banking knowledge and entity capture. Versions 2.0 and 1.x use different evaluation inputs and separate leaderboards.
 
 - **[Inspect](https://inspect.aisi.org.uk/)**: An open-source evaluation framework from the UK AI Security Institute providing composable datasets, agents, tools, and scorers for LLM and agentic evaluations.
 - **[WebArena](https://github.com/web-arena-x/webarena)**: A self-hostable, realistic web environment with 812 long-horizon tasks for building and evaluating autonomous web agents.
