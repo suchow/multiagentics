@@ -2302,6 +2302,7 @@
 - **[Journal of Artificial Intelligence Research (JAIR)](https://www.jair.org/)**: An open-access AI journal covering agents and multi-agent systems, planning, reasoning, learning, and uncertainty.
 - **[Artificial Intelligence](https://aij.ijcai.org/)**: A general AI journal publishing research on multi-agent learning, agent modelling, reasoning, planning, and strategic interaction.
 - **[Journal of Machine Learning Research (JMLR)](https://jmlr.org/)**: An open-access journal for machine-learning theory and methods, including multi-agent learning.
+- **[International Journal of Game Theory](https://link.springer.com/journal/182)**: A journal publishing methodological, conceptual, and mathematical research on game theory and its applications.
 - **[IJCAI](https://ijcai.org/all_proceedings/)**: The International Joint Conference on Artificial Intelligence publishes research across AI, including agent-based and multi-agent systems, agent communication, and computational game theory.
 - **[AAAI](https://aaai.org/conference/aaai/)**: The AAAI Conference on Artificial Intelligence publishes theoretical and applied research across AI, including multi-agent learning, planning, and coordination.
 - **[NeurIPS](https://neurips.cc/)**: The Conference on Neural Information Processing Systems publishes machine-learning research, including reinforcement learning, decision-making, language models, and human interaction.
