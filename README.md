@@ -2115,6 +2115,7 @@
 
 ### Multi-agent learning researchers
 
+
 - **[Michael L. Littman](https://vivo.brown.edu/display/mlittman)**: Brown University; research on reinforcement learning, multi-agent learning, and decision-making under uncertainty.
 - **[Amy Greenwald](https://cs.brown.edu/people/faculty/amy/)**: Brown University; research on multi-agent systems, reinforcement learning, algorithmic game theory, and the dynamics of agent interactions.
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
@@ -2135,6 +2136,9 @@
 - **[Chongjie Zhang](https://engineering.washu.edu/faculty/Chongjie-Zhang.html)**: Research on deep reinforcement learning, multi-agent collaboration, and human–AI interaction.
 - **[Yaodong Yang](https://yangyaodong.com/)**: Research on reinforcement learning, multi-agent systems, game theory, and alignment, including cooperative learning, self-play, and opponent modeling.
 - **[Michael Bowling](https://www.amii.ca/people/michael-bowling)**: Research on multiagent learning, planning, and imperfect-information games, including computer poker.
+
+- **[Shariq Iqbal](https://shariqiqbal2810.github.io/about.html)**: Research on structured cooperative multi-agent reinforcement learning, including generalization, learning efficiency, and subtask decomposition.
+- **[Bei Peng](https://beipeng.github.io/)**: University of Sheffield; research on deep reinforcement learning, multi-agent systems, interactive machine learning, and curriculum learning.
 
 ### LLM collaboration researchers
 
