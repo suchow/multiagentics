@@ -810,6 +810,10 @@
 
 - **[Independent Policy Gradient Methods for Competitive Reinforcement Learning](https://papers.nips.cc/paper_files/paper/2020/hash/3b2acfe2e38102074656ed938abf4ac3-Abstract.html)**: Daskalakis, Foster, and Golowich analyze independent tabular policy gradients in finite, fully observed, two-player zero-sum stochastic games. With positive stopping probabilities, bounded state-distribution mismatch, explicit exploration, and two-timescale updates, they bound the slower player’s expected exploitability averaged over iterates (NeurIPS, 2020).
 
+- **[Global Convergence of Multi-Agent Policy Gradient in Markov Potential Games](https://arxiv.org/abs/2106.01969)**: Leonardos et al. study finite, discounted games whose unilateral policy changes produce matching changes in discounted value and a common potential. Independent projected tabular policy gradients reach an approximate Nash iterate under state-coverage conditions; the sampled variant requires explicit exploration (ICLR, 2022; corrected manuscript, 2025).
+
+- **[Independent Natural Policy Gradient Always Converges in Markov Potential Games](https://proceedings.mlr.press/v151/fox22a.html)**: Fox et al. prove last-iterate convergence to Nash policies in finite, discounted Markov potential games. The result uses tabular softmax policies, exact expected advantages, interior initialization, bounded state-occupancy ratios, sufficiently small constant steps, and isolated fixed points (AISTATS, 2022).
+
 - **[The Mechanics of n-Player Differentiable Games](https://proceedings.mlr.press/v80/balduzzi18a.html)**: Balduzzi et al. decompose differentiable-game dynamics into potential and Hamiltonian components and derive Symplectic Gradient Adjustment for seeking stable fixed points (ICML, 2018).
 
 - **[Stable Opponent Shaping in Differentiable Games](https://arxiv.org/abs/1811.08469v2)**: Letcher et al. introduce SOS, which interpolates between LOLA opponent shaping and LookAhead updates. The analysis concerns local convergence and strict-saddle avoidance under differentiability assumptions (ICLR, 2019).
