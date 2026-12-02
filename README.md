@@ -2012,6 +2012,8 @@
 - **[Vincent Conitzer](https://www.cs.cmu.edu/~conitzer/)**: Carnegie Mellon University; directs FOCAL, on game-theoretic foundations of cooperative AI.
 - **[Michael P. Wellman](https://strategicreasoning.org/michael-p-wellman/)**: University of Michigan; empirical game-theoretic analysis and market games.
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
+- **[Tim Roughgarden](https://www.ias.edu/scholars/tim-roughgarden)**: Institute for Advanced Study; research on algorithmic game theory, auctions, markets, and network games.
+- **[Éva Tardos](https://www.cs.cornell.edu/people/tardos)**: Cornell University; research on algorithmic game theory, network games, auctions, and equilibrium efficiency.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
@@ -2022,6 +2024,7 @@
 ### Classical multi-agent systems researchers
 
 - **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
+- **[Yoav Shoham](https://profiles.stanford.edu/yoav-shoham)**: Stanford University, professor emeritus; research on multi-agent learning, game theory, agent-oriented programming, and logical foundations of multi-agent systems.
 - **[Nick Jennings](https://www.lboro.ac.uk/services/vco/smt/vc-prof-jennings/)**: Research on agent-based computing and engineering systems containing humans and software agents in open, dynamic environments.
 - **[Milind Tambe and Teamcore](https://seas.harvard.edu/person/milind-tambe)**: Research on multiagent reasoning, game theory, reinforcement learning, and resource allocation for public health, conservation, and security.
 - **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
@@ -2041,6 +2044,7 @@
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
 - **[Jakob Foerster](https://www.jakobfoerster.com/)**: University of Oxford (BOLD) and Meta FAIR; deep multi-agent reinforcement learning.
 - **[Natasha Jaques](https://natashajaques.ai/)**: University of Washington / Google DeepMind; social reinforcement learning.
+- **[Karl Tuyls](https://www.imec-int.com/en/articles/meet-imec-fellow-karl-tuyls)**: Imec fellow and CTO AI; research on multi-agent AI, game theory, reinforcement learning, and learning in cooperative and competitive environments.
 - **[Eugene Vinitsky](https://www.eugenevinitsky.com/)**: New York University; multi-agent reinforcement learning at scale.
 - **[Dylan Hadfield-Menell](https://people.csail.mit.edu/dhm/)**: MIT CSAIL; cooperative inverse reinforcement learning and alignment.
 - **[Stuart Russell](https://people.eecs.berkeley.edu/~russell/)**: UC Berkeley; directs CHAI, on assistance games and provably beneficial AI.
