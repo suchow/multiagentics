@@ -2223,6 +2223,8 @@
 
 - **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
 - **[ACM SIGecom](https://www.sigecom.org/)**: The ACM community for economics and computation, including mechanism design, auctions, and strategic interaction. Activities include the Economics and Computation conference, seminars, and SIGecom Exchanges.
+- **[ACM SIGAI](https://sigai.acm.org/)**: ACM’s Special Interest Group on Artificial Intelligence supports conferences, student programs, and AI Matters. Its activities include the Autonomous Agents Research Award.
+- **[IEEE RAS Technical Committee on Multi-Robot Systems](https://www.ieee-ras.org/multi-robot-systems/)**: A research community spanning multi-robot control, coordination, cooperation, estimation, perception, and interaction.
 - **[IEEE SMC Technical Committee on Distributed Intelligent Systems](https://www.ieeesmc.org/technical-activities/systems-science-and-engineering/distributed-intelligent-systems/)**: A research community for collaborative multi-agent systems, including agent architectures, simulation, optimization, and human–machine collaboration.
 - **[European Agent Systems Summer School (EASSS)](https://euramas.github.io/past-events.html)**: EURAMAS’s recurring school offers courses and research exchange across theoretical and practical aspects of autonomous agents and multi-agent systems.
 - **[Cooperative AI Summer School](https://www.cooperativeai.com/summer-school/summer-school-2025)**: A residential program run by the Cooperative AI Foundation for students and early-career researchers entering the field; the link describes the 2025 edition.
