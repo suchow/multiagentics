@@ -2295,6 +2295,8 @@
 - **[Computational Social Choice Workshop (COMSOC)](https://comsoc-community.org/workshops.html)**: A recurring interdisciplinary workshop on collective decision-making at the interface of computer science, AI, and economics.
 - **[Multi-Agent-Based Simulation (MABS)](https://mabsworkshop.github.io/)**: A workshop series connecting multi-agent systems and social science through simulation methodology, empirical applications, and models of social behavior.
 
+- **[Systems and Algorithms for Formal Argumentation (SAFA)](https://ceur-ws.org/Vol-4262/)**: A recurring COMMA workshop on implementations and algorithms for formal argumentation. The link provides proceedings of its sixth edition, held in 2026.
+
 ### Communities and summer schools
 
 - **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
@@ -2321,6 +2323,8 @@
 - **[Computational Logic in Multi-Agent Systems (CLIMA)](https://link.springer.com/conference/clima)**: A historical workshop series on logic-based agent representation, programming, reasoning, and verification. The linked proceedings archive includes editions from 2004 through 2014.
 - **[Agreement Technologies (AT)](https://www.agreement-technologies.eu/home)**: A conference series on designing, implementing, and verifying open distributed systems through agreement among computational agents. The official archive lists seven editions from 2012 through 2020.
 - **[Multiagent System Technologies (MATES)](https://link.springer.com/conference/mates)**: A German conference series on agent and multi-agent theory and applications, held from 2003 through 2017. The series has ended; the link provides its proceedings archive.
+
+- **[Argumentation in Multi-Agent Systems (ArgMAS)](https://www.mit.edu/~irahwan/argmas/)**: A historical workshop series on argumentation theories, methods, and computational models for autonomous agents and multi-agent interaction. The COMMA community archive documents editions from 2004 through 2015.
 
 ## Contributing
 
