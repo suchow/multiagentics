@@ -1246,6 +1246,8 @@
 
 - **[Compositional Languages Emerge in a Neural Iterated Learning Model](https://arxiv.org/abs/2002.01365)**: Ren et al. introduce neural iterated learning across generations of interacting agents. They study emergent protocol structure, learnability, and generalization in neural language games (ICLR, 2020).
 
+- **[Iterated Learning: A Framework for the Emergence of Language](https://kennysmithed.github.io/publications/smith_03_iterated.pdf)**: Kenny Smith, Simon Kirby, and Henry Brighton model cultural transmission in which one learner’s output becomes the next learner’s training data. A mathematical analysis and neural-network simulations examine compositionality under transmission bottlenecks and structured meaning representations (Artificial Life, 2003).
+
 - **[Emergent Communication at Scale](https://github.com/google-deepmind/emergent_communication_at_scale)**: Chaabouni et al. study neural-agent communication across dataset size, task complexity, and population size. They release referential-game experiments using image-derived representations and measure transmission of learned protocols to new listeners (ICLR, 2022).
 
 - **[Biases for Emergent Communication in Multi-agent Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/fe5e7cb609bdbe6d62449d61849c38b0-Abstract.html)**: Tom Eccles, Yoram Bachrach, Guy Lever, Angeliki Lazaridou, and Thore Graepel introduce positive-signalling and positive-listening learning biases. Evaluation examines communication learning without centralized agent training in one-step and temporally extended environments (NeurIPS, 2019).
