@@ -116,6 +116,8 @@
 
 - **[Swarm Intelligence: From Natural to Artificial Systems](https://academic.oup.com/book/40811)**: Eric Bonabeau, Marco Dorigo, and Guy Theraulaz connect social-insect coordination with algorithms, multiagent systems, and robotics. Topics include foraging, task allocation, sorting, construction, and cooperative transport (Oxford University Press, 1999).
 
+- **[Swarm Robotics: A Formal Approach](https://link.springer.com/book/10.1007/978-3-032-10584-4)**: Heiko Hamann introduces swarm-system modeling, formal design methods, and collective decision-making, with examples of aggregation, flocking, task allocation, and self-assembly (Springer, 2018; linked second edition, 2026; publisher preview and contents).
+
 - **[Distributed Algorithms](https://groups.csail.mit.edu/tds/distalgs.html)**: Nancy A. Lynch develops automata-based models for distributed algorithms, including consensus, communication, resource allocation, and synchronization. Results are organized by timing assumptions and by shared-memory or message-passing communication (Morgan Kaufmann, 1996).
 
 - **[Handbook of Computational Social Choice](https://www.cambridge.org/core/books/handbook-of-computational-social-choice/8AF63E87F76A5FC974D5E73536C52BD6)**: Edited by Brandt, Conitzer, Endriss, Lang, and Procaccia, this reference covers voting, preference aggregation, allocation, and collective decision-making (Cambridge University Press, 2016).
@@ -2206,6 +2208,8 @@
 - **[Ana Paiva](https://ana-paiva.com/)**: Instituto Superior Técnico, University of Lisbon, and INESC-ID; research on autonomous social agents and robots that interact and collaborate with humans.
 
 ### Robotics and distributed control researchers
+
+- **[Marco Dorigo and IRIDIA](https://iridia.ulb.ac.be/~mdorigo/HomePageDorigo/)**: Université libre de Bruxelles; research on swarm intelligence, ant colony optimization, and decentralized coordination of robot swarms inspired by social insects.
 
 - **[Lynne E. Parker](https://eecs.utk.edu/people/lynne-parker/)**: Associate vice chancellor emerita at the University of Tennessee, Knoxville; work on distributed multirobot cooperation, fault detection, robot coalitions, and human–robot teaming.
 - **[Maja Matarić](https://viterbi.usc.edu/directory/faculty/Mataric/Maja)**: University of Southern California; earlier research on adaptive group behavior and distributed multirobot control and learning. Her current research focuses on socially assistive human–robot interaction.
