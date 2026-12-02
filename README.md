@@ -2131,6 +2131,8 @@
 
 - **[Bo An and the Agent Mediated Intelligence Research Group](https://personal.ntu.edu.sg/boan/index.html)**: Research on multi-agent systems, computational game theory, reinforcement learning, automated negotiation, and resource allocation.
 
+- **[Asuman Ozdaglar](https://mitibm.mit.edu/people/asu-ozdaglar/)**: MIT; research on optimization, game theory, and the analysis of technological, social, and economic multi-agent networks.
+
 ### Classical multi-agent systems researchers
 
 - **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
@@ -2228,6 +2230,7 @@
 - **[Lynne E. Parker](https://eecs.utk.edu/people/lynne-parker/)**: Associate vice chancellor emerita at the University of Tennessee, Knoxville; work on distributed multirobot cooperation, fault detection, robot coalitions, and human–robot teaming.
 - **[Maja Matarić](https://viterbi.usc.edu/directory/faculty/Mataric/Maja)**: University of Southern California; earlier research on adaptive group behavior and distributed multirobot control and learning. Her current research focuses on socially assistive human–robot interaction.
 - **[Francesco Bullo](https://www.engineering.ucsb.edu/people/francesco-bullo)**: University of California, Santa Barbara; research on multi-agent network systems, distributed control, and robotic coordination.
+- **[Angelia Nedić](https://faculty.engineering.asu.edu/nedich/)**: Arizona State University; research on distributed multi-agent optimization, networked systems dynamics, and equilibrium problems.
 - **[Jorge Cortés](https://jacobsschool.ucsd.edu/node/3286)**: University of California, San Diego; research on cooperative control, network optimization, distributed decision-making, and multi-agent coordination in robotic, transportation, and power networks.
 - **[Sonia Martínez](https://jacobsschool.ucsd.edu/faculty/profile?id=239)**: University of California, San Diego; research on distributed motion coordination, robotic-network deployment and formation control, distributed estimation, and cooperative robot localization.
 - **[Nora Ayanian](https://vivo.brown.edu/display/nayanian)**: Brown University; directs the Automatic Coordination of Teams Lab, with research on multi-robot task assignment, path planning, and control from high-level specifications.
