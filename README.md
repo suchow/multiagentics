@@ -1395,6 +1395,8 @@
 
 - **[Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/934252acd87f254d5d4672fbde283bd2-Abstract-Conference.html)**: Choi, Zhu, and Li separate voting from inter-agent discussion across seven NLP benchmarks and examine their respective contributions to debate performance (NeurIPS, 2025).
 
+- **[Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not](https://arxiv.org/abs/2610.28539)**: Carro et al. compare debate, consultancy, voting, and deliberation with human and LLM judges across scientific and technological claims. They examine judgment revision under elicited or experimentally induced prior positions. Results concern author-written claims and specified judge configurations (2026 preprint).
+
 - **[Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://openreview.net/references/pdf?id=xIxIkdndPl)**: Wang et al. sample multiple reasoning paths from one language model and aggregate their final answers by majority vote. Evaluation covers arithmetic and commonsense reasoning. The method is a single-model sampling baseline for collaboration studies (ICLR, 2023).
 
 - **[More Agents Is All You Need](https://arxiv.org/abs/2402.05120)**: Li et al. introduce Agent Forest, which aggregates repeated model or workflow outputs through answer voting and similarity-based code selection. Evaluation varies ensemble size across arithmetic, general reasoning, and code-generation benchmarks. Token use increases with ensemble size (TMLR, 2024; linked revised preprint).
