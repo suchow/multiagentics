@@ -1999,10 +1999,10 @@
 
 ### Social simulation researchers
 
-- **[Joel Z. Leibo](https://www.jzleibo.com/)**: Google DeepMind; creator of Melting Pot and Concordia, and a cultural-evolution framing of multi-agent cooperation.
-- **[Alexander Vezhnevets](https://www.vezhnick.com/)**: Google DeepMind; lead of Concordia and generative agent-based modeling.
+- **[Joel Z. Leibo](https://www.jzleibo.com/)**: Google DeepMind; co-creator of Melting Pot and Concordia, with research on multi-agent cooperation and cultural evolution.
+- **[Alexander Vezhnevets](https://www.vezhnick.com/)**: Google DeepMind; first author of Concordia’s introductory paper, with research on generative agent-based modeling.
 - **[Allan Dafoe](https://www.allandafoe.com/)**: Google DeepMind; founder of the Centre for the Governance of AI and the Cooperative AI Foundation.
-- **[Edgar A. Duéñez-Guzmán](https://scholar.google.com/citations?user=Hl5wdRMAAAAJ&hl=en)**: Game theory and multi-agent reinforcement learning; contributor to Melting Pot and Concordia.
+- **[Edgar A. Duéñez-Guzmán](https://duenez.evolicious.org/)**: Game theory and multi-agent reinforcement learning; contributor to Melting Pot and Concordia.
 
 - **[Michael S. Bernstein](https://hci.stanford.edu/msb/)**: Research on social computing, human collaboration, and generative agent simulations.
 - **[Joon Sung Park](https://www.joonsungpark.com/)**: Research on generative agents with memory, reflection, and planning, including simulations grounded in human self-reports.
@@ -2076,13 +2076,13 @@
 ### Self-play and negotiation researchers
 
 - **[Noam Brown](https://noambrown.com/)**: OpenAI; self-play, search, and strategic reasoning (CICERO).
-- **[Tim Baarslag](https://homepages.cwi.nl/~baarslag/)**: CWI and Utrecht University; automated negotiation and the ANAC competition.
+- **[Tim Baarslag](https://homepages.cwi.nl/~baarslag/)**: CWI, Eindhoven University of Technology, and Utrecht University; automated negotiation, cooperative AI, and the ANAC competition.
 
 ### Agent safety and social intelligence researchers
 
 - **[Maarten Sap](https://maartensap.com/)**: Carnegie Mellon University / Allen Institute for AI; social intelligence in language agents (SOTOPIA).
 - **[Mert Cemri](https://people.eecs.berkeley.edu/~mert_cemri/)**: UC Berkeley; multi-agent failure taxonomy (MAST).
-- **[Sara Fish](https://sara-fish.github.io/)**: Harvard University; algorithmic collusion among LLM agents.
+- **[Sara Fish](https://sarafish.com/)**: Harvard University; algorithmic collusion among LLM agents.
 - **[Emilio Calvano](https://emiliocalvano.wixsite.com/emiliocalvano)**: LUISS / Toulouse School of Economics; algorithmic pricing and collusion.
 
 ### Computational social science researchers
