@@ -2218,6 +2218,7 @@
 - **[Autonomous Agents and Multi-Agent Systems](https://link.springer.com/journal/10458)**: IFAAMAS’s official journal publishes foundational, theoretical, and applied research on autonomous agents and multi-agent systems.
 - **[Swarm Intelligence](https://link.springer.com/journal/11721)**: A journal on decentralized coordination, self-organization, and collective behavior, including biological collectives, swarm robotics, ant colony optimization, and particle swarm optimization.
 - **[Collective Intelligence (journal)](https://journals.sagepub.com/home/col)**: An open-access journal co-published by Sage and ACM, in collaboration with Nesta, on collective intelligence and performance across disciplines and scales.
+- **[Journal of Artificial Societies and Social Simulation (JASSS)](https://www.jasss.org/JASSS.html)**: An interdisciplinary journal on understanding social processes through computer simulation, including agent-based models.
 - **[Journal of Artificial Intelligence Research (JAIR)](https://www.jair.org/)**: An open-access AI journal covering agents and multi-agent systems, planning, reasoning, learning, and uncertainty.
 - **[Artificial Intelligence](https://aij.ijcai.org/)**: A general AI journal publishing research on multi-agent learning, agent modelling, reasoning, planning, and strategic interaction.
 - **[Journal of Machine Learning Research (JMLR)](https://jmlr.org/)**: An open-access journal for machine-learning theory and methods, including multi-agent learning.
@@ -2277,6 +2278,8 @@
 ### Communities and summer schools
 
 - **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
+- **[European Social Simulation Association (ESSA)](https://essa.eu.org/)**: A research community supporting social simulation through conferences, summer schools, and special interest groups, including a group on language models in agent-based modelling.
+- **[CoMSES Net](https://www.comses.net/)**: A community for computational modelling in the social and ecological sciences, with a library of model code, training resources, and optional code and documentation review.
 - **[ACM SIGecom](https://www.sigecom.org/)**: The ACM community for economics and computation, including mechanism design, auctions, and strategic interaction. Activities include the Economics and Computation conference, seminars, and SIGecom Exchanges.
 - **[ACM SIGAI](https://sigai.acm.org/)**: ACM’s Special Interest Group on Artificial Intelligence supports conferences, student programs, and AI Matters. Its activities include the Autonomous Agents Research Award.
 - **[IEEE RAS Technical Committee on Multi-Robot Systems](https://www.ieee-ras.org/multi-robot-systems/)**: A research community spanning multi-robot control, coordination, cooperation, estimation, perception, and interaction.
