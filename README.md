@@ -84,6 +84,8 @@
 
 - **[Signals: Evolution, Learning, and Information](https://academic.oup.com/book/3092)**: Brian Skyrms studies communication through signaling games, information theory, evolutionary dynamics, and learning. Topics include signal invention, compositionality, and networks of senders and receivers (Oxford University Press, 2010; publisher description and contents).
 
+- **[A Course in Game Theory](https://www.economics.utoronto.ca/osborne/cgt/)**: Martin J. Osborne and Ariel Rubinstein introduce strategic games, extensive games with perfect and imperfect information, and coalitional games (MIT Press, 1994; publisher description and author contents).
+
 - **[Algorithmic Game Theory](https://www.cs.cornell.edu/~eva/algorithmic-game-theory.pdf)**: Edited by Noam Nisan, Tim Roughgarden, Éva Tardos, and Vijay V. Vazirani, this collection covers equilibrium computation, algorithmic mechanism design, auctions, and equilibrium inefficiency, including applications to networks and information markets (Cambridge University Press, 2007).
 
 - **[Topics in Multiagent Learning](https://www.mit.edu/~6.7980/)**: Constantinos Daskalakis and Gabriele Farina’s MIT course provides public lecture notes on equilibria, regret minimization, learning in games, extensive-form games, and equilibrium complexity (Fall 2026).
