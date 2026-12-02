@@ -2216,6 +2216,7 @@
 - **[COLM](https://colm.cc/)**: The Conference on Language Modeling includes language-model interaction, multi-agent learning, reasoning, planning, tool use, and evaluation.
 - **[ICAPS](https://www.icaps-conference.org/)**: The International Conference on Automated Planning and Scheduling includes research on distributed and multi-agent planning, scheduling, and plan execution.
 - **[KR](https://kr.org/)**: The International Conference on Principles of Knowledge Representation and Reasoning includes research on reasoning in multi-agent systems, knowledge, beliefs, actions, and change.
+- **[COMMA](https://comma.csc.liv.ac.uk/)**: The biennial International Conference on Computational Models of Argument covers computational argumentation, including agent dialogue, negotiation, coordination, and coalition formation.
 - **[EUMAS](https://euramas.github.io/eumas2026/)**: The European Conference on Multi-Agent Systems provides a forum for theoretical and applied research on autonomous agents and multi-agent systems.
 - **[PRIMA](https://link.springer.com/conference/prima)**: The International Conference on Principles and Practice of Multi-Agent Systems publishes research on multi-agent foundations, methods, and applications.
 - **[COORDINATION](https://www.discotec.org/2026/coordination.html)**: The International Conference on Coordination Models and Languages studies models, languages, architectures, and tools for distributed coordination, including agent systems, swarms, and collective intelligence.
@@ -2278,6 +2279,7 @@
 
 ### Historical conference series
 
+- **[Computational Logic in Multi-Agent Systems (CLIMA)](https://link.springer.com/conference/clima)**: A historical workshop series on logic-based agent representation, programming, reasoning, and verification. The linked proceedings archive includes editions from 2004 through 2014.
 - **[Agreement Technologies (AT)](https://www.agreement-technologies.eu/home)**: A conference series on designing, implementing, and verifying open distributed systems through agreement among computational agents. The official archive lists seven editions from 2012 through 2020.
 - **[Multiagent System Technologies (MATES)](https://link.springer.com/conference/mates)**: A German conference series on agent and multi-agent theory and applications, held from 2003 through 2017. The series has ended; the link provides its proceedings archive.
 
