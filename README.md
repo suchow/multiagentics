@@ -36,6 +36,7 @@
   - [Self-play and negotiation researchers](#self-play-and-negotiation-researchers)
   - [Agent safety and social intelligence researchers](#agent-safety-and-social-intelligence-researchers)
   - [Computational social science researchers](#computational-social-science-researchers)
+  - [Human–AI collaboration and crowdsourcing researchers](#humanai-collaboration-and-crowdsourcing-researchers)
   - [Cooperative agents and robustness researchers](#cooperative-agents-and-robustness-researchers)
   - [Research labs and groups](#research-labs-and-groups)
 - [Funders, programs & RFPs](#funders-programs--rfps)
@@ -2111,6 +2112,11 @@
 
 - **[Iyad Rahwan](https://www.rahwan.me/)**: Max Planck Institute for Human Development; machine behavior and cooperative AI.
 - **[Andrea Baronchelli](https://www.andreabaronchelli.com/)**: City St George's, University of London; emergence of social conventions in human and LLM populations.
+
+### Human–AI collaboration and crowdsourcing researchers
+
+- **[Aniket Kittur](https://www.hcii.cmu.edu/people/aniket-kittur)**: Carnegie Mellon University; research on AI-augmented cognition, group sensemaking, and collective intelligence.
+- **[Jeffrey P. Bigham](https://www.cs.cmu.edu/~jbigham/bio.html)**: Carnegie Mellon University; research on interactive systems combining machine learning and real-time crowdsourcing, including accessibility, dialogue systems, and support for crowd workers.
 
 ### Cooperative agents and robustness researchers
 
