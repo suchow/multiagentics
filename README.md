@@ -2282,6 +2282,7 @@
 
 - **[RoboCup and RoboCup Symposium](https://robocup.org/symposium)**: An international robotics and AI competition community with an annual scientific symposium. Soccer, rescue, home, and industrial leagues study robot teamwork, coordination, perception, and control.
 - **[ANAC (Automated Negotiating Agents Competition)](https://ii.tudelft.nl/nego/node/7)**: An international competition, held in conjunction with AAMAS or IJCAI since 2010, in which researchers develop and benchmark automated negotiation agents.
+- **[Multi-Agent Programming Contest (MAPC)](https://multiagentcontest.org/)**: A competition series using coordinated-action scenarios to compare multi-agent programming languages, platforms, and tools. The official archive documents editions from 2005 through 2022.
 - **[Melting Pot Contest (2023)](https://www.cooperativeai.com/contests/melting-pot-2023)**: A NeurIPS competition, run with Google DeepMind and MIT, evaluating multi-agent reinforcement learning agents on mixed-motive cooperation problems.
 - **[Concordia Contest (2024)](https://www.cooperativeai.com/contests/concordia-2024)**: A NeurIPS competition challenging participants to build language-model agents that exhibit cooperative intelligence in text-based mixed-motive scenarios.
 
