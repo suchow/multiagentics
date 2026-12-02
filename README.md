@@ -365,6 +365,7 @@
 - **[Algorithmic Collusion by Large Language Models](https://arxiv.org/abs/2404.00806)**: Sara Fish, Yannai A. Gonczarowski, and Ran I. Shorrer study LLM pricing agents in oligopoly and auction experiments. They report supracompetitive prices, with outcomes sensitive to prompt wording (EC, 2026; 2024 preprint revised 2026).
 - **[AgentDojo](https://github.com/ethz-spylab/agentdojo)**: A dynamic benchmark environment for evaluating prompt-injection attacks and defenses against tool-using LLM agents.
 - **[MAST repository](https://github.com/multi-agent-systems-failure-taxonomy/MAST)**: The code and annotated trace dataset accompanying the "Why Do Multi-Agent LLM Systems Fail?" paper.
+- **[STV2 — StraTegic Verifier](https://github.com/blackbat13/stv_v2)**: A research prototype for checking strategic abilities and synthesizing strategies in formal multi-agent models. It supports alternating-time temporal logic specifications, fixpoint approximation, and partial-order model reductions. Approximate checks can remain inconclusive.
 - **[OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)**: A ranked list of the most critical security risks for autonomous, tool-using AI agents, produced by the OWASP GenAI Security Project.
 - **[OWASP Agentic AI: Threats and Mitigations](https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/)**: The OWASP GenAI Security Project's threat-model reference cataloguing security risks and mitigations for agentic AI systems.
 
