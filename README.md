@@ -1096,6 +1096,8 @@
 
 - **[RODE: Learning Roles to Decompose Multi-Agent Tasks](https://www.cs.ox.ac.uk/publications/publication14514-abstract.html)**: Wang et al. cluster actions by their effects to construct restricted role action spaces. A hierarchical selector assigns roles, and role policies choose primitive actions. Evaluation concerns StarCraft II micromanagement and specified transfer settings (ICLR, 2021).
 
+- **[ALMA: Hierarchical Learning for Composite Multi-Agent Tasks](https://proceedings.neurips.cc/paper_files/paper/2022/hash/2f27964513a28d034530bfdd117ea31d-Abstract-Conference.html)**: Shariq Iqbal, Robby Costales, and Fei Sha jointly learn centralized subtask allocation and decentralized action policies for cooperative tasks. Evaluation uses simulated firefighting and modified StarCraft II scenarios. The decomposition assumes sufficiently independent subtask dynamics and rewards (NeurIPS, 2022).
+
 - **[Graph Convolutional Reinforcement Learning](https://arxiv.org/abs/1810.09202)**: Jiang et al. introduce DGN, using attention-based graph convolutions to aggregate neighboring agents’ features as interaction graphs change. Temporal relation regularization encourages consistency across time. Evaluation uses cooperative simulations (ICLR, 2020).
 
 - **[Shared Experience Actor-Critic for Multi-Agent Reinforcement Learning](https://proceedings.neurips.cc/paper/2020/hash/7967cc8e3ab559e68cc944c44b1cf3e8-Abstract.html)**: Christianos, Schäfer, and Albrecht introduce SEAC, which combines gradients from agents’ shared experience within an actor–critic framework. Evaluation focuses on sparse-reward multi-agent tasks (NeurIPS, 2020).
