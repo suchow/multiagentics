@@ -194,6 +194,8 @@
 - **[LangChain](https://github.com/langchain-ai/langchain)**: A Python framework for building LLM applications and agents by chaining together models, tools, and integrations.
 - **[LlamaIndex](https://github.com/run-llama/llama_index)**: A data framework for LLM applications that includes agent and multi-agent workflow capabilities over user data.
 - **[OpenAI Swarm](https://github.com/openai/swarm)**: An educational, lightweight multi-agent orchestration framework from OpenAI, superseded by the OpenAI Agents SDK.
+- **[Jason](https://jason-lang.github.io/)**: An open-source interpreter for an extended AgentSpeak language, with BDI agent programming, speech-act communication, plan-failure handling, and customizable agent reasoning.
+- **[JaCaMo](https://jacamo-lang.github.io/)**: A multi-agent programming platform integrating Jason agents, CArtAgO environments, and MOISE organizational specifications.
 
 ## Communication protocols & standards
 
