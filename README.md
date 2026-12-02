@@ -1667,6 +1667,8 @@
 
 - **[Architecture Matters for Multi-Agent Security](https://proceedings.mlr.press/v306/hagag26a.html)**: Hagag et al. compare roles, interaction topology, and memory visibility in web-agent systems. Their evaluation separates planning refusal, execution interception, and completed attacks (ICML, 2026).
 
+- **[Execution-Bound Authorization for Delegated AI Agents](https://arxiv.org/abs/2612.00103)**: Ali Akarma, Gohar Ali, Toqeer Ali Syed, Salman Jan, and Mansur Arief bind tool calls to single-use permits and attenuating delegation chains through a trusted gateway. Security claims depend on explicit trust assumptions. AgentDojo evaluation contrasts automatic approval with a ground-truth oracle confirmer (2026 preprint).
+
 - **[The Sybil Attack](https://www.microsoft.com/en-us/research/wp-content/uploads/2002/01/IPTPS2002.pdf)**: John R. Douceur analyzes how one faulty entity can present multiple identities and undermine distributed redundancy. His model establishes limits on validating distinct participants without a trusted identification authority, subject to explicit resource and coordination assumptions (IPTPS, 2002; adjacent distributed-trust foundation).
 
 - **[Alternating-Time Temporal Logic](https://www.cis.upenn.edu/~alur/Jacm02.pdf)**: Rajeev Alur, Thomas A. Henzinger, and Orna Kupferman introduce logics for specifying strategic abilities in open systems. Selective path quantifiers describe outcomes that coalitions can enforce within concurrent game structures (Journal of the ACM, 2002; expanded journal version of a 1997 conference paper).
