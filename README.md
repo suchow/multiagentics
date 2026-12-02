@@ -287,7 +287,7 @@
 - **[OpenTelemetry GenAI semantic conventions](https://github.com/open-telemetry/semantic-conventions-genai)**: Semantic conventions under OpenTelemetry defining attributes, spans, metrics, and events for generative AI and agent telemetry.
 - **[LangSmith](https://www.langchain.com/langsmith)**: Framework-agnostic SaaS platform from LangChain for tracing, evaluating, and monitoring LLM and agent applications.
 - **[Langfuse](https://github.com/langfuse/langfuse)**: Open-source (self-hostable) LLM engineering platform offering tracing, evaluation, prompt management, and datasets, with OpenTelemetry integration.
-- **[AgentOps](https://github.com/AgentOps-AI/agentops)**: Open-source Python SDK for monitoring AI agents, with session replay, LLM cost tracking, and integrations for CrewAI, AutoGen, LangChain, and the OpenAI Agents SDK.
+- **[AgentOps](https://github.com/AgentOps-AI/agentops)**: Open-source Python SDK for monitoring AI agents, with session replay, LLM cost tracking, and integrations for CrewAI, AG2 (formerly AutoGen), LangChain, and the OpenAI Agents SDK.
 - **[Arize Phoenix](https://github.com/Arize-ai/phoenix)**: AI observability and evaluation tool under Elastic License 2.0, with native OpenTelemetry support for tracing LLM and agent applications.
 - **[Inspect log viewer](https://github.com/UKGovernmentBEIS/inspect_ai)**: The UK AI Security Institute's evaluation framework, including a web-based log viewer for inspecting agent and evaluation transcripts.
 - **[OpenInference](https://github.com/Arize-ai/openinference)**: Specification and instrumentation libraries from Arize that complement OpenTelemetry to standardize tracing of AI applications.
@@ -295,7 +295,7 @@
 - **[Transluce Docent](https://docent.transluce.org)**: Tool from Transluce for searching, clustering, and analyzing long agent transcripts to surface behaviors and failures.
 - **[OpenLLMetry (Traceloop)](https://github.com/traceloop/openllmetry)**: Open-source set of OpenTelemetry-based extensions, maintained by Traceloop, for instrumenting GenAI and LLM applications.
 - **[Pydantic Logfire](https://github.com/pydantic/logfire)**: Observability platform built on OpenTelemetry by the Pydantic team, with features for tracing LLM calls and agent behavior.
-- **[Helicone](https://github.com/Helicone/helicone)**: Open-source LLM observability platform for monitoring, evaluating, and experimenting on traces and sessions.
+- **[Helicone](https://github.com/Helicone/helicone)**: Open-source AI gateway and LLM observability platform with trace and session inspection, cost tracking, and latency monitoring.
 - **[Langtrace](https://github.com/Scale3-Labs/langtrace)**: Open-source, OpenTelemetry-based observability tool providing tracing, evaluations, and metrics for LLMs, frameworks, and vector databases.
 
 ## Cooperative AI, coordination & game theory
