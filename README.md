@@ -2182,6 +2182,8 @@
 - **[WINE](https://wine2026conf.github.io/)**: The Conference on Web and Internet Economics covers computational game theory, learning in games and markets, mechanism design, coalitions, coordination, and collective action.
 - **[TARK](https://www.cs.cas.cz/tark2027/)**: The Conference on Theoretical Aspects of Rationality and Knowledge covers epistemic logic, bounded rationality, knowledge and action, formal analysis of games, and belief revision.
 - **[ACM Collective Intelligence](https://ci.acm.org/)**: An interdisciplinary conference series on collective behavior and performance, including crowds, swarms, belief formation, human teamwork, and human–AI collaboration.
+- **[HCOMP](https://hcomp.acm.org/)**: The ACM Conference on Human-AI Complementarity and Alignment studies human–AI collaboration, delegation, and hybrid workflows. It builds on the earlier AAAI series on human computation and crowdsourcing.
+- **[CSCW](https://cscw.acm.org/2026/)**: The ACM Conference on Computer-Supported Cooperative Work and Social Computing studies technology supporting human groups, organizations, communities, and networks. It is an adjacent venue for crowdsourcing, collective intelligence, and human coordination.
 - **[GameSec](https://www.gamesec-conf.org/)**: The Conference on Game Theory and AI for Security studies strategic decision-making, adversarial reasoning, mechanism design, and learning for security and privacy.
 
 - **[PAAMS](https://paams.net/)**: The International Conference on Practical Applications of Agents and Multi-Agent Systems presents research on applying, validating, and deploying agent-based models, methods, and technologies.
