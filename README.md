@@ -808,6 +808,8 @@
 
 - **[Neural Replicator Dynamics: Multiagent Learning via Hedging Policy Gradients](https://www.ifaamas.org/Proceedings/aamas2020/pdfs/p492.pdf)**: Hennes et al. derive NeuRD, a policy-gradient update connected to replicator dynamics and Hedge. They evaluate adaptation in Kuhn poker, Leduc poker, and Goofspiel; the sequential tabular convergence result is separate from neural-function-approximation experiments (AAMAS, 2020).
 
+- **[Independent Policy Gradient Methods for Competitive Reinforcement Learning](https://papers.nips.cc/paper_files/paper/2020/hash/3b2acfe2e38102074656ed938abf4ac3-Abstract.html)**: Daskalakis, Foster, and Golowich analyze independent tabular policy gradients in finite, fully observed, two-player zero-sum stochastic games. With positive stopping probabilities, bounded state-distribution mismatch, explicit exploration, and two-timescale updates, they bound the slower player’s expected exploitability averaged over iterates (NeurIPS, 2020).
+
 - **[The Mechanics of n-Player Differentiable Games](https://proceedings.mlr.press/v80/balduzzi18a.html)**: Balduzzi et al. decompose differentiable-game dynamics into potential and Hamiltonian components and derive Symplectic Gradient Adjustment for seeking stable fixed points (ICML, 2018).
 
 - **[Stable Opponent Shaping in Differentiable Games](https://arxiv.org/abs/1811.08469v2)**: Letcher et al. introduce SOS, which interpolates between LOLA opponent shaping and LookAhead updates. The analysis concerns local convergence and strict-saddle avoidance under differentiability assumptions (ICLR, 2019).
