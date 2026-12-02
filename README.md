@@ -2166,6 +2166,8 @@
 
 - **[AAMAS (via IFAAMAS)](https://www.ifaamas.org/)**: The International Foundation for Autonomous Agents and Multiagent Systems sponsors the annual AAMAS conference for agents and multi-agent systems research. The [2026 edition](https://cyprusconferences.org/aamas2026/) was held in Paphos, Cyprus.
 - **[Autonomous Agents and Multi-Agent Systems](https://link.springer.com/journal/10458)**: IFAAMAS’s official journal publishes foundational, theoretical, and applied research on autonomous agents and multi-agent systems.
+- **[Swarm Intelligence](https://link.springer.com/journal/11721)**: A journal on decentralized coordination, self-organization, and collective behavior, including biological collectives, swarm robotics, ant colony optimization, and particle swarm optimization.
+- **[Collective Intelligence (journal)](https://journals.sagepub.com/home/col)**: An open-access journal co-published by Sage and ACM, in collaboration with Nesta, on collective intelligence and performance across disciplines and scales.
 - **[Journal of Artificial Intelligence Research (JAIR)](https://www.jair.org/)**: An open-access AI journal covering agents and multi-agent systems, planning, reasoning, learning, and uncertainty.
 - **[Artificial Intelligence](https://aij.ijcai.org/)**: A general AI journal publishing research on multi-agent learning, agent modelling, reasoning, planning, and strategic interaction.
 - **[Journal of Machine Learning Research (JMLR)](https://jmlr.org/)**: An open-access journal for machine-learning theory and methods, including multi-agent learning.
