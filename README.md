@@ -2321,6 +2321,8 @@
 - **[Swarm Intelligence](https://link.springer.com/journal/11721)**: A journal on decentralized coordination, self-organization, and collective behavior, including biological collectives, swarm robotics, ant colony optimization, and particle swarm optimization.
 
 - **[Autonomous Robots](https://link.springer.com/journal/10514)**: A journal on computational methods for autonomous robotic systems, including multi-robot systems, learning and adaptation, planning, and sensing.
+
+- **[IEEE Transactions on Robotics (T-RO)](https://www.ieee-ras.org/publications/t-ro/)**: A robotics journal covering theory, design, algorithms, and experiments, including networked robots, cooperative manipulation, and multiple mobile robot systems.
 - **[Collective Intelligence (journal)](https://journals.sagepub.com/home/col)**: An open-access journal co-published by Sage and ACM, in collaboration with Nesta, on collective intelligence and performance across disciplines and scales.
 - **[Journal of Artificial Societies and Social Simulation (JASSS)](https://www.jasss.org/JASSS.html)**: An interdisciplinary journal on understanding social processes through computer simulation, including agent-based models.
 - **[Journal of Artificial Intelligence Research (JAIR)](https://www.jair.org/)**: An open-access AI journal covering agents and multi-agent systems, planning, reasoning, learning, and uncertainty.
