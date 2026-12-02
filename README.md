@@ -196,6 +196,7 @@
 - **[OpenAI Swarm](https://github.com/openai/swarm)**: An educational, lightweight multi-agent orchestration framework from OpenAI, superseded by the OpenAI Agents SDK.
 - **[Jason](https://jason-lang.github.io/)**: An open-source interpreter for an extended AgentSpeak language, with BDI agent programming, speech-act communication, plan-failure handling, and customizable agent reasoning.
 - **[JaCaMo](https://jacamo-lang.github.io/)**: A multi-agent programming platform integrating Jason agents, CArtAgO environments, and MOISE organizational specifications.
+- **[SPADE](https://spadeagents.eu/)**: An open-source Python multi-agent platform with XMPP messaging, asynchronous agent behaviours, presence notification, and support for FIPA message metadata.
 
 ## Communication protocols & standards
 
