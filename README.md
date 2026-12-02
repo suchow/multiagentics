@@ -2301,6 +2301,8 @@
 - **[IEEE MRS](https://www.sutd.edu.sg/mrs2025/)**: The IEEE International Symposium on Multi-Robot and Multi-Agent Systems covers coordination, planning, distributed algorithms, perception, and interaction in robot teams. The link describes the 2025 edition.
 - **[DARS](https://kuralab.github.io/dars2026/)**: The International Symposium on Distributed Autonomous Robotic Systems covers multi-robot coordination, swarm robotics, distributed perception, and collective embodied intelligence. The series has run biennially since 1992.
 - **[ANTS](https://ants2026.org/)**: The International Conference on Swarm Intelligence covers natural and artificial self-organizing systems, swarm optimization, swarm robotics, and distributed learning, coordination, and control in many-agent systems.
+- **[ALIFE](https://alife.org/conferences/)**: The Conference on Artificial Life covers self-organization, swarms, stigmergy, evolutionary robotics, and the emergence of cooperation, communication, and social organization.
+- **[EVOLANG](https://evolang.org/)**: The International Conference on the Evolution of Language is an adjacent interdisciplinary venue for language origins and evolution, including mathematical, agent-based, and neural-network models of communication.
 - **[AIIDE](https://aaai.org/conference/aiide-2/)**: AAAI’s conference on Artificial Intelligence and Interactive Digital Entertainment is an adjacent venue for game AI, planning, agent behavior, and interactive simulation.
 
 - **[Distributed Artificial Intelligence (DAI)](https://adai.ai/index.html)**: A conference series on distributed AI, including multi-agent systems, distributed learning, and computational game theory.
