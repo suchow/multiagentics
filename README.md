@@ -1436,7 +1436,9 @@
 
 - **[MAgIC: Investigation of Large Language Model Powered Multi-Agent in Cognition, Adaptability, Rationality and Collaboration](https://aclanthology.org/2024.emnlp-main.416/)**: Xu et al. introduce MAgIC, a competition-based benchmark using two social-deduction games and three game-theory scenarios. They compare language-model agents and evaluate a probabilistic graphical-model prompting method within these games (EMNLP, 2024).
 
-- **[Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems](https://proceedings.mlr.press/v267/zhang25cq.html)**: Zhang et al. introduce the Who&When dataset and evaluate methods for identifying the agents and steps responsible for failures (ICML, 2025; [preprint](https://arxiv.org/abs/2505.00212)).
+- **[Probing Dec-POMDP Reasoning in Cooperative MARL](https://arxiv.org/abs/2602.20804)**: Kale-ab Abebe Tessera, Leonard Hinckeldey, Riccardo Zamboni, David Abel, and Amos Storkey audit 37 cooperative scenarios with reactive and recurrent IPPO/MAPPO baselines and information-theoretic coordination probes. Findings characterize learned policies under the tested algorithms. The probes measure statistical dependence and do not establish causal influence (AAMAS, 2026).
+
+- **[Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems](https://proceedings.mlr.press/v267/zhang25cq.html)**: Zhang et al. introduce Who&When, with human annotations of failure logs from 127 LLM multi-agent systems. They evaluate methods for identifying the annotated agent and decisive error step (ICML, 2025; [preprint](https://arxiv.org/abs/2505.00212)).
 
 - **[Patterns and problems in emerging multiagent systems](https://www.anthropic.com/research/multiagent-systems)**: Anthropic’s Frontier Red Team studies coordination, conformity, unreliable peer reports, and incompatible goals in controlled multiagent experiments. Software-search and game-development cases examine shared forums, repositories, organizational prompts, and model differences (Anthropic research report, August 2026).
 
