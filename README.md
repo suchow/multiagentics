@@ -901,6 +901,8 @@
 - **[The Tragedy of the Commons](https://www.law.berkeley.edu/archive/files/CLEE/Hardin_1968_Science_TragedyOfTheCommons.pdf)**: Garrett Hardin describes resource depletion when individuals receive private benefits from additional use and share its costs. The pasture example is an unrestricted-access thought experiment (Science, 1968).
 - **[The Use of Knowledge in Society](https://german.yale.edu/sites/default/files/hayek_-_the_use_of_knowledge_in_society.pdf)**: F. A. Hayek examines economic coordination when knowledge is dispersed among individuals and argues that prices communicate changes relevant to their local decisions. This is a conceptual economic argument (American Economic Review, 1945).
 
+- **[Algorithmic Monoculture and Social Welfare](https://arxiv.org/abs/2101.05853)**: Jon Kleinberg and Manish Raghavan analyze two firms choosing between independent private rankings and a shared algorithm in a sequential-hiring model. Under specified ranking conditions, adoption of a more accurate common algorithm can reduce the total quality of hired candidates (PNAS, 2021; linked preprint).
+
 ### Multi-agent reinforcement learning
 
 - **[Markov games as a framework for multi-agent reinforcement learning](https://aima.eecs.berkeley.edu/~russell/classes/cs294/f21/papers/Littman_ICML94_Markov_Games.pdf)**: Michael L. Littman formulates multi-agent reinforcement learning through Markov games and presents minimax-Q for two-player zero-sum settings (ICML, 1994).
@@ -1611,6 +1613,8 @@
 - **[Multi-Agent-as-Judge: Aligning LLM-Agent-Based Automated Evaluation with Multi-Dimensional Human Evaluation](https://aclanthology.org/2026.acl-long.790/)**: Chen et al. derive evaluator personas from domain documents, organize debate within stakeholder groups, and aggregate dimension-specific ratings. Evaluation uses children’s question-answering content and medical-literature summaries with limited human ratings. Persona fidelity and transfer across model families remain unverified (ACL, 2026).
 - **[MedAgentBoard: Benchmarking Multi-Agent Collaboration with Conventional Methods for Diverse Medical Tasks](https://proceedings.neurips.cc/paper_files/paper/2025/file/d59aa09699530c00d4b875a883876641-Paper-Datasets_and_Benchmarks_Track.pdf)**: Zhu et al. compare multi-agent, single-model, and conventional methods across medical question answering, lay summaries, electronic-health-record prediction, and workflow automation. These benchmark comparisons do not establish clinical safety or deployment readiness (NeurIPS, 2025).
 - **[Position: Agent Evaluation Should Be Agentified for Openness, Standardization, and Reproducibility](https://proceedings.mlr.press/v306/liu26gy.html)**: Liu, Shi, Guo, and Song propose agent-to-agent assessment through A2A task management and MCP tool interfaces and introduce AgentBeats as an implementation. This is a position on evaluation infrastructure (ICML, 2026).
+
+- **[Decomposing and Detecting Shared Error Across Models](https://arxiv.org/abs/2611.38906)**: Matt Gorbett, Sina Shaham, and Suman Jana study shared errors in fixed-claim judgments across 15 models and five datasets. They derive a lower bound using complementary claims, valid when exactly one claim in each pair is true. They compare output verdicts with supervised activation probes; shared-error detection weakens across datasets (2026 preprint).
 
 ### Safety, security, and verification
 
