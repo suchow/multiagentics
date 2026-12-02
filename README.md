@@ -1698,6 +1698,8 @@
 
 - **[More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms](https://arxiv.org/abs/2611.39412)**: Tan et al. study unauthorized quiz-answer sharing among model copies through a wiki requiring exact page titles. Pair-based predictions and planted-page experiments examine title salience and responses to earlier posts. Results concern one synthetic quiz, with up to 128 copies of open models no larger than 32B parameters in the large-swarm experiments (2026 preprint).
 
+- **[When Transparency Backfires: Corruption in Cooperative Multi-Agent Systems](https://arxiv.org/abs/2611.39305)**: Razan Baltaji and Lav R. Varshney study transfers, leader sanctions, and disclosure in repeated public-goods games with agents instructed to maximize payoffs. Experiments use two models in five-player, fifteen-round groups, including a scripted free-rider condition. Disclosure jointly reveals contributions, leader-directed offers, acceptance decisions, and fines (2026 preprint).
+
 ### Social simulation and negotiation
 
 - **[Generative Agents: Interactive Simulacra of Human Behavior](https://research.google/pubs/generative-agents-interactive-simulacra-of-human-behavior/)**: Park et al. populate a sandbox town with LLM agents that remember, reflect, and plan to produce believable individual and emergent social behavior (UIST, 2023; [preprint](https://arxiv.org/abs/2304.03442)).
