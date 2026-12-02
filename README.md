@@ -217,6 +217,8 @@
 
 - **[PettingZoo](https://github.com/Farama-Foundation/PettingZoo)**: A Python API standard and environment suite for multi-agent reinforcement learning, maintained by the Farama Foundation.
 
+- **[MPE2](https://mpe2.farama.org/)**: Farama’s maintained successor to PettingZoo MPE provides communication-oriented particle environments for cooperative and adversarial multi-agent reinforcement learning. It supports PettingZoo’s Agent Environment Cycle and Parallel APIs.
+
 - **[OpenSpiel](https://github.com/google-deepmind/open_spiel)**: A DeepMind collection of environments and algorithms for research in games and multi-agent reinforcement learning.
 
 - **[Overcooked-AI](https://github.com/HumanCompatibleAI/overcooked_ai)**: A cooperative cooking environment from Carroll et al. for studying coordination with human partners and unfamiliar policies (NeurIPS, 2019).
