@@ -84,6 +84,8 @@
 
 - **[The Price of Anarchy in Auctions](https://theory.stanford.edu/~tim/papers/jair.pdf)**: Tim Roughgarden, Vasilis Syrgkanis, and Éva Tardos survey smoothness arguments for auction welfare, extensions to incomplete information and no-regret learning, and composition across simultaneous auctions. Guarantees depend on the auction and valuation model; the survey also examines limitations under general bidder preferences (Journal of Artificial Intelligence Research, 2017).
 
+- **[Distributed Control of Robotic Networks: A Mathematical Approach to Motion Coordination Algorithms](https://fbullo.github.io/dcrn/download.html)**: Francesco Bullo, Jorge Cortés, and Sonia Martínez develop distributed algorithms for consensus, rendezvous, connectivity maintenance, deployment, and boundary estimation. Their robotic-network models specify communication, sensing, control, and processing capabilities (Princeton University Press, 2009; free author text).
+
 - **[A Concise Introduction to Decentralized POMDPs](https://www.fransoliehoek.net/pub-html/htmlfiles/b2hd-OliehoekAmato16book.html)**: Frans A. Oliehoek and Christopher Amato introduce cooperative planning with decentralized observations and survey exact and approximate solution methods (Springer, 2016).
 
 - **[A Survey of Research in Distributed, Continual Planning](https://www.sri.com/publication/artificial-intelligence-pubs/a-survey-of-research-in-distributed-continual-planning/)**: Marie E. desJardins, Edmund H. Durfee, Charles L. Ortiz, Jr., and Michael J. Wolverton review distributed planning with interleaved execution, uncertainty, and replanning. The survey includes collaboration among computational agents and human planners in dynamic environments (AI Magazine, 1999).
