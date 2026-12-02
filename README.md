@@ -2350,6 +2350,8 @@
 - **[EUMAS](https://euramas.github.io/eumas2026/)**: The European Conference on Multi-Agent Systems provides a forum for theoretical and applied research on autonomous agents and multi-agent systems.
 - **[PRIMA](https://link.springer.com/conference/prima)**: The International Conference on Principles and Practice of Multi-Agent Systems publishes research on multi-agent foundations, methods, and applications.
 - **[COORDINATION](https://www.discotec.org/2026/coordination.html)**: The International Conference on Coordination Models and Languages studies models, languages, architectures, and tools for distributed coordination, including agent systems, swarms, and collective intelligence.
+
+- **[ACSOS](https://acsos.github.io/)**: The IEEE International Conference on Autonomic Computing and Self-Organizing Systems covers self-adaptation, self-organization, and autonomic computing, including distributed systems and emergent collective behavior. It formed in 2020 through the merger of ICAC and SASO.
 - **[CoRL](https://www.corl.org/)**: The Conference on Robot Learning studies machine learning for robotics, including reinforcement learning, planning, control, and human–robot interaction.
 - **[RLC](https://rl-conference.cc/)**: The Reinforcement Learning Conference covers reinforcement-learning theory and methods, including cooperative, competitive, and self-play multi-agent learning.
 - **[ICRA](https://2026.ieee-icra.org/)**: The IEEE International Conference on Robotics and Automation includes research and workshops on multi-agent robotic systems.
