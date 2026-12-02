@@ -2144,6 +2144,10 @@
 - **[AIIDE](https://aaai.org/conference/aiide-2/)**: AAAI’s conference on Artificial Intelligence and Interactive Digital Entertainment is an adjacent venue for game AI, planning, agent behavior, and interactive simulation.
 
 - **[Distributed Artificial Intelligence (DAI)](https://adai.ai/index.html)**: A conference series on distributed AI, including multi-agent systems, distributed learning, and computational game theory.
+- **[ACM EC](https://ec26.sigecom.org/)**: The ACM Conference on Economics and Computation covers mechanism design, auctions, equilibrium computation, fair division, market design, and social choice.
+- **[WINE](https://wine2026conf.github.io/)**: The Conference on Web and Internet Economics covers computational game theory, learning in games and markets, mechanism design, coalitions, coordination, and collective action.
+- **[TARK](https://www.cs.cas.cz/tark2027/)**: The Conference on Theoretical Aspects of Rationality and Knowledge covers epistemic logic, bounded rationality, knowledge and action, formal analysis of games, and belief revision.
+- **[ACM Collective Intelligence](https://ci.acm.org/)**: An interdisciplinary conference series on collective behavior and performance, including crowds, swarms, belief formation, human teamwork, and human–AI collaboration.
 - **[GameSec](https://www.gamesec-conf.org/)**: The Conference on Game Theory and AI for Security studies strategic decision-making, adversarial reasoning, mechanism design, and learning for security and privacy.
 
 - **[PAAMS](https://paams.net/)**: The International Conference on Practical Applications of Agents and Multi-Agent Systems presents research on applying, validating, and deploying agent-based models, methods, and technologies.
