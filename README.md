@@ -2158,6 +2158,8 @@
 - **[Radhika Nagpal’s Self-Organizing Swarms & Robotics Lab](https://ssr.princeton.edu/research)**: A Princeton University group studying decentralized coordination, collective construction, bio-inspired robot collectives, and underwater robot swarms.
 - **[Sabine Hauert’s lab](https://hauertlab.com/research/)**: A University of Bristol group studying swarm engineering, including robot coordination for logistics and environmental monitoring, expressive swarms, and human supervisory control.
 - **[Kumar Robotics](https://kumarrobotics.org/)**: A group within Penn’s GRASP laboratory studying autonomous ground and aerial robots, bio-inspired collective behavior, and robot swarms.
+- **[Robotic Embedded Systems Laboratory (RESL)](https://uscresl.org/)**: A University of Southern California group studying multi-robot systems and networked robots, with an emphasis on planning, optimization, and environmental monitoring.
+- **[Multi-robot Systems (MRS) group](https://mrs.fel.cvut.cz/)**: A Czech Technical University in Prague group studying multi-robot motion planning, communication, coordination, and stabilization, including aerial robot swarms.
 - **[Center for Human-Compatible Artificial Intelligence (CHAI)](https://humancompatible.ai/)**: Research on beneficial AI, including learning when autonomous agents should act or request expert assistance.
 - **[MARBLE](https://edinburgh-rl.github.io/)**: Edinburgh’s Multi-Agent, Reinforcement, Behavior and Learning interest group, formerly the Autonomous Agents Research Group; organizes research talks and reading-group meetings.
 
