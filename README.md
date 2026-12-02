@@ -953,6 +953,8 @@
 
 - **[Counterfactual Multi-Agent Policy Gradients](https://arxiv.org/abs/1705.08926)**: Foerster et al. introduce COMA, which uses a centralized critic and a counterfactual baseline for credit assignment among cooperative agents (2017 preprint; AAAI, 2018).
 
+- **[On Centralized Critics in Multi-Agent Reinforcement Learning](https://www.jair.org/index.php/jair/article/view/14386)**: Lyu et al. analyze critic information in cooperative actor–critic learning with decentralized policies. Their theory assumes accurate value functions and identifies policy-gradient bias and variance trade-offs, including possible bias from state-only critics under partial observability. Benchmark comparisons examine task-dependent effects of critic approximation (JAIR, 2023).
+
 - **[A Unified Game-Theoretic Approach to Multiagent Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/3323fe11e9595c09af38fe67567a9394-Abstract.html)**: Lanctot et al. introduce policy-space response oracles, combining learned responses to policy mixtures with empirical game-theoretic strategy selection (NeurIPS, 2017).
 
 - **[Grandmaster level in StarCraft II using multi-agent reinforcement learning](https://www.nature.com/articles/s41586-019-1724-z)**: Vinyals et al. combine human-replay initialization with league training against evolving strategies and counter-strategies. AlphaStar is evaluated in anonymous online StarCraft II matches across all three races (Nature, 2019).
