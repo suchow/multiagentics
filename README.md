@@ -917,6 +917,8 @@
 
 - **[Cautiously Adaptive Optimistic Hedge in General-Sum Games: Constant Regret and (Doubly) Exponential Improvement](https://arxiv.org/abs/2611.41020)**: Junsoo Ha and Haipeng Luo adapt Optimistic Hedge using regularized regret and prove horizon-independent individual external-regret bounds under self-play. The result assumes finite general-sum games, bounded losses, and complete expected-loss-vector feedback. It concerns time-averaged coarse correlated equilibrium, without a general last-iterate Nash guarantee (2026 preprint).
 
+- **[Multiplicative Pacing Equilibria in Auction Markets](https://arxiv.org/abs/1706.07151)**: Conitzer, Kroer, Sodomka, and Stier-Moses establish second-price pacing equilibrium with hard budgets and fractional allocation among tied bidders. They show equilibrium nonuniqueness and develop a mixed-integer formulation for selecting equilibria (Operations Research, 2022; linked manuscript).
+- **[Pacing Equilibrium in First Price Auction Markets](https://arxiv.org/abs/1811.07166)**: Conitzer et al. establish unique first-price pacing multipliers and a generalized Eisenberg–Gale convex formulation under known valuations and hard budgets. Fractional tie allocation is allowed; allocations need not be unique (Management Science, 2022; linked manuscript).
 - **[Convergence of Pacing Dynamics in Second-Price Auction Markets](https://arxiv.org/abs/2611.39388)**: Salam Afiouni and Christian Kroer identify own-spend dominance conditions for unique pacing equilibrium and convergent best responses in smooth fluid auction markets. Stochastic pacing convergence requires stronger domain-wide conditions and specified sampling and step-size assumptions (2026 preprint).
 
 ### Multi-agent reinforcement learning
