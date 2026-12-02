@@ -2122,6 +2122,7 @@
 - **[Tim Roughgarden](https://www.ias.edu/scholars/tim-roughgarden)**: Institute for Advanced Study; research on algorithmic game theory, auctions, markets, and network games.
 - **[Éva Tardos](https://www.cs.cornell.edu/people/tardos)**: Cornell University; research on algorithmic game theory, network games, auctions, and equilibrium efficiency.
 - **[Noam Nisan](https://iias.huji.ac.il/people/noam-nisan-0)**: Hebrew University of Jerusalem; research on algorithmic game theory, electronic markets, and auctions.
+- **[Christos Papadimitriou](https://www.engineering.columbia.edu/faculty-staff/directory/christos-papadimitriou)**: Columbia University; research on algorithms, computational complexity, and algorithmic game theory.
 - **[Michal Feldman](https://www.mfeldman.sites.tau.ac.il/)**: Tel Aviv University; research on algorithmic game theory, auctions, markets, contracts, and networks under uncertainty.
 - **[Michael Kearns](https://www.cis.upenn.edu/~mkearns/)**: University of Pennsylvania; research on machine learning, algorithmic game theory, microeconomics, and strategic interaction in social networks.
 - **[Ariel Procaccia](https://seas.harvard.edu/person/ariel-procaccia)**: Harvard University; research on computational social choice, algorithmic fairness, resource allocation, and collective decision-making.
