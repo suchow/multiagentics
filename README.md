@@ -2124,6 +2124,8 @@
 - **[Moshe Y. Vardi](https://profiles.rice.edu/faculty/moshe-y-vardi)**: Rice University; research on logic, automated reasoning, knowledge in multi-agent systems, and formal verification.
 - **[Alessio Lomuscio](https://www.doc.ic.ac.uk/~alessio/about.html)**: Imperial College London; research on formal verification of autonomous and multi-agent systems, including swarms and learning-enabled agents. His work addresses temporal, epistemic, and strategic properties.
 - **[Rineke Verbrugge](https://www.rug.nl/staff/l.c.verbrugge/?lang=en)**: University of Groningen; research on logic for multi-agent systems, higher-order social cognition, and formal approaches to teamwork.
+- **[Wiebe van der Hoek](https://www.liverpool.ac.uk/people/wiebe-van-der-hoek/research)**: Research on epistemic and dynamic epistemic logic, belief revision, logical foundations of agent programming, cooperation, and game theory.
+- **[Wojciech Jamroga](https://home.ipipan.waw.pl/w.jamroga/)**: Polish Academy of Sciences and Nicolaus Copernicus University; research on modal logics for multi-agent systems, strategic reasoning under imperfect information, and formal verification.
 - **[Nick Jennings](https://www.lboro.ac.uk/services/vco/smt/vc-prof-jennings/)**: Research on agent-based computing and engineering systems containing humans and software agents in open, dynamic environments.
 - **[Milind Tambe and Teamcore](https://seas.harvard.edu/person/milind-tambe)**: Research on multiagent reasoning, game theory, reinforcement learning, and resource allocation for public health, conservation, and security.
 - **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
