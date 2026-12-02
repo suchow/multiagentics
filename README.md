@@ -132,6 +132,8 @@
 
 - **[Handbook of Computational Social Choice](https://www.cambridge.org/core/books/handbook-of-computational-social-choice/8AF63E87F76A5FC974D5E73536C52BD6)**: Edited by Brandt, Conitzer, Endriss, Lang, and Procaccia, this reference covers voting, preference aggregation, allocation, and collective decision-making (Cambridge University Press, 2016).
 
+- **[Fair Division and Collective Welfare](https://mitpress.mit.edu/9780262134231/fair-division-and-collective-welfare/)**: Hervé Moulin examines axiomatic approaches to fair division and collective welfare, including utilitarian, Nash, and leximin criteria, voting, the Shapley value, and resource allocation (MIT Press, 2003; publisher description).
+
 - **[Rules of Encounter: Designing Conventions for Automated Negotiation among Computers](https://mitpress.mit.edu/9780262181594/rules-of-encounter/)**: Rosenschein and Zlotkin study interaction protocols for autonomous agents with different goals through game-theoretic models of negotiation (MIT Press, 1994).
 
 - **[Strategic Negotiation in Multiagent Environments](https://mitpress.mit.edu/9780262112642/strategic-negotiation-in-multiagent-environments/)**: Sarit Kraus develops strategic negotiation methods for self-interested agents using game theory, economic models, and AI techniques (MIT Press, 2001).
