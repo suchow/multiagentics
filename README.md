@@ -2274,6 +2274,9 @@
 - **[Electronic Marketplaces Laboratory](https://www.cs.cmu.edu/~amem/)**: Tuomas Sandholm’s Carnegie Mellon University group studies equilibrium computation, automated negotiation, market design, combinatorial auctions, and AI for imperfect-information games.
 - **[Prorok Lab](https://www.proroklab.org/)**: Research on decentralized robot coordination, learned communication, multi-agent reinforcement learning, and collective intelligence; develops VMAS and other multi-robot research tools.
 - **[Radhika Nagpal’s Self-Organizing Swarms & Robotics Lab](https://ssr.princeton.edu/research)**: A Princeton University group studying decentralized coordination, collective construction, bio-inspired robot collectives, and underwater robot swarms.
+
+- **[Collective Embodied Intelligence Lab](https://www.duffield.cornell.edu/people/kirstin-hagelskjaer-petersen/)**: Kirstin Petersen’s Cornell University group studies the design and coordination of robot collectives, including autonomous construction, human-swarm interaction, and soft robots.
+
 - **[Sabine Hauert’s lab](https://hauertlab.com/research/)**: A University of Bristol group studying swarm engineering, including robot coordination for logistics and environmental monitoring, expressive swarms, and human supervisory control.
 - **[Kumar Robotics](https://kumarrobotics.org/)**: A group within Penn’s GRASP laboratory studying autonomous ground and aerial robots, bio-inspired collective behavior, and robot swarms.
 - **[Robotic Embedded Systems Laboratory (RESL)](https://uscresl.org/)**: A University of Southern California group studying multi-robot systems and networked robots, with an emphasis on planning, optimization, and environmental monitoring.
