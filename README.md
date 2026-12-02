@@ -1375,6 +1375,8 @@
 
 - **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://proceedings.mlr.press/v306/ke26c.html)**: Ke et al. train orchestration through function-calling reinforcement learning and introduce MASBENCH to evaluate task depth, horizon, breadth, parallelism, and robustness (ICML, 2026).
 
+- **[Agent Lightning: Train ANY AI Agents with Reinforcement Learning](https://arxiv.org/abs/2508.03680)**: Luo et al. separate agent execution from reinforcement-learning training through a unified transition interface and the LightningRL method. Evaluation covers text-to-SQL, retrieval, and calculator use, including selective training of roles sharing one model in a three-agent SQL workflow (2025 preprint).
+
 - **[A Two-Tier Perspective on Inference-Time Parallelism in Multi-Agent LLM Systems](https://proceedings.mlr.press/v306/xu26bb.html)**: Xu, Tian, and Jiang distinguish parallel complete-solution replicas from concurrent subtasks within a solution. They evaluate combinations through TIPEX on GAIA, examining accuracy, latency, and token use (ICML, 2026).
 
 - **[HAI-Agent: Improving Long Horizon Software Engineering with Handoff Interventions](https://proceedings.colm.cc/paper_files/paper/2026/hash/f77b8a0f769a62fa2d68ddbc884afabb-Abstract-Conference.html)**: Wang et al. study specification review before delegation, agent self-checks, and independent validation of returned work. Evaluation uses SWE-bench-Pro and Commit0-lite with matched baselines and ablations (COLM, 2026 pre-proceedings).
