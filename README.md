@@ -80,6 +80,8 @@
 
 - **[Emergent Multi-Agent Communication in the Deep Learning Era](https://arxiv.org/abs/2006.02419)**: Angeliki Lazaridou and Marco Baroni survey learned communication among deep-learning agents, including language emergence and interactive problem solving (2020 preprint).
 
+- **[A Review of the Applications of Deep Learning-Based Emergent Communication](https://arxiv.org/abs/2407.03302)**: Brendon Boldt and David Mortensen review applications of learned multi-agent communication across machine learning, natural language processing, linguistics, and cognitive science. They distinguish internal research goals, task-driven applications, and knowledge-driven applications, with assessments of existing work and proposed research directions (TMLR, 2024).
+
 - **[Algorithmic Game Theory](https://www.cs.cornell.edu/~eva/algorithmic-game-theory.pdf)**: Edited by Noam Nisan, Tim Roughgarden, Éva Tardos, and Vijay V. Vazirani, this collection covers equilibrium computation, algorithmic mechanism design, auctions, and equilibrium inefficiency, including applications to networks and information markets (Cambridge University Press, 2007).
 
 - **[The Price of Anarchy in Auctions](https://theory.stanford.edu/~tim/papers/jair.pdf)**: Tim Roughgarden, Vasilis Syrgkanis, and Éva Tardos survey smoothness arguments for auction welfare, extensions to incomplete information and no-regret learning, and composition across simultaneous auctions. Guarantees depend on the auction and valuation model; the survey also examines limitations under general bidder preferences (Journal of Artificial Intelligence Research, 2017).
