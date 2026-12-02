@@ -37,6 +37,7 @@
   - [Agent safety and social intelligence researchers](#agent-safety-and-social-intelligence-researchers)
   - [Computational social science researchers](#computational-social-science-researchers)
   - [Human–AI collaboration and crowdsourcing researchers](#humanai-collaboration-and-crowdsourcing-researchers)
+  - [Robotics and distributed control researchers](#robotics-and-distributed-control-researchers)
   - [Cooperative agents and robustness researchers](#cooperative-agents-and-robustness-researchers)
   - [Research labs and groups](#research-labs-and-groups)
 - [Funders, programs & RFPs](#funders-programs--rfps)
@@ -2119,6 +2120,11 @@
 - **[Anita Williams Woolley](https://scholars.cmu.edu/418-anita-woolley/about)**: Carnegie Mellon University’s Tepper School of Business; research on collective intelligence in human teams and human–computer collaboration, including AI support for distributed teamwork.
 - **[Aniket Kittur](https://www.hcii.cmu.edu/people/aniket-kittur)**: Carnegie Mellon University; research on AI-augmented cognition, group sensemaking, and collective intelligence.
 - **[Jeffrey P. Bigham](https://www.cs.cmu.edu/~jbigham/bio.html)**: Carnegie Mellon University; research on interactive systems combining machine learning and real-time crowdsourcing, including accessibility, dialogue systems, and support for crowd workers.
+
+### Robotics and distributed control researchers
+
+- **[Francesco Bullo](https://www.engineering.ucsb.edu/people/francesco-bullo)**: University of California, Santa Barbara; research on multi-agent network systems, distributed control, and robotic coordination.
+- **[Magnus Egerstedt](https://www.cecs.uci.edu/people/magnus-egerstedt/)**: Research on control and coordination of multi-robot systems, mobile sensor networks, and cyber-physical systems. Moved from UC Irvine to UNC–Chapel Hill as provost in March 2026; the linked UCI research profile predates that move.
 
 ### Cooperative agents and robustness researchers
 
