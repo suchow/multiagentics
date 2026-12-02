@@ -231,6 +231,8 @@
 
 - **[OpenSpiel](https://github.com/google-deepmind/open_spiel)**: A DeepMind collection of environments and algorithms for research in games and multi-agent reinforcement learning.
 
+- **[Gambit](https://www.gambit-project.org/)**: Open-source tools for constructing and analyzing finite extensive-form and strategic-form games, with Nash-equilibrium solvers, a Python interface, a graphical editor, and command-line programs.
+
 - **[Overcooked-AI](https://github.com/HumanCompatibleAI/overcooked_ai)**: A cooperative cooking environment from Carroll et al. for studying coordination with human partners and unfamiliar policies (NeurIPS, 2019).
 - **[Melting Pot](https://github.com/google-deepmind/meltingpot)**: A DeepMind suite of multi-agent reinforcement learning substrates and test scenarios for evaluating social generalization.
 
