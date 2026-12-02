@@ -2014,6 +2014,8 @@
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
 - **[Tim Roughgarden](https://www.ias.edu/scholars/tim-roughgarden)**: Institute for Advanced Study; research on algorithmic game theory, auctions, markets, and network games.
 - **[Éva Tardos](https://www.cs.cornell.edu/people/tardos)**: Cornell University; research on algorithmic game theory, network games, auctions, and equilibrium efficiency.
+- **[Noam Nisan](https://iias.huji.ac.il/people/noam-nisan-0)**: Hebrew University of Jerusalem; research on algorithmic game theory, electronic markets, and auctions.
+- **[Michael Kearns](https://www.cis.upenn.edu/~mkearns/)**: University of Pennsylvania; research on machine learning, algorithmic game theory, microeconomics, and strategic interaction in social networks.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
@@ -2025,6 +2027,7 @@
 
 - **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
 - **[Yoav Shoham](https://profiles.stanford.edu/yoav-shoham)**: Stanford University, professor emeritus; research on multi-agent learning, game theory, agent-oriented programming, and logical foundations of multi-agent systems.
+- **[Joseph Y. Halpern](https://www.cs.cornell.edu/home/halpern/)**: Cornell University researcher, deceased in 2026; work on reasoning about knowledge and uncertainty, game and decision theory, causality, and fault-tolerant distributed computing.
 - **[Nick Jennings](https://www.lboro.ac.uk/services/vco/smt/vc-prof-jennings/)**: Research on agent-based computing and engineering systems containing humans and software agents in open, dynamic environments.
 - **[Milind Tambe and Teamcore](https://seas.harvard.edu/person/milind-tambe)**: Research on multiagent reasoning, game theory, reinforcement learning, and resource allocation for public health, conservation, and security.
 - **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
@@ -2041,6 +2044,7 @@
 ### Multi-agent learning researchers
 
 - **[Michael L. Littman](https://vivo.brown.edu/display/mlittman)**: Brown University; research on reinforcement learning, multi-agent learning, and decision-making under uncertainty.
+- **[Amy Greenwald](https://cs.brown.edu/people/faculty/amy/)**: Brown University; research on multi-agent systems, reinforcement learning, algorithmic game theory, and the dynamics of agent interactions.
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
 - **[Jakob Foerster](https://www.jakobfoerster.com/)**: University of Oxford (BOLD) and Meta FAIR; deep multi-agent reinforcement learning.
 - **[Natasha Jaques](https://natashajaques.ai/)**: University of Washington / Google DeepMind; social reinforcement learning.
