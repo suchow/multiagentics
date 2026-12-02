@@ -802,6 +802,8 @@
 
 - **[Computing Approximate Equilibria in Sequential Adversarial Games by Exploitability Descent](https://www.ijcai.org/proceedings/2019/66)**: Lockhart et al. introduce exploitability descent, directly optimizing policies against worst-case opponents in two-player zero-sum imperfect-information games. Evaluation uses four tabular benchmark games and separate function-approximation experiments (IJCAI, 2019).
 
+- **[A General Class of Adaptive Strategies](https://math.huji.ac.il/hart/papers/genadapt.pdf)**: Sergiu Hart and Andreu Mas-Colell characterize potential-based adaptive strategies with vanishing positive average external regret in finite repeated games. The result requires smoothness and directional conditions on the update rule and information sufficient to compute counterfactual payoffs (Journal of Economic Theory, 2001).
+
 - **[The Nonstochastic Multiarmed Bandit Problem](https://epubs.siam.org/doi/10.1137/S0097539701398375)**: Peter Auer, Nicolò Cesa-Bianchi, Yoav Freund, and Robert E. Schapire study adversarial bandit learning with bounded rewards and feedback only for the chosen action. They bound regret relative to the best fixed action and apply the method to unknown repeated zero-sum matrix games (SIAM Journal on Computing, 2002).
 
 - **[Calibrated Learning and Correlated Equilibrium](https://deanfoster.net/research/calibration_and_CE.pdf)**: Dean P. Foster and Rakesh V. Vohra connect calibrated forecasts and myopic best responses to correlated equilibrium in repeated finite games. The result assumes calibrated learning and stationary deterministic tie-breaking (Games and Economic Behavior, 1997).
