@@ -269,6 +269,8 @@
 - **[Mesa](https://mesa.readthedocs.io/stable/)**: An open-source Python framework for agent-based modeling, with agent and model management, spatial components, browser-based visualization, and data collection and analysis tools.
 - **[GAMA](https://gama-platform.org/)**: An open-source platform for spatially explicit agent-based simulation, with the GAML modeling language, GIS data support, visualization, and tools for exploring model parameters.
 
+- **[Alchemist](https://alchemistsimulator.github.io/)**: A simulator for spatially distributed systems, with configurable nodes, communication networks, and environments. It supports aggregate-programming experiments through Protelis and ScaFi integrations.
+
 ## Benchmarks & evaluation
 
 - **[MultiAgentBench / MARBLE](https://github.com/ulab-uiuc/MARBLE)**: An ACL 2025 benchmark and framework that evaluates the collaboration and competition of LLM agents across coordination topologies using milestone-based metrics.
