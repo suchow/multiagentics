@@ -86,6 +86,8 @@
 
 - **[Algorithmic Game Theory](https://www.cs.cornell.edu/~eva/algorithmic-game-theory.pdf)**: Edited by Noam Nisan, Tim Roughgarden, Éva Tardos, and Vijay V. Vazirani, this collection covers equilibrium computation, algorithmic mechanism design, auctions, and equilibrium inefficiency, including applications to networks and information markets (Cambridge University Press, 2007).
 
+- **[Topics in Multiagent Learning](https://www.mit.edu/~6.7980/)**: Constantinos Daskalakis and Gabriele Farina’s MIT course provides public lecture notes on equilibria, regret minimization, learning in games, extensive-form games, and equilibrium complexity (Fall 2026).
+
 - **[The Price of Anarchy in Auctions](https://theory.stanford.edu/~tim/papers/jair.pdf)**: Tim Roughgarden, Vasilis Syrgkanis, and Éva Tardos survey smoothness arguments for auction welfare, extensions to incomplete information and no-regret learning, and composition across simultaneous auctions. Guarantees depend on the auction and valuation model; the survey also examines limitations under general bidder preferences (Journal of Artificial Intelligence Research, 2017).
 
 - **[Distributed Control of Robotic Networks: A Mathematical Approach to Motion Coordination Algorithms](https://fbullo.github.io/dcrn/download.html)**: Francesco Bullo, Jorge Cortés, and Sonia Martínez develop distributed algorithms for consensus, rendezvous, connectivity maintenance, deployment, and boundary estimation. Their robotic-network models specify communication, sensing, control, and processing capabilities (Princeton University Press, 2009; free author text).
