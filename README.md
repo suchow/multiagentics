@@ -2244,6 +2244,8 @@
 - **[Center for Human-Compatible Artificial Intelligence (CHAI)](https://humancompatible.ai/)**: Research on beneficial AI, including learning when autonomous agents should act or request expert assistance.
 - **[MARBLE](https://edinburgh-rl.github.io/)**: Edinburgh’s Multi-Agent, Reinforcement, Behavior and Learning interest group, formerly the Autonomous Agents Research Group; organizes research talks and reading-group meetings.
 
+- **[Centre for Language Evolution](https://cle.ppls.ed.ac.uk/)**: University of Edinburgh research on iterated learning and cultural transmission through laboratory studies, computational simulation, and mathematical modeling. This is adjacent research on the origins and evolution of human language.
+
 - **[IIIA-CSIC Multiagent Systems group](https://www.iiia.csic.es/es/research/grupos-de-investigacion/sistemas-multiagente/)**: Research on computational negotiation, coordination and organization, trust and reputation, optimization, and human-centered multi-agent systems.
 - **[TU Delft Sequential Decision Making](https://research.tudelft.nl/en/organisations/sequential-decision-making/)**: Research on planning and reinforcement learning under uncertainty, including multiagent planning, interactive learning, and coordination.
 - **[Intelligent Systems Lab (ISLa)](https://isla-lab.github.io/)**: A University of Verona group studying multi-agent coordination, reinforcement learning, planning under uncertainty, and multi-agent path finding.
