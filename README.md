@@ -2084,6 +2084,7 @@
 - **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
 - **[Victor Lesser](https://www.cics.umass.edu/about/directory/victor-lesser)**: University of Massachusetts Amherst, Distinguished Professor Emeritus; research on multi-agent systems, distributed AI, and the control and organization of complex AI systems.
 - **[Munindar P. Singh](https://www.csc2.ncsu.edu/faculty/mpsingh/mps/)**: North Carolina State University; research on multiagent communication protocols, social commitments, and sociotechnical systems.
+- **[Carles Sierra](https://www.iiia.csic.es/~sierra/)**: IIIA-CSIC; research on automated negotiation, auctions, electronic institutions, and agreement technologies for multi-agent systems.
 - **[Cristiano Castelfranchi](https://www.istc.cnr.it/it/people/cristiano-castelfranchi)**: Associate researcher at ISTC-CNR; research on autonomous agency, social norms, trust, delegation, and collective action.
 - **[Makoto Yokoo and the Multi-Agent Laboratory](https://agent.inf.kyushu-u.ac.jp/yokoo-lab/?lang=en&page_id=38)**: Research on distributed constraint reasoning, auctions, matching, and mechanism design for coordinating humans and software agents.
 - **[William Yeoh](https://engineering.washu.edu/faculty/William-Yeoh.html)**: Research on distributed constraint optimization, planning, and scheduling for human-aware agent systems.
@@ -2147,6 +2148,8 @@
 - **[Anita Williams Woolley](https://scholars.cmu.edu/418-anita-woolley/about)**: Carnegie Mellon University’s Tepper School of Business; research on collective intelligence in human teams and human–computer collaboration, including AI support for distributed teamwork.
 - **[Aniket Kittur](https://www.hcii.cmu.edu/people/aniket-kittur)**: Carnegie Mellon University; research on AI-augmented cognition, group sensemaking, and collective intelligence.
 - **[Jeffrey P. Bigham](https://www.cs.cmu.edu/~jbigham/bio.html)**: Carnegie Mellon University; research on interactive systems combining machine learning and real-time crowdsourcing, including accessibility, dialogue systems, and support for crowd workers.
+
+- **[Ana Paiva](https://ana-paiva.com/)**: Instituto Superior Técnico, University of Lisbon, and INESC-ID; research on autonomous social agents and robots that interact and collaborate with humans.
 
 ### Robotics and distributed control researchers
 
