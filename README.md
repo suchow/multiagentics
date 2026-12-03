@@ -2418,6 +2418,7 @@
 - **[NeurIPS](https://neurips.cc/)**: The Conference on Neural Information Processing Systems publishes machine-learning research, including reinforcement learning, decision-making, language models, and human interaction.
 - **[ICML](https://icml.cc/)**: The International Conference on Machine Learning includes reinforcement learning, game theory, decision theory, distributed methods, and evaluation.
 - **[ICLR](https://iclr.cc/)**: The International Conference on Learning Representations publishes machine-learning research, including reinforcement learning, language models, robotics, autonomy, and planning.
+- **[COLT](https://learningtheory.org/colt2026/cfp.html)**: The Conference on Learning Theory publishes theoretical machine-learning research, including game theory and learning, reinforcement learning, online decision-making, and learning under communication constraints.
 - **[ACL](https://www.aclweb.org/portal/acl)**: The Annual Meeting of the Association for Computational Linguistics includes research on AI and LLM agents, dialogue, interactive systems, and human–AI cooperation.
 - **[COLM](https://colm.cc/)**: The Conference on Language Modeling includes language-model interaction, multi-agent learning, reasoning, planning, tool use, and evaluation.
 - **[ICAPS](https://www.icaps-conference.org/)**: The International Conference on Automated Planning and Scheduling includes research on distributed and multi-agent planning, scheduling, and plan execution.
