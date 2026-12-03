@@ -68,6 +68,8 @@
 
 - **[Multi-Agent Reinforcement Learning: Foundations and Modern Approaches](https://www.marl-book.com/)**: Stefano V. Albrecht, Filippos Christianos, and Lukas Schäfer introduce game models, solution concepts, foundational algorithms, and deep multi-agent reinforcement learning. Topics include centralized training with decentralized execution, value decomposition, parameter sharing, self-play, and experimental practice. The book includes accompanying Python implementations (MIT Press, 2024).
 
+- **[Learning and Games Boot Camp](https://simons.berkeley.edu/workshops/learning-games-boot-camp/schedule)**: A Simons Institute tutorial series with recording links on min-max optimization, learning in games, incentives, econometrics, and multi-agent reinforcement learning (2022).
+
 - **[A Comprehensive Survey of Multiagent Reinforcement Learning](https://csc.csudh.edu/btang/seminar/multiagent/survey1.pdf)**: Bușoniu, Babuška, and De Schutter classify multiagent reinforcement learning across cooperative, competitive, and mixed tasks, distinguishing stability from adaptation as learning goals (2008).
 
 - **[A Survey and Critique of Multiagent Deep Reinforcement Learning](https://arxiv.org/abs/1810.05587)**: Pablo Hernandez-Leal, Bilal Kartal, and Matthew E. Taylor survey deep multiagent reinforcement learning, including adaptations of earlier learning methods, benchmarks, and practical challenges in implementation and computation. The overview covers literature through 2019 (Autonomous Agents and Multi-Agent Systems, 2019; linked revised preprint).
