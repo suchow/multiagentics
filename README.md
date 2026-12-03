@@ -94,6 +94,8 @@
 
 - **[Distributed Control of Robotic Networks: A Mathematical Approach to Motion Coordination Algorithms](https://fbullo.github.io/dcrn/download.html)**: Francesco Bullo, Jorge Cortés, and Sonia Martínez develop distributed algorithms for consensus, rendezvous, connectivity maintenance, deployment, and boundary estimation. Their robotic-network models specify communication, sensing, control, and processing capabilities (Princeton University Press, 2009; free author text).
 
+- **[Game Theory and Control](https://www.annualreviews.org/content/journals/10.1146/annurev-control-060117-105102)**: Jason R. Marden and Jeff S. Shamma review connections between game theory and control, including zero-sum controller–environment games, team games with differing information, and distributed control through game design and adaptive rules (Annual Review of Control, Robotics, and Autonomous Systems, 2018; publisher abstract).
+
 - **[Fast and Flexible Multiagent Decision-Making](https://doi.org/10.1146/annurev-control-090523-100059)**: Leonard, Bizyaeva, and Franci review decentralized nonlinear opinion dynamics for multi-option decisions in networked agent systems. They cover bifurcation analysis, feedback, and applications to robot teams and collective behavior (Annual Review of Control, Robotics, and Autonomous Systems, 2024).
 
 - **[A Concise Introduction to Decentralized POMDPs](https://www.fransoliehoek.net/pub-html/htmlfiles/b2hd-OliehoekAmato16book.html)**: Frans A. Oliehoek and Christopher Amato introduce cooperative planning with decentralized observations and survey exact and approximate solution methods (Springer, 2016).
