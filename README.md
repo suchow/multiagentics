@@ -43,7 +43,7 @@
 - [Funders, programs & RFPs](#funders-programs--rfps)
 - [Workshops, venues & communities](#workshops-venues--communities)
   - [Conferences and journals](#conferences-and-journals)
-  - [Recurring workshops](#recurring-workshops)
+  - [Workshops](#workshops)
   - [Communities and summer schools](#communities-and-summer-schools)
   - [Competitions and past contests](#competitions-and-past-contests)
   - [Historical conference series](#historical-conference-series)
@@ -2425,7 +2425,7 @@
 
 - **[ICAART](https://icaart.scitevents.org/)**: The International Conference on Agents and Artificial Intelligence covers agent architectures, communication, coordination, negotiation, multi-agent systems, and distributed problem solving.
 
-### Recurring workshops
+### Workshops
 
 - **[Cooperative AI Workshop](https://www.cooperativeai.com/events)**: The Cooperative AI Foundation’s recurring workshops at NeurIPS and other machine-learning conferences.
 - **[Engineering Multi-Agent Systems (EMAS)](https://emas-workshop.github.io/)**: A workshop series on agent architectures, programming languages, platforms, and engineering methods, with editions at AAMAS since 2013.
@@ -2447,6 +2447,8 @@
 - **[Agentic AI Benchmarks and Applications for Enterprise Tasks (AABA4ET)](https://marscod.github.io/AABA4ET.NeurIPS.2026/)**: A workshop series on enterprise-agent evaluation, applications, safety, and multi-agent planning and orchestration. Its first edition was held at AAAI 2026, with a second scheduled at NeurIPS 2026.
 
 - **[Agents in the Wild](https://agentwild-workshop.github.io/)**: A workshop series on agent safety, security, evaluation, and multi-agent coordination. Editions were held at ICLR and ICML in 2026, with a third scheduled at NeurIPS 2026.
+
+- **[Who Verifies the Agents? Toward Reliable Agent Development](https://verify-agents-workshop.github.io/)**: A NeurIPS 2026 workshop on verifier robustness, environment-grounded evaluation, and heterogeneous verification signals, including multi-agent systems and human oversight.
 
 ### Communities and summer schools
 
