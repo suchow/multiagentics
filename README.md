@@ -116,6 +116,8 @@
 
 - **[Population Games and Evolutionary Dynamics](https://mitpress.mit.edu/9780262195874/population-games-and-evolutionary-dynamics/)**: William H. Sandholm develops population-game models and deterministic and stochastic evolutionary dynamics, including stability, convergence, and nonconvergence (MIT Press, 2010; publisher description and author contents).
 
+- **[Evolutionary Dynamics of Multi-Agent Learning: A Survey](https://ir.cwi.nl/pub/23776/23776A.pdf)**: Bloembergen, Tuyls, Hennes, and Kaisers survey evolutionary game-theoretic models of multi-agent reinforcement-learning dynamics. They organize work by stateless or multistate environments and discrete or continuous actions, with examples in automated trading and multi-robot collision avoidance (JAIR, 2015).
+
 - **[Distributed Constraint Optimization Problems and Applications: A Survey](https://wyeoh.github.io/assets/pdf/jair-FiorettoPY18.pdf)**: Fioretto, Pontelli, and Yeoh classify DCOP models, solution methods, and applications, including extensions for dynamic and uncertain environments (JAIR, 2018).
 
 - **[Empirical Game-Theoretic Analysis: A Survey](https://arxiv.org/abs/2403.04018)**: Michael P. Wellman, Karl Tuyls, and Amy Greenwald survey empirical game-theoretic analysis, which estimates game models through interaction with procedural environments. They organize methods for analyzing complex strategic settings, including markets, games, and cybersecurity (JAIR, 2025).
