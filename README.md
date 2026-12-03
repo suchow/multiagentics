@@ -2387,6 +2387,7 @@
 
 - **[Distributed Artificial Intelligence (DAI)](https://adai.ai/index.html)**: A conference series on distributed AI, including multi-agent systems, distributed learning, and computational game theory.
 - **[ACM PODC](https://www.podc.org/about/)**: The Symposium on Principles of Distributed Computing covers distributed algorithms and systems, including fault tolerance, synchronization, self-organization, game-theoretic approaches, distributed mechanism design, and autonomous agents and robots.
+- **[DISC](https://www.disc-conference.org/wp/)**: The International Symposium on Distributed Computing covers distributed algorithms and systems, including distributed learning, fault tolerance, game-theoretic and knowledge-based approaches, mobile agents, swarm robotics, and population protocols.
 - **[ACM EC](https://ec26.sigecom.org/)**: The ACM Conference on Economics and Computation covers mechanism design, auctions, equilibrium computation, fair division, market design, and social choice.
 - **[WINE](https://wine2026conf.github.io/)**: The Conference on Web and Internet Economics covers computational game theory, learning in games and markets, mechanism design, coalitions, coordination, and collective action.
 - **[SAGT](https://link.springer.com/conference/sagt)**: The International Symposium on Algorithmic Game Theory covers equilibrium computation, learning in games, mechanism design, computational social choice, fair division, and cooperative game theory.
