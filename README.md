@@ -2186,6 +2186,7 @@
 - **[Edith Elkind](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/elkind-edith.html)**: Northwestern University; research on algorithmic collective decision-making, voting, participatory budgeting, and coalition formation.
 - **[Ulle Endriss](https://staff.fnwi.uva.nl/u.endriss/)**: University of Amsterdam; leads the COMSOC Group, with research on computational social choice, formal methods for multi-agent systems, and knowledge representation.
 - **[Felix Brandt](https://www.professoren.tum.de/en/brandt-felix)**: Technical University of Munich; research on mathematical and computational foundations of autonomous-agent interaction, algorithmic game theory, and computational social choice.
+- **[Reshef Meir](https://reshef.net.technion.ac.il/)**: Technion; research on computational game theory, strategic behavior, and mechanism design for rational and bounded-rational agents.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
