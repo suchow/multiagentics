@@ -2373,6 +2373,7 @@
 - **[ACSOS](https://acsos.github.io/)**: The IEEE International Conference on Autonomic Computing and Self-Organizing Systems covers self-adaptation, self-organization, and autonomic computing, including distributed systems and emergent collective behavior. It formed in 2020 through the merger of ICAC and SASO.
 - **[CoRL](https://www.corl.org/)**: The Conference on Robot Learning studies machine learning for robotics, including reinforcement learning, planning, control, and human–robot interaction.
 - **[RLC](https://rl-conference.cc/)**: The Reinforcement Learning Conference covers reinforcement-learning theory and methods, including cooperative, competitive, and self-play multi-agent learning.
+- **[Learning for Dynamics and Control (L4DC)](https://sites.google.com/usc.edu/l4dc2026)**: An annual conference on learning, control, and optimization of dynamical systems, including distributed learning, multi-agent reinforcement learning, and multi-robot coordination.
 - **[ICRA](https://2026.ieee-icra.org/)**: The IEEE International Conference on Robotics and Automation includes research and workshops on multi-agent robotic systems.
 - **[IROS](https://www.rsj.or.jp/en/event/international/iros.html)**: The IEEE/RSJ International Conference on Intelligent Robots and Systems includes multi-robot systems, planning for multiple robots, and robotic task planning.
 - **[RSS](https://roboticsconference.org/)**: Robotics: Science and Systems publishes robotics research, including multi-robot and networked systems, planning, control, and learning.
