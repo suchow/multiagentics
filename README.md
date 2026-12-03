@@ -2442,6 +2442,8 @@
 
 - **[Systems and Algorithms for Formal Argumentation (SAFA)](https://ceur-ws.org/Vol-4262/)**: A recurring COMMA workshop on implementations and algorithms for formal argumentation. The link provides proceedings of its sixth edition, held in 2026.
 
+- **[Agentic AI Benchmarks and Applications for Enterprise Tasks (AABA4ET)](https://marscod.github.io/AABA4ET.NeurIPS.2026/)**: A workshop series on enterprise-agent evaluation, applications, safety, and multi-agent planning and orchestration. Its first edition was held at AAAI 2026, with a second scheduled at NeurIPS 2026.
+
 ### Communities and summer schools
 
 - **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
