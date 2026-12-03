@@ -2234,6 +2234,7 @@
 
 - **[Michael L. Littman](https://vivo.brown.edu/display/mlittman)**: Brown University; research on reinforcement learning, multi-agent learning, and decision-making under uncertainty.
 - **[Amy Greenwald](https://cs.brown.edu/people/faculty/amy/)**: Brown University; research on multi-agent systems, reinforcement learning, algorithmic game theory, and the dynamics of agent interactions.
+- **[Sandip Sen](https://sandip.ens.utulsa.edu/)**: University of Tulsa; research on multi-agent learning, cooperation, trust, and coordination.
 - **[Ann Nowé](https://ai.vub.ac.be/team/ann-nowe/)**: Vrije Universiteit Brussel; research on multi-agent and multi-criteria reinforcement learning, including transparency and formal verification of RL policies.
 - **[Shie Mannor](https://rlrl.net.technion.ac.il/shie-mannor/)**: Technion; research on reinforcement learning, learning in multi-agent systems, stochastic and dynamic games, and decision-making under uncertainty.
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
