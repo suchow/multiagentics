@@ -1073,6 +1073,8 @@
 
 - **[Collaborative Multiagent Reinforcement Learning by Payoff Propagation](https://www.jmlr.org/papers/v7/kok06a.html)**: Jelle R. Kok and Nikos Vlassis introduce Sparse Cooperative Q-learning, which approximates shared action values over coordination graphs and uses payoff messages for joint action selection. Action selection is approximate on general graphs (JMLR, 2006).
 
+- **[Decentralized Q-Learning for Stochastic Teams and Games](https://arxiv.org/abs/1506.07924)**: Gürdal Arslan and Serdar Yüksel combine phased Q-learning with inertial policy updates for agents observing the global state, their own actions, and their own costs. Convergence results concern finite discounted weakly acyclic stochastic games, with reachability, exploration, and phase-length assumptions (IEEE Transactions on Automatic Control, 2017; linked earlier preprint).
+
 - **[Fully Decentralized Multi-Agent Reinforcement Learning with Networked Agents](https://proceedings.mlr.press/v80/zhang18n.html)**: Zhang et al. develop actor–critic algorithms for agents with private rewards and neighbor communication over time-varying networks. The objective is globally averaged return; convergence analysis uses linear value-function approximation (ICML, 2018).
 
 - **[R-MAX - A General Polynomial Time Algorithm for Near-Optimal Reinforcement Learning](https://www.jmlr.org/papers/v3/brafman02a.html)**: Ronen I. Brafman and Moshe Tennenholtz develop optimistic model-based reinforcement learning with near-optimal average-reward guarantees covering zero-sum stochastic games. The bounds depend on finite state/action spaces and return mixing time (JMLR, 2002).
