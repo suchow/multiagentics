@@ -1464,6 +1464,8 @@
 
 - **[Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts](https://arxiv.org/abs/2612.03504)**: Hu et al. generate executable coordination scripts and revise them from execution diagnostics, preserving reviewed claims in a shared store. Agent roles, tools, and runtime interfaces remain fixed. Evaluation covers web research and scientific reasoning across four benchmarks (2026 preprint).
 
+- **[ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems](https://arxiv.org/abs/2612.03298)**: Ahmed et al. separate evolutionary search over reusable workflow topologies from scenario-specific refinement of agent roles, prompts, and input-output contracts. Evaluation covers MMLU-Pro, FullStackBench, SciCode, and MATH Level-5, with additional transfer tests (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
