@@ -2343,6 +2343,8 @@
 
 - **[IIIA-CSIC Multiagent Systems group](https://www.iiia.csic.es/es/research/grupos-de-investigacion/sistemas-multiagente/)**: Research on computational negotiation, coordination and organization, trust and reputation, optimization, and human-centered multi-agent systems.
 
+- **[Frank Dignum and Socially aware AI](https://www.umu.se/en/research/groups/socially-aware-ai/)**: A Umeå University group studying computational models of norms, practices, and organizations, with applications in social simulation, chatbots, and social robotics.
+
 - **[Pervasive Software Lab](https://pslab-unibo.github.io/)**: A University of Bologna group studying aggregate computing, multi-agent systems engineering, simulation, and digital twins, with tools including Alchemist and Protelis.
 - **[TU Delft Sequential Decision Making](https://research.tudelft.nl/en/organisations/sequential-decision-making/)**: Research on planning and reinforcement learning under uncertainty, including multiagent planning, interactive learning, and coordination.
 - **[Intelligent Systems Lab (ISLa)](https://isla-lab.github.io/)**: A University of Verona group studying multi-agent coordination, reinforcement learning, planning under uncertainty, and multi-agent path finding.
