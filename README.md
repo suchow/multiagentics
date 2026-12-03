@@ -2192,6 +2192,7 @@
 - **[Victor Lesser](https://www.cics.umass.edu/about/directory/victor-lesser)**: University of Massachusetts Amherst, Distinguished Professor Emeritus; research on multi-agent systems, distributed AI, and the control and organization of complex AI systems.
 - **[Munindar P. Singh](https://www.csc2.ncsu.edu/faculty/mpsingh/mps/)**: North Carolina State University; research on multiagent communication protocols, social commitments, and sociotechnical systems.
 - **[Alessandro Ricci](https://www.unibo.it/sitoweb/a.ricci/research)**: University of Bologna; research on agent-oriented programming, coordination models and infrastructure, environments for BDI agents, and agent-based simulation.
+- **[Michael Winikoff](https://people.wgtn.ac.nz/michael.winikoff/about)**: Victoria University of Wellington; research on agent-oriented software engineering, programming languages, logic, and formal methods, including the Prometheus methodology.
 - **[Luc Steels](https://www.upf.edu/web/icrea-luc-steels)**: Research on theoretical models of language evolution and communication experiments with populations of virtual agents and robots.
 - **[Carles Sierra](https://www.iiia.csic.es/~sierra/)**: IIIA-CSIC; research on automated negotiation, auctions, electronic institutions, and agreement technologies for multi-agent systems.
 - **[Cristiano Castelfranchi](https://www.istc.cnr.it/it/people/cristiano-castelfranchi)**: Associate researcher at ISTC-CNR; research on autonomous agency, social norms, trust, delegation, and collective action.
