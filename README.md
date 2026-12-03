@@ -1456,6 +1456,8 @@
 - **[Open Agent Specification: Enabling Cross-Framework Comparison of AI Agents](https://doi.org/10.1145/3786335.3813130)**: Amini et al. introduce a declarative agent specification and compare shared designs across LangGraph, CrewAI, AutoGen, and WayFlow on three benchmarks. Shared specifications preserve intended structure without requiring identical runtime behavior (ACM CAIS, 2026).
 - **[AnyMAC: Cascading Flexible Multi-Agent Collaboration via Next-Agent Prediction](https://aclanthology.org/2025.emnlp-main.584/)**: Wang et al. introduce AnyMAC, which selects the next agent role and relevant prior messages at each step of a collaboration sequence. Evaluation covers general reasoning, mathematical problems, and code generation (EMNLP, 2025).
 
+- **[Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts](https://arxiv.org/abs/2612.03504)**: Hu et al. generate executable coordination scripts and revise them from execution diagnostics, preserving reviewed claims in a shared store. Agent roles, tools, and runtime interfaces remain fixed. Evaluation covers web research and scientific reasoning across four benchmarks (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
