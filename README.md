@@ -1758,6 +1758,8 @@
 
 - **[The Sybil Attack](https://www.microsoft.com/en-us/research/wp-content/uploads/2002/01/IPTPS2002.pdf)**: John R. Douceur analyzes how one faulty entity can present multiple identities and undermine distributed redundancy. His model establishes limits on validating distinct participants without a trusted identification authority, subject to explicit resource and coordination assumptions (IPTPS, 2002; adjacent distributed-trust foundation).
 
+- **[A Policy Based Approach to Security for the Semantic Web](https://ebiquity.umbc.edu/_file_directory_/papers/1306.pdf)**: Lalana Kagal, Tim Finin, and Anupam Joshi describe semantic policies for web agents and services, including permissions, prohibitions, obligations, dispensations, and constrained delegation. Their implemented policy engine assumes a monitoring service supplies all relevant speech acts. The agent-framework security prototype remained under development (ISWC, 2003).
+
 - **[Alternating-Time Temporal Logic](https://www.cis.upenn.edu/~alur/Jacm02.pdf)**: Rajeev Alur, Thomas A. Henzinger, and Orna Kupferman introduce logics for specifying strategic abilities in open systems. Selective path quantifiers describe outcomes that coalitions can enforce within concurrent game structures (Journal of the ACM, 2002; expanded journal version of a 1997 conference paper).
 
 - **[MCMAS: A Model Checker for the Verification of Multi-Agent Systems](https://www.doc.ic.ac.uk/~alessio/papers/09/CAV-AL%2B.pdf)**: Alessio Lomuscio, Hongyang Qu, and Franco Raimondi present a symbolic model checker for temporal, epistemic, cooperation, and correctness properties. Verification operates on formal interpreted-system models of agents and their environment (CAV, 2009).
