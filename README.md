@@ -2444,6 +2444,8 @@
 
 - **[Agentic AI Benchmarks and Applications for Enterprise Tasks (AABA4ET)](https://marscod.github.io/AABA4ET.NeurIPS.2026/)**: A workshop series on enterprise-agent evaluation, applications, safety, and multi-agent planning and orchestration. Its first edition was held at AAAI 2026, with a second scheduled at NeurIPS 2026.
 
+- **[Agents in the Wild](https://agentwild-workshop.github.io/)**: A workshop series on agent safety, security, evaluation, and multi-agent coordination. Editions were held at ICLR and ICML in 2026, with a third scheduled at NeurIPS 2026.
+
 ### Communities and summer schools
 
 - **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
