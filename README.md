@@ -2399,6 +2399,7 @@
 - **[COLM](https://colm.cc/)**: The Conference on Language Modeling includes language-model interaction, multi-agent learning, reasoning, planning, tool use, and evaluation.
 - **[ICAPS](https://www.icaps-conference.org/)**: The International Conference on Automated Planning and Scheduling includes research on distributed and multi-agent planning, scheduling, and plan execution.
 - **[KR](https://kr.org/)**: The International Conference on Principles of Knowledge Representation and Reasoning includes research on reasoning in multi-agent systems, knowledge, beliefs, actions, and change.
+- **[Hybrid Human-Artificial Intelligence (HHAI)](https://hhai-conference.org/2026/)**: An international conference series on human–AI collaboration, including co-learning, co-creation, planning, decentralized systems, and responsible interaction. Its scope includes conversational agents, robots, and multi-agent systems.
 - **[COMMA](https://comma.csc.liv.ac.uk/)**: The biennial International Conference on Computational Models of Argument covers computational argumentation, including agent dialogue, negotiation, coordination, and coalition formation.
 - **[EUMAS](https://euramas.github.io/eumas2026/)**: The European Conference on Multi-Agent Systems provides a forum for theoretical and applied research on autonomous agents and multi-agent systems.
 - **[PRIMA](https://link.springer.com/conference/prima)**: The International Conference on Principles and Practice of Multi-Agent Systems publishes research on multi-agent foundations, methods, and applications.
