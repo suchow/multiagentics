@@ -2201,6 +2201,7 @@
 - **[Ulle Endriss](https://staff.fnwi.uva.nl/u.endriss/)**: University of Amsterdam; leads the COMSOC Group, with research on computational social choice, formal methods for multi-agent systems, and knowledge representation.
 - **[Felix Brandt](https://www.professoren.tum.de/en/brandt-felix)**: Technical University of Munich; research on mathematical and computational foundations of autonomous-agent interaction, algorithmic game theory, and computational social choice.
 - **[Reshef Meir](https://reshef.net.technion.ac.il/)**: Technion; research on computational game theory, strategic behavior, and mechanism design for rational and bounded-rational agents.
+- **[Inbal Talgam-Cohen](https://www.inbaltalgam.com/)**: Tel Aviv University; research on algorithmic game theory, contract design, and incentives in learning and AI systems.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
@@ -2259,6 +2260,7 @@
 - **[Ana Bazzan](https://anabazzan.github.io/)**: Visiting researcher at the University of São Paulo; research on multi-agent reinforcement learning, game-theoretic coordination, agent-based simulation, and urban mobility.
 - **[Ann Nowé](https://ai.vub.ac.be/team/ann-nowe/)**: Vrije Universiteit Brussel; research on multi-agent and multi-criteria reinforcement learning, including transparency and formal verification of RL policies.
 - **[Shie Mannor](https://rlrl.net.technion.ac.il/shie-mannor/)**: Technion; research on reinforcement learning, learning in multi-agent systems, stochastic and dynamic games, and decision-making under uncertainty.
+- **[Tatjana Chavdarova](https://chavdarova.github.io/)**: TU Wien; leads the Game-Theoretic Machine Learning group, with research on learning in games, multi-agent reinforcement learning, and mechanism design.
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
 - **[Jakob Foerster](https://www.jakobfoerster.com/)**: University of Oxford (BOLD) and Meta FAIR; deep multi-agent reinforcement learning.
 - **[Natasha Jaques](https://natashajaques.ai/)**: University of Washington / Google DeepMind; social reinforcement learning.
