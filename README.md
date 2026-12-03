@@ -1797,6 +1797,8 @@
 
 - **[When Transparency Backfires: Corruption in Cooperative Multi-Agent Systems](https://arxiv.org/abs/2611.39305)**: Razan Baltaji and Lav R. Varshney study transfers, leader sanctions, and disclosure in repeated public-goods games with agents instructed to maximize payoffs. Experiments use two models in five-player, fifteen-round groups, including a scripted free-rider condition. Disclosure jointly reveals contributions, leader-directed offers, acceptance decisions, and fines (2026 preprint).
 
+- **[Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance](https://arxiv.org/abs/2612.03493)**: He and Yu specify hard policies, delegated permissions, defeasible preferences, and post-action obligations across agent reasoning and execution components. Evaluation combines bounded verification, local execution scenarios, and replay of retained LLM interaction logs (2026 preprint).
+
 ### Social simulation and negotiation
 
 - **[Generative Agents: Interactive Simulacra of Human Behavior](https://research.google/pubs/generative-agents-interactive-simulacra-of-human-behavior/)**: Park et al. populate a sandbox town with LLM agents that remember, reflect, and plan to produce believable individual and emergent social behavior (UIST, 2023; [preprint](https://arxiv.org/abs/2304.03442)).
