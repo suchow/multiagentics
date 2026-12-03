@@ -2205,6 +2205,7 @@
 - **[Nick Jennings](https://www.lboro.ac.uk/services/vco/smt/vc-prof-jennings/)**: Research on agent-based computing and engineering systems containing humans and software agents in open, dynamic environments.
 - **[Milind Tambe and Teamcore](https://seas.harvard.edu/person/milind-tambe)**: Research on multiagent reasoning, game theory, reinforcement learning, and resource allocation for public health, conservation, and security.
 - **[Katia Sycara](https://www.ri.cmu.edu/ri-faculty/katia-sycara/)**: Research on multi-agent systems, human–robot interaction, adversarial reasoning, and negotiation.
+- **[Liz Sonenberg](https://acems.org.au/our-people/liz-sonenberg)**: University of Melbourne; work on foundations of agent-based teamwork, socially oriented software agents, and computational models of human decision-making.
 - **[Barbara J. Grosz](https://grosz.seas.harvard.edu/)**: Harvard University; research on collaborative planning, multi-agent teamwork, natural-language dialogue, and human–computer interaction.
 - **[Victor Lesser](https://www.cics.umass.edu/about/directory/victor-lesser)**: University of Massachusetts Amherst, Distinguished Professor Emeritus; research on multi-agent systems, distributed AI, and the control and organization of complex AI systems.
 - **[Munindar P. Singh](https://www.csc2.ncsu.edu/faculty/mpsingh/mps/)**: North Carolina State University; research on multiagent communication protocols, social commitments, and sociotechnical systems.
@@ -2213,6 +2214,7 @@
 - **[Alessandro Ricci](https://www.unibo.it/sitoweb/a.ricci/research)**: University of Bologna; research on agent-oriented programming, coordination models and infrastructure, environments for BDI agents, and agent-based simulation.
 - **[Mehdi Dastani](https://research-portal.uu.nl/en/persons/mehdi-dastani/)**: Utrecht University; research on multi-agent programming languages, formal reasoning about agents, agent-based social simulation, and norm enforcement.
 - **[Jomi F. Hübner](https://jomifred.github.io/)**: Federal University of Santa Catarina; research on agent programming languages, organizational and normative models, and multi-agent programming frameworks, including Jason and JaCaMo.
+- **[Koen Hindriks](https://vu.nl/nl/onderzoek/wetenschappers/koen-hindriks)**: Vrije Universiteit Amsterdam; research on cognitive agent programming, conversational agents, social robotics, and human–AI interaction.
 - **[Michael Winikoff](https://people.wgtn.ac.nz/michael.winikoff/about)**: Victoria University of Wellington; research on agent-oriented software engineering, programming languages, logic, and formal methods, including the Prometheus methodology.
 - **[Lin Padgham](https://www.ifaamas.org/memoriam.html)**: RMIT University researcher, deceased in 2026; work on agent-oriented software engineering, the Prometheus methodology, BDI agents, and agent-based evacuation simulation.
 - **[Luc Steels](https://www.upf.edu/web/icrea-luc-steels)**: Research on theoretical models of language evolution and communication experiments with populations of virtual agents and robots.
