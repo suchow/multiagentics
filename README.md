@@ -2348,6 +2348,7 @@
 - **[Autonomous Robots](https://link.springer.com/journal/10514)**: A journal on computational methods for autonomous robotic systems, including multi-robot systems, learning and adaptation, planning, and sensing.
 
 - **[IEEE Transactions on Robotics (T-RO)](https://www.ieee-ras.org/publications/t-ro/)**: A robotics journal covering theory, design, algorithms, and experiments, including networked robots, cooperative manipulation, and multiple mobile robot systems.
+- **[IEEE Transactions on Control of Network Systems (TCNS)](https://www.ieeecss.org/publication/transactions-control-network-systems)**: A journal on distributed and networked decision and control systems, including multi-agent coordination, distributed learning and optimization, collective behavior, and control with communication constraints.
 
 - **[The International Journal of Robotics Research (IJRR)](https://journals.sagepub.com/home/ijr)**: A multidisciplinary robotics journal publishing research on planning, perception, control, and robot systems, including multi-robot task allocation and coordination.
 - **[Collective Intelligence (journal)](https://journals.sagepub.com/home/col)**: An open-access journal co-published by Sage and ACM, in collaboration with Nesta, on collective intelligence and performance across disciplines and scales.
