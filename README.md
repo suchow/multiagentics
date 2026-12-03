@@ -2450,6 +2450,8 @@
 
 - **[Who Verifies the Agents? Toward Reliable Agent Development](https://verify-agents-workshop.github.io/)**: A NeurIPS 2026 workshop on verifier robustness, environment-grounded evaluation, and heterogeneous verification signals, including multi-agent systems and human oversight.
 
+- **[Interpreting Agent Behavior (IAB)](https://iab-agents.github.io/)**: A NeurIPS 2026 workshop on interpreting agent execution traces, human oversight, and human–agent interaction, including behavior in multi-agent systems.
+
 ### Communities and summer schools
 
 - **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
