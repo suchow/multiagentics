@@ -2303,6 +2303,8 @@
 - **[Department of Collective Behavior (MPI-AB)](https://www.ab.mpg.de/couzin)**: Iain Couzin’s group at the Max Planck Institute of Animal Behavior studies collective animal behavior through experiments and theoretical models, including information transfer and coordinated group action.
 
 - **[IIIA-CSIC Multiagent Systems group](https://www.iiia.csic.es/es/research/grupos-de-investigacion/sistemas-multiagente/)**: Research on computational negotiation, coordination and organization, trust and reputation, optimization, and human-centered multi-agent systems.
+
+- **[Pervasive Software Lab](https://pslab-unibo.github.io/)**: A University of Bologna group studying aggregate computing, multi-agent systems engineering, simulation, and digital twins, with tools including Alchemist and Protelis.
 - **[TU Delft Sequential Decision Making](https://research.tudelft.nl/en/organisations/sequential-decision-making/)**: Research on planning and reinforcement learning under uncertainty, including multiagent planning, interactive learning, and coordination.
 - **[Intelligent Systems Lab (ISLa)](https://isla-lab.github.io/)**: A University of Verona group studying multi-agent coordination, reinforcement learning, planning under uncertainty, and multi-agent path finding.
 - **[DFKI Agents and Simulated Reality](https://www.dfki.de/en/web/research/research-departments/agents-and-simulated-reality)**: Research on distributed and hybrid planning, model-driven multiagent systems, semantic technologies, and coordination of data and services.
