@@ -2202,6 +2202,8 @@
 - **[Felix Brandt](https://www.professoren.tum.de/en/brandt-felix)**: Technical University of Munich; research on mathematical and computational foundations of autonomous-agent interaction, algorithmic game theory, and computational social choice.
 - **[Reshef Meir](https://reshef.net.technion.ac.il/)**: Technion; research on computational game theory, strategic behavior, and mechanism design for rational and bounded-rational agents.
 - **[Inbal Talgam-Cohen](https://www.inbaltalgam.com/)**: Tel Aviv University; research on algorithmic game theory, contract design, and incentives in learning and AI systems.
+- **[Nicole Immorlica](https://www.microsoft.com/en-us/research/people/nicimm/)**: Yale University and Microsoft Research; research on economics and computation, auction and market design, and social networks.
+- **[Brendan Lucier](https://www.microsoft.com/en-us/research/people/brlucier/)**: Microsoft Research; research on game theory, algorithms, market design, and strategic behavior in online platforms.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
