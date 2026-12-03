@@ -152,6 +152,8 @@
 
 - **[Fair Division and Collective Welfare](https://mitpress.mit.edu/9780262134231/fair-division-and-collective-welfare/)**: Hervé Moulin examines axiomatic approaches to fair division and collective welfare, including utilitarian, Nash, and leximin criteria, voting, the Shapley value, and resource allocation (MIT Press, 2003; publisher description).
 
+- **[Fair division of indivisible goods: Recent progress and open questions](https://eprints.gla.ac.uk/301939/1/301939.pdf)**: Amanatidis et al. survey algorithms and fairness relaxations for allocating indivisible goods, primarily under nonnegative additive valuations. Topics include envy-freeness up to one or any good, maximin share, efficiency, and truthfulness. The research outlook reflects the literature in 2023 (Artificial Intelligence, 2023).
+
 - **[Rules of Encounter: Designing Conventions for Automated Negotiation among Computers](https://mitpress.mit.edu/9780262181594/rules-of-encounter/)**: Rosenschein and Zlotkin study interaction protocols for autonomous agents with different goals through game-theoretic models of negotiation (MIT Press, 1994).
 
 - **[Strategic Negotiation in Multiagent Environments](https://mitpress.mit.edu/9780262112642/strategic-negotiation-in-multiagent-environments/)**: Sarit Kraus develops strategic negotiation methods for self-interested agents using game theory, economic models, and AI techniques (MIT Press, 2001).
