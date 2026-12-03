@@ -2406,6 +2406,8 @@
 - **[COORDINATION](https://www.discotec.org/2026/coordination.html)**: The International Conference on Coordination Models and Languages studies models, languages, architectures, and tools for distributed coordination, including agent systems, swarms, and collective intelligence.
 
 - **[ACSOS](https://acsos.github.io/)**: The IEEE International Conference on Autonomic Computing and Self-Organizing Systems covers self-adaptation, self-organization, and autonomic computing, including distributed systems and emergent collective behavior. It formed in 2020 through the merger of ICAC and SASO.
+- **[Human-Agent Interaction (HAI)](https://hai-conference.net/conferences/)**: An international conference series on interaction between people and artificial agents, including robots and virtual agents. Topics include human–AI teaming, multi-agent interaction, trust, delegation, control, and social simulation.
+
 - **[Human-Robot Interaction (HRI)](https://humanrobotinteraction.org/)**: The ACM/IEEE International Conference on Human-Robot Interaction brings together robotics, AI, human-computer interaction, and social and behavioral sciences. It publishes technical, design, theoretical, and user-study research on interaction between people and robots.
 - **[CoRL](https://www.corl.org/)**: The Conference on Robot Learning studies machine learning for robotics, including reinforcement learning, planning, control, and human–robot interaction.
 - **[RLC](https://rl-conference.cc/)**: The Reinforcement Learning Conference covers reinforcement-learning theory and methods, including cooperative, competitive, and self-play multi-agent learning.
