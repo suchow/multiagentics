@@ -2514,7 +2514,7 @@
 - **[IEEE RAS Technical Committee on Multi-Robot Systems](https://www.ieee-ras.org/multi-robot-systems/)**: A research community spanning multi-robot control, coordination, cooperation, estimation, perception, and interaction.
 - **[IEEE SMC Technical Committee on Distributed Intelligent Systems](https://www.ieeesmc.org/technical-activities/systems-science-and-engineering/distributed-intelligent-systems/)**: A research community for collaborative multi-agent systems, including agent architectures, simulation, optimization, and human–machine collaboration.
 - **[European Agent Systems Summer School (EASSS)](https://euramas.github.io/past-events.html)**: EURAMAS’s recurring school offers courses and research exchange across theoretical and practical aspects of autonomous agents and multi-agent systems.
-- **[Cooperative AI Summer School](https://www.cooperativeai.com/summer-school/summer-school-2025)**: A residential program run by the Cooperative AI Foundation for students and early-career researchers entering the field; the link describes the 2025 edition.
+- **[Cooperative AI Summer School](https://www.cooperativeai.com/post/cooperative-ai-summer-school-2026-event-recap)**: A Cooperative AI Foundation program for early-career researchers and professionals, combining talks, poster sessions, and practical project work. The linked 2026 recap links to recordings and describes research on cooperation, institutions, and multi-agent evaluation.
 
 ### Competitions and past contests
 
