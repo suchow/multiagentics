@@ -2274,6 +2274,7 @@
 
 ### Agent safety and social intelligence researchers
 
+- **[Virginia Dignum](https://www.umu.se/en/staff/virginia-dignum/)**: Umeå University; research on responsible AI, formal models of agent organizations and social interaction, and human–agent teamwork.
 - **[Maarten Sap](https://maartensap.com/)**: Carnegie Mellon University / Allen Institute for AI; social intelligence in language agents (SOTOPIA).
 - **[Mert Cemri](https://people.eecs.berkeley.edu/~mert_cemri/)**: UC Berkeley; multi-agent failure taxonomy (MAST).
 - **[Sara Fish](https://sarafish.com/)**: Harvard University; algorithmic collusion among LLM agents.
