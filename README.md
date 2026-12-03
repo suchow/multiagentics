@@ -134,6 +134,8 @@
 
 - **[From distributed coordination to field calculus and aggregate computing](https://jakebeal.github.io/Publications/JLAMP19-AggregateProgramming-survey.pdf)**: Viroli et al. survey the development of field-based coordination, field calculus, and aggregate computing. They cover formal semantics, reusable coordination components, implementations, and open research directions (Journal of Logical and Algebraic Methods in Programming, 2019).
 
+- **[Ensemble Methods in Machine Learning](https://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf)**: Thomas G. Dietterich reviews classifier ensembles, including Bayesian averaging, bagging, boosting, and error-correcting output codes. This is adjacent background on combining predictions and the role of classifier diversity (Multiple Classifier Systems, 2000).
+
 - **[Swarm Robotics: A Formal Approach](https://link.springer.com/book/10.1007/978-3-032-10584-4)**: Heiko Hamann introduces swarm-system modeling, formal design methods, and collective decision-making, with examples of aggregation, flocking, task allocation, and self-assembly (Springer, 2018; linked second edition, 2026; publisher preview and contents).
 
 - **[Distributed Algorithms](https://groups.csail.mit.edu/tds/distalgs.html)**: Nancy A. Lynch develops automata-based models for distributed algorithms, including consensus, communication, resource allocation, and synchronization. Results are organized by timing assumptions and by shared-memory or message-passing communication (Morgan Kaufmann, 1996).
