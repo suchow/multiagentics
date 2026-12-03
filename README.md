@@ -90,6 +90,8 @@
 
 - **[Topics in Multiagent Learning](https://www.mit.edu/~6.7980/)**: Constantinos Daskalakis and Gabriele Farina’s MIT course provides public lecture notes on equilibria, regret minimization, learning in games, extensive-form games, and equilibrium complexity (Fall 2026).
 
+- **[Prediction, Learning, and Games](https://www.cambridge.org/core/books/prediction-learning-and-games/A05C9F6ABC752FAB8954C885D0065C8F)**: Nicolò Cesa-Bianchi and Gábor Lugosi develop prediction with expert advice, regret analysis, and learning with limited feedback. They connect these methods to repeated games, calibration, and correlated equilibrium (Cambridge University Press, 2006; publisher description and contents).
+
 - **[The Price of Anarchy in Auctions](https://theory.stanford.edu/~tim/papers/jair.pdf)**: Tim Roughgarden, Vasilis Syrgkanis, and Éva Tardos survey smoothness arguments for auction welfare, extensions to incomplete information and no-regret learning, and composition across simultaneous auctions. Guarantees depend on the auction and valuation model; the survey also examines limitations under general bidder preferences (Journal of Artificial Intelligence Research, 2017).
 
 - **[Distributed Control of Robotic Networks: A Mathematical Approach to Motion Coordination Algorithms](https://fbullo.github.io/dcrn/download.html)**: Francesco Bullo, Jorge Cortés, and Sonia Martínez develop distributed algorithms for consensus, rendezvous, connectivity maintenance, deployment, and boundary estimation. Their robotic-network models specify communication, sensing, control, and processing capabilities (Princeton University Press, 2009; free author text).
