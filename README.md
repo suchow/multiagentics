@@ -1773,6 +1773,8 @@
 
 - **[Decomposing and Detecting Shared Error Across Models](https://arxiv.org/abs/2611.38906)**: Matt Gorbett, Sina Shaham, and Suman Jana study shared errors in fixed-claim judgments across 15 models and five datasets. They derive a lower bound using complementary claims, valid when exactly one claim in each pair is true. They compare output verdicts with supervised activation probes; shared-error detection weakens across datasets (2026 preprint).
 
+- **[Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages](https://arxiv.org/abs/2612.05742)**: Wei, Ruan, Jiang, Lan, and Mueller compare LLM review panels with recorded human judgments on 1,404 submissions across six conference editions. Separate experiments examine shared scoring errors, weakness coverage, and changes after rebuttal, discussion, and area-chair decisions. Human judgments serve as the evaluation reference (2026 preprint).
+
 ### Safety, security, and verification
 
 - **[Adversarial Policies: Attacking Deep Reinforcement Learning](https://people.eecs.berkeley.edu/~russell/papers/iclr20-adversarial.pdf)**: Gleave et al. train adversarial opponent policies against fixed, black-box victims in zero-sum simulated robotics games. Opponent actions induce observations that disrupt the victims without directly modifying their inputs (ICLR, 2020).
