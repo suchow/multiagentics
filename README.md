@@ -842,6 +842,7 @@
 
 - **[An analog of the minimax theorem for vector payoffs](https://msp.org/pjm/1956/6-1/pjm-v6-n1-p01-s.pdf)**: David Blackwell characterizes approachable closed convex target sets for average vector payoffs in repeated finite-action games. The model uses bounded payoffs and observed payoff vectors (Pacific Journal of Mathematics, 1956).
 - **[Blackwell Approachability and No-Regret Learning are Equivalent](https://proceedings.mlr.press/v19/abernethy11b.html)**: Jacob Abernethy, Peter L. Bartlett, and Elad Hazan give efficient reductions between Blackwell approachability in repeated vector-payoff games and regret minimization in online linear optimization. They apply the connection to calibrated forecasting under the paper’s convexity and feedback assumptions (COLT, 2011).
+- **[Rate-Preserving Reductions for Blackwell Approachability](https://proceedings.mlr.press/v291/dann25a.html)**: Dann, Mansour, Mohri, Schneider, and Sivan show that earlier approachability-to-regret reductions can lose optimal convergence rates. They give a rate-preserving reduction to improper φ-regret minimization and characterize specified linear reductions to standard regret classes (COLT, 2025).
 
 - **[An Iterative Method of Solving a Game](https://cs.brown.edu/courses/csci1440/labs/2023/lab01/robinson.pdf)**: Julia Robinson proves convergence of Brown’s fictitious-play procedure for empirical mixed strategies in finite two-player zero-sum games (Annals of Mathematics, 1951).
 
