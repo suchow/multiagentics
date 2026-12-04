@@ -2273,6 +2273,8 @@
 - **[Shie Mannor](https://rlrl.net.technion.ac.il/shie-mannor/)**: Technion; research on reinforcement learning, learning in multi-agent systems, stochastic and dynamic games, and decision-making under uncertainty.
 - **[Tatjana Chavdarova](https://chavdarova.github.io/)**: TU Wien; leads the Game-Theoretic Machine Learning group, with research on learning in games, multi-agent reinforcement learning, and mechanism design.
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
+- **[Nicolò Cesa-Bianchi](https://cesa-bianchi.di.unimi.it/index.html)**: University of Milan; research on online learning, sequential decision-making, digital markets, and multi-agent learning.
+- **[Gábor Lugosi](https://bse.eu/people/lugosi-gabor)**: ICREA, Universitat Pompeu Fabra, and Barcelona School of Economics; research on learning theory, online learning, sequential optimization, and game-theoretic learning.
 - **[Kaiqing Zhang](https://kzhang66.github.io/index.html)**: University of Maryland, College Park; research on multi-agent reinforcement learning, game theory, and control.
 - **[Chi Jin](https://sites.google.com/view/cjin/home)**: Princeton University, currently on sabbatical at OpenAI; research on reinforcement learning, multi-agent learning, game theory, and LLM reasoning.
 - **[Jakob Foerster](https://www.jakobfoerster.com/)**: University of Oxford (BOLD) and Meta FAIR; deep multi-agent reinforcement learning.
