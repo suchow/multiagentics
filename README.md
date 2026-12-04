@@ -2212,6 +2212,7 @@
 - **[Brendan Lucier](https://www.microsoft.com/en-us/research/people/brlucier/)**: Microsoft Research; research on game theory, algorithms, market design, and strategic behavior in online platforms.
 - **[Yang Cai](https://cadmy.yale.edu/yang-cai-research-focus)**: Yale University; research on multi-agent learning, algorithmic mechanism design, and information design.
 - **[Nika Haghtalab](https://people.eecs.berkeley.edu/~nika/)**: UC Berkeley; research on collaborative learning, learning in markets, incentive-aware learning, and robust machine learning.
+- **[Eric Mazumdar](https://www.ericmazumdar.com/)**: Caltech; research on learning in games, multi-agent reinforcement learning, and strategic decision-making.
 - **[Lewis Hammond](https://lewishammond.com/)**: Cooperative AI Foundation; multi-agent risk and safety.
 - **[Jesse Clifton](https://longtermrisk.org/author/jesse-clifton/)**: Research on bargaining and AI conflict; trustee of the Cooperative AI Foundation and Center on Long-Term Risk.
 
