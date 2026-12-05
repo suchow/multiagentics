@@ -1667,6 +1667,8 @@
 
 - **[AgentsNet: Coordination and Collaborative Reasoning in Multi-Agent LLMs](https://arxiv.org/abs/2507.08616)**: Grötschla et al. evaluate distributed problem-solving, protocol formation, and communication under network constraints using tasks from distributed systems and graph theory. Experiments include networks of up to 100 agents (2025 preprint).
 
+- **[PingParty: Real-Time Coordination of Embodied Agent Teams](https://arxiv.org/abs/2612.04935)**: Jiang et al. evaluate foundation-model teams in a cooperative platformer and 10- and 25-player World of Warcraft raids. They compare live execution with protocols that pause the world during inference, using structured observations and generative or candidate-scoring controllers. Results depend on the tested serving stack and control interfaces (2026 preprint).
+
 - **[SwarmBench: Can Large Language Models Act as Agent Swarm Orchestrators?](https://aclanthology.org/2026.findings-emnlp.662/)**: Gao et al. evaluate dynamic orchestration through eight tasks and 400 samples targeting decomposition, delegation, and aggregation. Comparisons use a shared scaffold and subagent pool, with task accuracy, timing, monetary cost, and partly LLM-judged process metrics. The orchestrator delegates tool use and task execution to subagents (Findings of EMNLP, 2026).
 
 - **[MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability](https://arxiv.org/abs/2610.04672)**: Chu et al. evaluate protocols, memory, and routing under partial observability across reasoning, scheduling, and game tasks. Deterministic metrics measure performance, communication cost, and cost effectiveness (2026 preprint).
