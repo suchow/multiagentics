@@ -1892,6 +1892,8 @@
 
 - **[SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/b3075b88e583a0e98d8b24338a613060-Abstract-Conference.html)**: Zhou et al. introduce an environment for evaluating social interactions among language agents (ICLR, 2024; [preprint](https://arxiv.org/abs/2310.11667)).
 
+- **[CoopEval: Benchmarking Cooperation-Sustaining Mechanisms and LLM Agents in Social Dilemmas](https://proceedings.mlr.press/v306/tewolde26a.html)**: Tewolde, Zhang, Guzman Piedrahita, Conitzer, and Jin compare repeated play, reputation, mediation, and contracts with action-contingent payments across six LLM configurations. Evaluation uses four primary social dilemmas and a Stag Hunt baseline. Results concern specific mechanism implementations and tested populations; existence of cooperative equilibria does not guarantee that agents select them (ICML, 2026).
+
 - **[Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia](https://arxiv.org/abs/2312.03664)**: Vezhnevets et al. release a library using a Game Master pattern to simulate generative agents grounded in physical, social, or digital space (2023).
 
 - **[AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion](https://arxiv.org/abs/2411.10109v4)**: Park et al. compare person-specific simulations prompted with demographic attributes, personas, surveys, interviews, or combined self-reports from 1,052 U.S. adults. Evaluation measures held-out response accuracy and eight sample-level statistical distortions (2024 preprint; revised 2026).
