@@ -2382,6 +2382,7 @@
 
 - **[Jacob Beal](https://jakebeal.github.io/)**: Research on engineered self-organization, aggregate and spatial computing, and collective behavior through local interactions.
 
+- **[G. Ayorkor Korsah](https://ashesi.edu.gh/faculty-profile/g-ayorkor-korsah-ph-d/)**: Ashesi University; research on robotics planning, multi-robot coordination, and task allocation with dependencies, including the iTax taxonomy.
 - **[Lynne E. Parker](https://eecs.utk.edu/people/lynne-parker/)**: Associate vice chancellor emerita at the University of Tennessee, Knoxville; work on distributed multirobot cooperation, fault detection, robot coalitions, and human–robot teaming.
 - **[Maja Matarić](https://viterbi.usc.edu/directory/faculty/Mataric/Maja)**: University of Southern California; earlier research on adaptive group behavior and distributed multirobot control and learning. Her current research focuses on socially assistive human–robot interaction.
 - **[Francesco Bullo](https://www.engineering.ucsb.edu/people/francesco-bullo)**: University of California, Santa Barbara; research on multi-agent network systems, distributed control, and robotic coordination.
