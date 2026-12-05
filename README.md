@@ -2212,7 +2212,6 @@
 
 - **[A Brief History of Stigmergy](https://static.ias.edu/pitp/archive/2012files/29.pdf)**: Guy Theraulaz and Eric Bonabeau explain coordination through environmental modifications and distinguish quantitative from qualitative stigmergy in social insects (Artificial Life, 1999).
 
-- **[Novel Type of Phase Transition in a System of Self-Driven Particles](https://www.uio.no/studier/emner/matnat/fys/FYS4715/h25/ch3-5_motion/src/vicsek1995.pdf)**: Vicsek et al. model collective motion through constant-speed particles that align with neighboring directions under noise (Physical Review Letters, 1995).
 - **[Social force model for pedestrian dynamics](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.51.4282)**: Dirk Helbing and Péter Molnár model pedestrian motion through desired-velocity, repulsion, and attraction terms. Simulations examine collective crowd patterns under these movement rules (Physical Review E, 1995; [author manuscript archived in 1998](https://arxiv.org/abs/cond-mat/9805244)).
 
 - **[Emergent Behavior in Flocks](https://people.mpi-inf.mpg.de/~mehlhorn/SeminarEvolvability/CuckerSmale.pdf)**: Felipe Cucker and Steve Smale analyze continuous- and discrete-time velocity alignment with distance-decaying influence on a complete weighted graph. Common-velocity convergence depends on model parameters and, in some regimes, initial positions and velocities (IEEE Transactions on Automatic Control, 2007).
