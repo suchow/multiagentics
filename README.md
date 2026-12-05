@@ -878,6 +878,8 @@
 
 - **[Model-Free Opponent Shaping](https://proceedings.mlr.press/v162/lu22d.html)**: Lu et al. formulate opponent shaping as a meta-game in which each step spans an episode of the underlying game. Model-free optimization learns policies that influence opponents’ longer-term learning in the tested games (ICML, 2022).
 
+- **[Proximal Learning With Opponent-Learning Awareness](https://proceedings.neurips.cc/paper_files/paper/2022/hash/a882dab38011264d2ca8dba3cca9faf1-Abstract-Conference.html)**: Zhao, Lu, Grosse, and Foerster address LOLA’s sensitivity to policy parameterization with proximal updates. Ideal updates are invariant when the proximal objectives have unique optima. Practical approximations retain some parameterization sensitivity. Evaluation uses the iterated prisoner’s dilemma and a coin-collection social dilemma, including function approximation and opponent modeling (NeurIPS, 2022).
+
 - **[Computing Approximate Equilibria in Sequential Adversarial Games by Exploitability Descent](https://www.ijcai.org/proceedings/2019/66)**: Lockhart et al. introduce exploitability descent, directly optimizing policies against worst-case opponents in two-player zero-sum imperfect-information games. Evaluation uses four tabular benchmark games and separate function-approximation experiments (IJCAI, 2019).
 
 - **[A General Class of Adaptive Strategies](https://math.huji.ac.il/hart/papers/genadapt.pdf)**: Sergiu Hart and Andreu Mas-Colell characterize potential-based adaptive strategies with vanishing positive average external regret in finite repeated games. The result requires smoothness and directional conditions on the update rule and information sufficient to compute counterfactual payoffs (Journal of Economic Theory, 2001).
