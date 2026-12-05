@@ -2462,6 +2462,9 @@
 
 - **[IIIA-CSIC Multiagent Systems group](https://www.iiia.csic.es/es/research/grupos-de-investigacion/sistemas-multiagente/)**: Research on computational negotiation, coordination and organization, trust and reputation, optimization, and human-centered multi-agent systems.
 
+- **[LIP6 Multiagent Systems Group (SMA)](https://sma.team.lip6.fr/)**: A Sorbonne Université–CNRS group studying multi-agent coordination, negotiation, deliberation, simulation, and agent programming languages and platforms.
+- **[CRIL](https://www.cril.univ-artois.fr/axes/connaissances/)**: A joint Université d’Artois–CNRS laboratory in Lens, France, with research on multi-agent reasoning, belief revision and merging, computational argumentation, and collective decision-making.
+
 - **[Frank Dignum and Socially aware AI](https://www.umu.se/en/research/groups/socially-aware-ai/)**: A Umeå University group studying computational models of norms, practices, and organizations, with applications in social simulation, chatbots, and social robotics.
 
 - **[Pervasive Software Lab](https://pslab-unibo.github.io/)**: A University of Bologna group studying aggregate computing, multi-agent systems engineering, simulation, and digital twins, with tools including Alchemist and Protelis.
