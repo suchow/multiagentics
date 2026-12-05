@@ -2215,6 +2215,7 @@
 - **[Alexander Vezhnevets](https://www.vezhnick.com/)**: Google DeepMind; first author of Concordia’s introductory paper, with research on generative agent-based modeling.
 - **[Allan Dafoe](https://www.allandafoe.com/)**: Google DeepMind; founder of the Centre for the Governance of AI and the Cooperative AI Foundation.
 - **[Edgar A. Duéñez-Guzmán](https://duenez.evolicious.org/)**: Game theory and multi-agent reinforcement learning; contributor to Melting Pot and Concordia.
+- **[Edward Hughes](https://edwardhughes.io/)**: Co-founder and chief scientist at Inherent; research on cooperative AI, cultural evolution of cooperation among LLM agents, and ad hoc human–AI collaboration.
 
 - **[Michael S. Bernstein](https://hci.stanford.edu/msb/)**: Research on social computing, human collaboration, and generative agent simulations.
 - **[Joon Sung Park](https://www.joonsungpark.com/)**: Research on generative agents with memory, reflection, and planning, including simulations grounded in human self-reports.
