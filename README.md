@@ -1874,6 +1874,8 @@
 
 - **[AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion](https://arxiv.org/abs/2411.10109v4)**: Park et al. compare person-specific simulations prompted with demographic attributes, personas, surveys, interviews, or combined self-reports from 1,052 U.S. adults. Evaluation measures held-out response accuracy and eight sample-level statistical distortions (2024 preprint; revised 2026).
 
+- **[Whose Opinions Do Language Models Reflect?](https://proceedings.mlr.press/v202/santurkar23a.html)**: Santurkar et al. introduce OpinionQA, with 1,498 multiple-choice questions from Pew surveys and response distributions for 60 U.S. demographic groups. They evaluate nine language models. Separate demographic-prompting experiments cover 22 groups and 500 questions. This study of survey-response distributions provides adjacent evidence for demographic social simulation (ICML, 2023).
+
 - **[When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses](https://arxiv.org/abs/2612.04885)**: Lukk et al. evaluate demographic persona prompting in three LLMs against 60 questions from ten U.S. and Canadian survey programs. Under their next-token-probability protocol, model answers underperform a survey-average baseline and distort between-group differences. This is adjacent evidence from independent survey responses for assessing personas used in social simulation (2026 preprint).
 
 - **[SOTOPIA-π: Interactive Learning of Socially Intelligent Language Agents](https://aclanthology.org/2024.acl-long.698/)**: Wang et al. train language agents through behavior cloning and self-reinforcement on filtered social interactions, with human and model-based evaluation (ACL, 2024).
