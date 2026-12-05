@@ -2351,6 +2351,7 @@
 
 ### Self-play and negotiation researchers
 
+- **[Tuomas Sandholm](https://www.cs.cmu.edu/~sandholm/)**: Carnegie Mellon University; research on computational game solving, automated negotiation, and mechanism design. His work on imperfect-information games includes Libratus and Pluribus.
 - **[David Silver](https://www.davidsilver.uk/)**: University College London and Ineffable Intelligence; research on reinforcement learning, self-play, and search, including AlphaGo, AlphaZero, and Neural Fictitious Self-Play.
 - **[Noam Brown](https://noambrown.com/)**: OpenAI; self-play, search, and strategic reasoning (CICERO).
 - **[Tim Baarslag](https://homepages.cwi.nl/~baarslag/)**: CWI, Eindhoven University of Technology, and Utrecht University; automated negotiation, cooperative AI, and the ANAC competition.
