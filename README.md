@@ -2154,6 +2154,8 @@
 
 - **[RoCo: Dialectic Multi-Robot Collaboration with Large Language Models](https://arxiv.org/abs/2307.04738)**: Mandi, Jain, and Song combine robot-agent dialogue, waypoint generation, multi-arm motion planning, and environment feedback. Evaluation uses six RoCoBench tasks and selected physical-robot demonstrations (2023 preprint; ICRA, 2024).
 
+- **[Two Body Problem: Collaborative Visual Task Completion](https://arxiv.org/abs/1904.05879)**: Jain et al. train two agents to find and jointly lift a television in AI2-THOR from egocentric visual observations. Their TBONE architecture combines recurrent policies with learned message passing. Experiments vary communication and whether agents can see one another, with evaluation in held-out simulated rooms (CVPR, 2019).
+
 - **[Designing Collective Behavior in a Termite-Inspired Robot Construction Team](https://ssr.princeton.edu/sites/g/files/toruqf2946/files/documents/science2014-termes.pdf)**: Justin Werfel, Kirstin Petersen, and Radhika Nagpal compile target structures into rules for decentralized construction through local sensing and environmental coordination. They demonstrate the approach with three autonomous climbing robots using prefabricated bricks (Science, 2014).
 
 - **[Programmable self-assembly in a thousand-robot swarm](https://ssr.princeton.edu/sites/g/files/toruqf2946/files/documents/science2014-rubenstein.pdf)**: Michael Rubenstein, Alejandro Cornejo, and Radhika Nagpal demonstrate two-dimensional shape formation with 1,024 Kilobots using local communication and distance sensing. Robots receive the target shape in advance, and four manually placed seed robots establish its position and orientation (Science, 2014).
