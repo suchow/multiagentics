@@ -2267,6 +2267,7 @@
 - **[Alessandro Ricci](https://www.unibo.it/sitoweb/a.ricci/research)**: University of Bologna; research on agent-oriented programming, coordination models and infrastructure, environments for BDI agents, and agent-based simulation.
 - **[Mehdi Dastani](https://research-portal.uu.nl/en/persons/mehdi-dastani/)**: Utrecht University; research on multi-agent programming languages, formal reasoning about agents, agent-based social simulation, and norm enforcement.
 - **[Jomi F. Hübner](https://jomifred.github.io/)**: Federal University of Santa Catarina; research on agent programming languages, organizational and normative models, and multi-agent programming frameworks, including Jason and JaCaMo.
+- **[Rafael H. Bordini](https://jason-lang.github.io/)**: Research on BDI agent programming and multi-agent systems. Co-develops Jason, an interpreter for an extended AgentSpeak language with speech-act-based inter-agent communication.
 - **[Koen Hindriks](https://vu.nl/nl/onderzoek/wetenschappers/koen-hindriks)**: Vrije Universiteit Amsterdam; research on cognitive agent programming, conversational agents, social robotics, and human–AI interaction.
 - **[Michael Winikoff](https://people.wgtn.ac.nz/michael.winikoff/about)**: Victoria University of Wellington; research on agent-oriented software engineering, programming languages, logic, and formal methods, including the Prometheus methodology.
 - **[Lin Padgham](https://www.ifaamas.org/memoriam.html)**: RMIT University researcher, deceased in 2026; work on agent-oriented software engineering, the Prometheus methodology, BDI agents, and agent-based evacuation simulation.
@@ -2355,6 +2356,7 @@
 - **[Thomas W. Malone](https://cci.mit.edu/malone/)**: MIT Sloan School of Management; founding director of the MIT Center for Collective Intelligence. Research on collective-intelligence measurement, organizational coordination, and combinations of human and machine intelligence.
 - **[Anita Williams Woolley](https://scholars.cmu.edu/418-anita-woolley/about)**: Carnegie Mellon University’s Tepper School of Business; research on collective intelligence in human teams and human–computer collaboration, including AI support for distributed teamwork.
 - **[Aniket Kittur](https://www.hcii.cmu.edu/people/aniket-kittur)**: Carnegie Mellon University; research on AI-augmented cognition, group sensemaking, and collective intelligence.
+- **[Catholijn M. Jonker](https://www.catholijnjonker.nl/)**: TU Delft and Leiden University; research on human–agent teamwork, automated negotiation, negotiation support, and hybrid intelligence.
 - **[Jeffrey P. Bigham](https://www.cs.cmu.edu/~jbigham/bio.html)**: Carnegie Mellon University; research on interactive systems combining machine learning and real-time crowdsourcing, including accessibility, dialogue systems, and support for crowd workers.
 
 - **[Ana Paiva](https://ana-paiva.com/)**: Instituto Superior Técnico, University of Lisbon, and INESC-ID; research on autonomous social agents and robots that interact and collaborate with humans.
