@@ -291,6 +291,7 @@
 - **[NetLogo](https://www.netlogo.org/)**: An open-source agent-based modeling environment for simulating local interactions and collective patterns in natural and social systems, with a programmable modeling language and a library of example models.
 - **[Mesa](https://mesa.readthedocs.io/stable/)**: An open-source Python framework for agent-based modeling, with agent and model management, spatial components, browser-based visualization, and data collection and analysis tools.
 - **[GAMA](https://gama-platform.org/)**: An open-source platform for spatially explicit agent-based simulation, with the GAML modeling language, GIS data support, visualization, and tools for exploring model parameters.
+- **[FLAME GPU 2](https://github.com/FLAMEGPU/FLAMEGPU2)**: An open-source framework for GPU-accelerated agent-based simulation, with C++ and Python interfaces, agent functions, and message-based interactions. Python requires a compatible NVIDIA GPU and CUDA tooling; limited AMD/ROCm support is available for C++ on Linux.
 
 - **[Alchemist](https://alchemistsimulator.github.io/)**: A simulator for spatially distributed systems, with configurable nodes, communication networks, and environments. It supports aggregate-programming experiments through Protelis and ScaFi integrations.
 
