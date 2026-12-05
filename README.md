@@ -70,6 +70,8 @@
 
 - **[Learning and Games Boot Camp](https://simons.berkeley.edu/workshops/learning-games-boot-camp/schedule)**: A Simons Institute tutorial series with recording links on min-max optimization, learning in games, incentives, econometrics, and multi-agent reinforcement learning (2022).
 
+- **[Computational Game Solving (CMU 15-888)](https://www.cs.cmu.edu/~sandholm/cs15-888F26/)**: Tuomas Sandholm and Ioannis Anagnostides’s Fall 2026 course on imperfect-information games, regret minimization, equilibrium computation, game abstraction, and real-time reasoning. Public materials include lecture slides, notes, and homework.
+
 - **[A Comprehensive Survey of Multiagent Reinforcement Learning](https://csc.csudh.edu/btang/seminar/multiagent/survey1.pdf)**: Bușoniu, Babuška, and De Schutter classify multiagent reinforcement learning across cooperative, competitive, and mixed tasks, distinguishing stability from adaptation as learning goals (2008).
 
 - **[A Survey and Critique of Multiagent Deep Reinforcement Learning](https://arxiv.org/abs/1810.05587)**: Pablo Hernandez-Leal, Bilal Kartal, and Matthew E. Taylor survey deep multiagent reinforcement learning, including adaptations of earlier learning methods, benchmarks, and practical challenges in implementation and computation. The overview covers literature through 2019 (Autonomous Agents and Multi-Agent Systems, 2019; linked revised preprint).
