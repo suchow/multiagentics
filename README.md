@@ -1823,6 +1823,8 @@
 
 ### Safety, security, and verification
 
+- **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
+
 - **[Adversarial Policies: Attacking Deep Reinforcement Learning](https://people.eecs.berkeley.edu/~russell/papers/iclr20-adversarial.pdf)**: Gleave et al. train adversarial opponent policies against fixed, black-box victims in zero-sum simulated robotics games. Opponent actions induce observations that disrupt the victims without directly modifying their inputs (ICLR, 2020).
 
 - **[Architecture Matters for Multi-Agent Security](https://proceedings.mlr.press/v306/hagag26a.html)**: Hagag et al. compare roles, interaction topology, and memory visibility in web-agent systems. Their evaluation separates planning refusal, execution interception, and completed attacks (ICML, 2026).
