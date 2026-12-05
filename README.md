@@ -1874,6 +1874,8 @@
 
 - **[AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion](https://arxiv.org/abs/2411.10109v4)**: Park et al. compare person-specific simulations prompted with demographic attributes, personas, surveys, interviews, or combined self-reports from 1,052 U.S. adults. Evaluation measures held-out response accuracy and eight sample-level statistical distortions (2024 preprint; revised 2026).
 
+- **[When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses](https://arxiv.org/abs/2612.04885)**: Lukk et al. evaluate demographic persona prompting in three LLMs against 60 questions from ten U.S. and Canadian survey programs. Under their next-token-probability protocol, model answers underperform a survey-average baseline and distort between-group differences. This is adjacent evidence from independent survey responses for assessing personas used in social simulation (2026 preprint).
+
 - **[SOTOPIA-π: Interactive Learning of Socially Intelligent Language Agents](https://aclanthology.org/2024.acl-long.698/)**: Wang et al. train language agents through behavior cloning and self-reinforcement on filtered social interactions, with human and model-based evaluation (ACL, 2024).
 
 - **[Deals Among Rational Agents](https://ijcai.org/proceedings/1985/17)**: Jeffrey S. Rosenschein and Michael R. Genesereth formalize communication, offers, and binding promises among agents with different goals. Their payoff-based model considers the current encounter and assumes that agreed joint actions are enforced (IJCAI, 1985).
