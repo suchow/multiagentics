@@ -2325,6 +2325,7 @@
 - **[Peter Stone and LARG](https://www.cs.utexas.edu/~pstone/research.shtml)**: The Learning Agents Research Group studies multiagent learning, ad hoc teamwork, autonomous agents, and robot soccer.
 - **[Stefano V. Albrecht](https://agents-lab.org/stefano-albrecht/)**: Leads the Autonomous Agents Research Group at Nanyang Technological University, studying multi-agent interaction, reinforcement learning, game theory, and decision-making under uncertainty.
 - **[Frans A. Oliehoek](https://www.tudelft.nl/en/staff/f.a.oliehoek/)**: Research on interactive learning, planning under uncertainty, and multiagent systems.
+- **[Matthijs Spaan](https://www.tudelft.nl/en/staff/m.t.j.spaan/)**: TU Delft; research on multi-agent planning and learning under uncertainty, including decentralized POMDPs, ad hoc teamwork, and reinforcement learning.
 - **[Christopher Amato](https://www.khoury.northeastern.edu/people/chris-amato/)**: Research on planning and reinforcement learning in partially observable multi-agent and multi-robot systems.
 - **[Chongjie Zhang](https://engineering.washu.edu/faculty/Chongjie-Zhang.html)**: Research on deep reinforcement learning, multi-agent collaboration, and human–AI interaction.
 - **[Yaodong Yang](https://yangyaodong.com/)**: Research on reinforcement learning, multi-agent systems, game theory, and alignment, including cooperative learning, self-play, and opponent modeling.
