@@ -2624,6 +2624,7 @@
 
 ### Communities and summer schools
 
+- **[Autonomous Agents on the Web Community Group (WebAgents)](https://www.w3.org/community/webagents/)**: A W3C community group exploring architectures and engineering for Web-based multi-agent systems, including Linked Data, Semantic Web integration, and human–agent communities. Its charter emphasizes use cases, implementation experience, and exploratory reports.
 - **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
 - **[European Social Simulation Association (ESSA)](https://essa.eu.org/)**: A research community supporting social simulation through conferences, summer schools, and special interest groups, including a group on language models in agent-based modelling.
 - **[CoMSES Net](https://www.comses.net/)**: A community for computational modelling in the social and ecological sciences, with a library of model code, training resources, and optional code and documentation review.
