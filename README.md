@@ -2269,6 +2269,8 @@
 
 - **[Asuman Ozdaglar](https://mitibm.mit.edu/people/asu-ozdaglar/)**: MIT; research on optimization, game theory, and the analysis of technological, social, and economic multi-agent networks.
 
+- **[Christian Hilbe](https://it-u.at/en/research/professors/christian-hilbe/)**: IT:U; research on evolutionary game theory, repeated games, cooperation, and social behavior through mathematical models, simulations, and behavioral experiments.
+
 ### Classical multi-agent systems researchers
 
 - **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
