@@ -2366,6 +2366,7 @@
 
 - **[Shimon Whiteson and WhiRL](https://whirl.cs.ox.ac.uk/pages/research.html)**: Research on cooperative multi-agent reinforcement learning, including value factorization, credit assignment, exploration, and learned communication. WhiRL became part of BOLD in 2026.
 - **[Peter Stone and LARG](https://www.cs.utexas.edu/~pstone/research.shtml)**: The Learning Agents Research Group studies multiagent learning, ad hoc teamwork, autonomous agents, and robot soccer.
+- **[Josiah Hanna and Prediction and Action Lab](https://pages.cs.wisc.edu/~jphanna/)**: University of Wisconsin–Madison; research on reinforcement learning, data-efficient robot learning, and multi-agent coordination in robot soccer. Hanna leads the lab and advises the university’s RoboCup team.
 - **[Stefano V. Albrecht](https://agents-lab.org/stefano-albrecht/)**: Leads the Autonomous Agents Research Group at Nanyang Technological University, studying multi-agent interaction, reinforcement learning, game theory, and decision-making under uncertainty.
 - **[Frans A. Oliehoek](https://www.tudelft.nl/en/staff/f.a.oliehoek/)**: Research on interactive learning, planning under uncertainty, and multiagent systems.
 - **[Matthijs Spaan](https://www.tudelft.nl/en/staff/m.t.j.spaan/)**: TU Delft; research on multi-agent planning and learning under uncertainty, including decentralized POMDPs, ad hoc teamwork, and reinforcement learning.
