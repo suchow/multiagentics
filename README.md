@@ -2503,6 +2503,7 @@
 - **[ALIFE](https://alife.org/conferences/)**: The Conference on Artificial Life covers self-organization, swarms, stigmergy, evolutionary robotics, and the emergence of cooperation, communication, and social organization.
 - **[EVOLANG](https://evolang.org/)**: The International Conference on the Evolution of Language is an adjacent interdisciplinary venue for language origins and evolution, including mathematical, agent-based, and neural-network models of communication.
 - **[AIIDE](https://aaai.org/conference/aiide-2/)**: AAAI’s conference on Artificial Intelligence and Interactive Digital Entertainment is an adjacent venue for game AI, planning, agent behavior, and interactive simulation.
+- **[IEEE Conference on Games (CoG)](https://cog2026.org/cfp)**: An annual adjacent venue for game-playing AI, player and opponent modeling, and games as algorithm testbeds, with research papers and AI competitions. Its 2026 competitions include cooperative LLM agents in Codenames. The link describes the 2026 edition.
 
 - **[Distributed Artificial Intelligence (DAI)](https://adai.ai/index.html)**: A conference series on distributed AI, including multi-agent systems, distributed learning, and computational game theory.
 - **[ACM PODC](https://www.podc.org/about/)**: The Symposium on Principles of Distributed Computing covers distributed algorithms and systems, including fault tolerance, synchronization, self-organization, game-theoretic approaches, distributed mechanism design, and autonomous agents and robots.
