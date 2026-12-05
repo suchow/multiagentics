@@ -2384,6 +2384,7 @@
 
 - **[Shariq Iqbal](https://shariqiqbal2810.github.io/about.html)**: Research on structured cooperative multi-agent reinforcement learning, including generalization, learning efficiency, and subtask decomposition.
 - **[Bei Peng](https://beipeng.github.io/)**: University of Sheffield; research on deep reinforcement learning, multi-agent systems, interactive machine learning, and curriculum learning.
+- **[Jiachen Yang](https://sites.google.com/view/jiachen-yang/)**: Simular co-founder; research on multi-agent deep reinforcement learning, including learned incentives, cooperative skill discovery, and adaptive mesh refinement.
 
 ### LLM collaboration researchers
 
