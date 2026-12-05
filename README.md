@@ -2301,6 +2301,7 @@
 - **[Natasha Jaques](https://natashajaques.ai/)**: University of Washington / Google DeepMind; social reinforcement learning.
 - **[Marco Baroni](https://www.icrea.cat/community/icreas/23751/marco-baroni/)**: ICREA and Universitat Pompeu Fabra; research on emergent communication among neural agents and language-mediated cooperation.
 - **[Angeliki Lazaridou](https://angelikilazaridou.github.io/)**: Research on emergent multi-agent communication, grounded language learning, and communication with humans in referential games.
+- **[Igor Mordatch](https://www2.eecs.berkeley.edu/Faculty/Homepages/mordatch.html)**: UC Berkeley lecturer; research on multi-agent reinforcement learning, grounded emergent communication, and language-model debate.
 - **[Karl Tuyls](https://www.imec-int.com/en/articles/meet-imec-fellow-karl-tuyls)**: Imec fellow and CTO AI; research on multi-agent AI, game theory, reinforcement learning, and learning in cooperative and competitive environments.
 - **[Eugene Vinitsky](https://www.eugenevinitsky.com/)**: New York University; multi-agent reinforcement learning at scale.
 - **[Dylan Hadfield-Menell](https://people.csail.mit.edu/dhm/)**: MIT CSAIL; cooperative inverse reinforcement learning and alignment.
