@@ -2624,6 +2624,7 @@
 
 ### Communities and summer schools
 
+- **[IEEE Artificial Intelligence Standards Committee (C/AISC)](https://sagroups.ieee.org/ai-sc/)**: An IEEE Computer Society committee developing standards for AI governance and practice. Its agent-related work includes [P3971 on interoperability for scientific intelligent agent systems](https://standards.ieee.org/ieee/3971/12500/), listed as an active standards-development project in December 2026.
 - **[Autonomous Agents on the Web Community Group (WebAgents)](https://www.w3.org/community/webagents/)**: A W3C community group exploring architectures and engineering for Web-based multi-agent systems, including Linked Data, Semantic Web integration, and human–agent communities. Its charter emphasizes use cases, implementation experience, and exploratory reports.
 - **[EURAMAS](https://euramas.github.io/)**: The European Association for Multi-Agent Systems supports the research community through conferences, summer schools, scholarships, and awards.
 - **[European Social Simulation Association (ESSA)](https://essa.eu.org/)**: A research community supporting social simulation through conferences, summer schools, and special interest groups, including a group on language models in agent-based modelling.
