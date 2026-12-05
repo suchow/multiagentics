@@ -2482,6 +2482,7 @@
 ## Funders, programs & RFPs
 
 - **[Cooperative AI Foundation](https://www.cooperativeai.com/foundation)**: A charitable foundation, backed by a philanthropic commitment from Macroscopic Ventures, that funds research aimed at improving the cooperative intelligence of advanced AI systems.
+- **[Cooperative AI PhD Fellowship 2027](https://www.cooperativeai.com/phd-fellowship/2027)**: One year of conference, compute, wellbeing, and productivity support for current PhD students or students starting in 2027 whose research concerns cooperation among AI systems. The call excludes tuition funding and living stipends. Application deadline: December 20, 2026, at 23:59 Anywhere on Earth.
 - **[Schmidt Sciences: AI Agents](https://www.schmidtsciences.org/ai-agents/)**: A pilot program supporting academic and nonprofit researchers studying how multiple AI agents communicate and coordinate with one another.
 - **[DICE: Decentralized Artificial Intelligence through Controlled Emergence (DARPA)](https://www.darpa.mil/research/programs/decentralized-artificial-intelligence-through-controlled-emergence)**: A DARPA program developing theory and algorithms for decentralized coordination and local inference control among collectives of heterogeneous AI agents.
 - **[MATHBAC: Mathematics of Boosting Agentic Communication (DARPA)](https://www.darpa.mil/research/programs/mathbac)**: A 2026 DARPA program developing mathematical frameworks to design and provide guarantees for communication protocols among collectives of AI agents.
