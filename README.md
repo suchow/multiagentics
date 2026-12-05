@@ -2512,6 +2512,7 @@
 ### Workshops
 
 - **[Cooperative AI Workshop](https://www.cooperativeai.com/events)**: The Cooperative AI Foundation’s recurring workshops at NeurIPS and other machine-learning conferences.
+- **[Research on Agent Language Models (REALM)](https://realm-workshop.github.io/2026-emnlp/)**: A workshop series on language-model agents, including agent–agent collaboration, human–agent interaction, planning, evaluation, and safety. Its second edition is listed in the EMNLP 2026 program, with [published proceedings](https://aclanthology.org/volumes/2026.realm-1/).
 - **[Engineering Multi-Agent Systems (EMAS)](https://emas-workshop.github.io/)**: A workshop series on agent architectures, programming languages, platforms, and engineering methods, with editions at AAMAS since 2013.
 - **[Adaptive and Learning Agents (ALA)](https://alaworkshop2026.github.io/)**: A recurring AAMAS workshop on learning and adaptation in single- and multi-agent systems, including reinforcement learning, coordination, communication, and game theory.
 - **[Multi-Agent Learning and Its Opportunities in the Era of Generative AI](https://iclr26-mal-gai.github.io/)**: An ICLR 2026 workshop on LLM-based multi-agent systems, distributed control, generative methods for multi-agent learning, and human–AI interaction.
