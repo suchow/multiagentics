@@ -2100,6 +2100,8 @@
 
 - **[Flocks, Herds, and Schools: A Distributed Behavioral Model](https://www.red3d.com/cwr/papers/1987/boids.html)**: Craig W. Reynolds demonstrates coordinated group motion from independent actors with local perception and simple behavioral rules (SIGGRAPH, 1987).
 
+- **[Novel Type of Phase Transition in a System of Self-Driven Particles](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.75.1226)**: Vicsek, Czirók, Ben-Jacob, Cohen, and Shochet model constant-speed particles with noisy local heading alignment in two dimensions and periodic boundaries. Simulations examine collective directional order as noise and density vary. This is statistical-physics background for collective motion (Physical Review Letters, 1995; [author manuscript](https://arxiv.org/pdf/cond-mat/0611743), uploaded 2006).
+
 - **[Building Cooperative Embodied Agents Modularly with Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/54b8b4e0b4ba4aad112e84f32e3b5dbb-Abstract-Conference.html)**: Zhang et al. introduce CoELA, which combines perception, memory, communication, planning, and execution modules for decentralized embodied cooperation with costly communication. Evaluation uses C-WAH and TDW-MAT and includes a human–agent user study (ICLR, 2024).
 
 - **[Reciprocal n-body Collision Avoidance](https://gamma.cs.unc.edu/ORCA/publications/ORCA.pdf)**: Jur van den Berg, Stephen J. Guy, Ming Lin, and Dinesh Manocha introduce ORCA, which selects robot velocities through local linear programs without inter-agent communication. Its local collision-avoidance conditions assume holonomic motion, exact sensing, feasible velocity constraints, and other robots following the same protocol (Robotics Research, 2011).
