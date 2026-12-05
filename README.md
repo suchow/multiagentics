@@ -897,6 +897,8 @@
 
 - **[The Folk Theorem in Repeated Games with Discounting or with Incomplete Information](https://jmvidal.cse.sc.edu/library/fudenberg86a.pdf)**: Drew Fudenberg and Eric Maskin establish discounted repeated-game equilibrium results for sufficiently patient players under payoff and two-player or full-dimensionality conditions. Separate results concern long finite games with incomplete information (Econometrica, 1986).
 
+- **[Rational Cooperation in the Finitely Repeated Prisoners’ Dilemma](https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/8/36875/files/2023/07/Kreps-Milgrom-Roberts-Wilson.pdf)**: Kreps, Milgrom, Roberts, and Wilson analyze reputation-based cooperation under incomplete information. In one model, a player assigns positive probability to an opponent committed to Tit-for-Tat. Under specified payoff assumptions and undiscounted returns, every sequential equilibrium has a bound on defection rounds independent of the game’s length for fixed prior beliefs (Journal of Economic Theory, 1982).
+
 - **[Algorithmic Mechanism Design](https://www.cs.toronto.edu/~bor/304f16/nisan-ronen-AGT.pdf)**: Noam Nisan and Amir Ronen combine algorithms and payments for optimization with self-interested participants and develop truthful task-scheduling mechanisms. Their formal model uses dominant strategies and quasi-linear utilities (Games and Economic Behavior, 2001).
 
 - **[Counterspeculation, Auctions, and Competitive Sealed Tenders](https://cramton.umd.edu/market-design-papers/vickrey-counterspeculation-auctions-and-competitive-sealed-tenders.pdf)**: William Vickrey analyzes auction rules, including incentives to bid private values when the highest bidder pays the second-highest bid, assuming no bidder collusion (The Journal of Finance, 1961).
