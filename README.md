@@ -2287,6 +2287,8 @@
 
 - **[Michael L. Littman](https://vivo.brown.edu/display/mlittman)**: Brown University; research on reinforcement learning, multi-agent learning, and decision-making under uncertainty.
 - **[Amy Greenwald](https://cs.brown.edu/people/faculty/amy/)**: Brown University; research on multi-agent systems, reinforcement learning, algorithmic game theory, and the dynamics of agent interactions.
+- **[Marc Lanctot](https://mlanctot.info/)**: Research on game-theoretic multi-agent reinforcement learning, equilibrium computation, and search. His work includes OpenSpiel, policy-space response oracles, and Monte Carlo counterfactual regret minimization.
+- **[Rahul Savani](https://www.csc.liv.ac.uk/~rahul/)**: University of Liverpool; research on computational game theory, equilibrium computation, and multi-agent reinforcement learning. Co-leads development of Gambit for computation in finite games.
 - **[Sandip Sen](https://sandip.ens.utulsa.edu/)**: University of Tulsa; research on multi-agent learning, cooperation, trust, and coordination.
 - **[Ana Bazzan](https://anabazzan.github.io/)**: Visiting researcher at the University of São Paulo; research on multi-agent reinforcement learning, game-theoretic coordination, agent-based simulation, and urban mobility.
 - **[Ann Nowé](https://ai.vub.ac.be/team/ann-nowe/)**: Vrije Universiteit Brussel; research on multi-agent and multi-criteria reinforcement learning, including transparency and formal verification of RL policies.
