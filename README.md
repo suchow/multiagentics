@@ -848,6 +848,8 @@
 
 - **[An Iterative Method of Solving a Game](https://cs.brown.edu/courses/csci1440/labs/2023/lab01/robinson.pdf)**: Julia Robinson proves convergence of Brown’s fictitious-play procedure for empirical mixed strategies in finite two-player zero-sum games (Annals of Mathematics, 1951).
 
+- **[A Cognitive Hierarchy Model of Games](https://authors.library.caltech.edu/records/m1hza-6py91)**: Colin F. Camerer, Teck-Hua Ho, and Juin-Kuan Chong model strategic behavior with a Poisson distribution of reasoning levels. Level-zero players randomize uniformly; higher levels best respond to mixtures of lower levels. They compare predictions with human experimental game data. This is background in behavioral game theory for bounded strategic reasoning (The Quarterly Journal of Economics, 2004).
+
 - **[Deep Counterfactual Regret Minimization](https://proceedings.mlr.press/v97/brown19b.html)**: Noam Brown, Adam Lerer, Sam Gross, and Tuomas Sandholm use neural networks to approximate counterfactual regret minimization in unabstracted imperfect-information games. Evaluation uses poker games (ICML, 2019).
 
 - **[Combining Deep Reinforcement Learning and Search for Imperfect-Information Games](https://papers.neurips.cc/paper_files/paper/2020/hash/c61f571dbd2fb949d3fe5ae1608dd48b-Abstract.html)**: Noam Brown, Anton Bakhtin, Adam Lerer, and Qucheng Gong introduce ReBeL, combining self-play reinforcement learning and search in two-player zero-sum imperfect-information games. Evaluation includes heads-up no-limit Texas hold’em (NeurIPS, 2020).
