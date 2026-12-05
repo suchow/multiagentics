@@ -118,6 +118,8 @@
 
 - **[Population Games and Evolutionary Dynamics](https://mitpress.mit.edu/9780262195874/population-games-and-evolutionary-dynamics/)**: William H. Sandholm develops population-game models and deterministic and stochastic evolutionary dynamics, including stability, convergence, and nonconvergence (MIT Press, 2010; publisher description and author contents).
 
+- **[Policy Space Response Oracles: A Survey](https://ijcai.org/proceedings/2024/880)**: Bighashdel, Wang, McAleer, Savani, and Oliehoek survey policy-space response oracles, including their historical roots, strategy exploration, computational efficiency, and applications. They organize methods for selecting and expanding policy populations and discuss open research questions (IJCAI, 2024).
+
 - **[Evolutionary Dynamics of Multi-Agent Learning: A Survey](https://ir.cwi.nl/pub/23776/23776A.pdf)**: Bloembergen, Tuyls, Hennes, and Kaisers survey evolutionary game-theoretic models of multi-agent reinforcement-learning dynamics. They organize work by stateless or multistate environments and discrete or continuous actions, with examples in automated trading and multi-robot collision avoidance (JAIR, 2015).
 
 - **[Distributed Constraint Optimization Problems and Applications: A Survey](https://wyeoh.github.io/assets/pdf/jair-FiorettoPY18.pdf)**: Fioretto, Pontelli, and Yeoh classify DCOP models, solution methods, and applications, including extensions for dynamic and uncertain environments (JAIR, 2018).
