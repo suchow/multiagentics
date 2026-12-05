@@ -2319,6 +2319,7 @@
 - **[Carles Sierra](https://www.iiia.csic.es/~sierra/)**: IIIA-CSIC; research on automated negotiation, auctions, electronic institutions, and agreement technologies for multi-agent systems.
 - **[Cristiano Castelfranchi](https://www.istc.cnr.it/it/people/cristiano-castelfranchi)**: Associate researcher at ISTC-CNR; research on autonomous agency, social norms, trust, delegation, and collective action.
 - **[Pinar Yolum Birbil](https://www.uu.nl/staff/PYolumBirbil)**: Utrecht University; research on multi-agent systems, trust, privacy, and human–AI collaboration.
+- **[Katsumi Inoue](https://research.nii.ac.jp/ig/)**: National Institute of Informatics; research on knowledge representation, reasoning, and machine learning, including logic-based belief diffusion in multi-agent networks. The Inoue Group is part of NII’s Sugiyama Laboratory.
 - **[Makoto Yokoo and the Multi-Agent Laboratory](https://agent.inf.kyushu-u.ac.jp/yokoo-lab/?lang=en&page_id=38)**: Research on distributed constraint reasoning, auctions, matching, and mechanism design for coordinating humans and software agents.
 - **[William Yeoh](https://engineering.washu.edu/faculty/William-Yeoh.html)**: Research on distributed constraint optimization, planning, and scheduling for human-aware agent systems.
 - **[Keith Decker](https://www.cis.udel.edu/people/faculty/keith-decker/)**: University of Delaware; research on multi-agent systems, computational organization design, distributed planning and scheduling, and multi-agent learning.
