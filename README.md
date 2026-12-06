@@ -1376,6 +1376,8 @@
 
 - **[Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2410.02506)**: Zhang et al. introduce AgentPrune, which prunes message-passing graphs to reduce communication overhead in multi-agent systems (2024 preprint; ICLR, 2025).
 
+- **[Bayes-Sufficient Compression Is Not Enough: How Does Communication Help Multi-Agent Systems?](https://arxiv.org/abs/2610.03769)**: Yi Xie, Zhanke Zhou, Yi Fan, Yong Ge, Bo Han, and Bo Liu analyze when compressed messages help bounded LLM receivers, accounting for decoding limits and protocol costs. Evaluation compares communication protocols across six benchmark families and uses fixed-message replay diagnostics. The analysis concerns step-level, protocol-relative effects (NeurIPS, 2026).
+
 - **[Natural Language Does Not Emerge ‘Naturally’ in Multi-Agent Dialog](https://aclanthology.org/D17-1321/)**: Kottur et al. show that high task success in a two-agent Task & Talk reference game can accompany uninterpretable, noncompositional protocols. They examine communication restrictions that encourage compositional structure within that game (EMNLP, 2017).
 
 - **[Emergence of Language with Multi-agent Games: Learning to Communicate with Sequences of Symbols](https://arxiv.org/abs/1705.11192)**: Serhii Havrylov and Ivan Titov train two agents to exchange discrete symbol sequences in a referential game. They compare reinforcement learning with a straight-through Gumbel-softmax relaxation and examine compositionality in the learned protocol (NIPS, 2017).
