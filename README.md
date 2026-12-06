@@ -2509,6 +2509,8 @@
 - **[Kumar Robotics](https://kumarrobotics.org/)**: A group within Penn’s GRASP laboratory studying autonomous ground and aerial robots, bio-inspired collective behavior, and robot swarms.
 - **[Robotic Embedded Systems Laboratory (RESL)](https://uscresl.org/)**: A University of Southern California group studying multi-robot systems and networked robots, with an emphasis on planning, optimization, and environmental monitoring.
 - **[Multi-robot Systems (MRS) group](https://mrs.fel.cvut.cz/)**: A Czech Technical University in Prague group studying multi-robot motion planning, communication, coordination, and stabilization, including aerial robot swarms.
+
+- **[GAMMA Robotics](https://umd-gamma-robotics.github.io/index.html)**: A University of Maryland group with faculty Dinesh Manocha and Ming C. Lin. Its multi-agent research includes crowds, social navigation, swarms, traffic, and autonomous driving, alongside robot learning, simulation, and motion planning.
 - **[Center for Human-Compatible Artificial Intelligence (CHAI)](https://humancompatible.ai/)**: Research on beneficial AI, including learning when autonomous agents should act or request expert assistance.
 - **[MARBLE](https://edinburgh-rl.github.io/)**: Edinburgh’s Multi-Agent, Reinforcement, Behavior and Learning interest group, formerly the Autonomous Agents Research Group; organizes research talks and reading-group meetings.
 
