@@ -2464,6 +2464,7 @@
 - **[Foundations of Cooperative AI Lab (FOCAL)](https://www.cs.cmu.edu/~focal/)**: Vincent Conitzer’s lab develops game-theoretic foundations for cooperation among autonomous AI agents.
 - **[Electronic Marketplaces Laboratory](https://www.cs.cmu.edu/~amem/)**: Tuomas Sandholm’s Carnegie Mellon University group studies equilibrium computation, automated negotiation, market design, combinatorial auctions, and AI for imperfect-information games.
 - **[Prorok Lab](https://www.proroklab.org/)**: Research on decentralized robot coordination, learned communication, multi-agent reinforcement learning, and collective intelligence; develops VMAS and other multi-robot research tools.
+- **[Alcherio Martinoli and DISAL](https://www.epfl.ch/labs/disal/people/team/alcheriomartinoli/)**: EPFL’s Distributed Intelligent Systems and Algorithms Laboratory studies the design, control, modeling, and optimization of distributed systems, including multi-robot teams, sensor and actuator networks, and intelligent vehicles. Martinoli directs the lab.
 - **[Radhika Nagpal’s Self-Organizing Swarms & Robotics Lab](https://ssr.princeton.edu/research)**: A Princeton University group studying decentralized coordination, collective construction, bio-inspired robot collectives, and underwater robot swarms.
 
 - **[Michael Rubenstein](https://users.cs.northwestern.edu/~mrubenst/)**: Northwestern University; research on control and design of multi-robot systems, swarm shape formation, and modular robotics.
