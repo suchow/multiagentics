@@ -144,6 +144,8 @@
 
 - **[Swarm Intelligence: From Natural to Artificial Systems](https://academic.oup.com/book/40811)**: Eric Bonabeau, Marco Dorigo, and Guy Theraulaz connect social-insect coordination with algorithms, multiagent systems, and robotics. Topics include foraging, task allocation, sorting, construction, and cooperative transport (Oxford University Press, 1999).
 
+- **[Artificial Collective Intelligence Engineering: A Survey of Concepts and Perspectives](https://cris.unibo.it/retrieve/fcc3957d-bd8e-4822-bc2f-83d61fb62c31/artl_a_00408_Casadei.pdf)**: Roberto Casadei maps concepts, models, measurement questions, and engineering approaches for artificial collective intelligence. This scoping review emphasizes cyber-physical collectives of interconnected computing devices, potentially including humans (Artificial Life, 2023).
+
 - **[Amorphous Computing](https://ssr.princeton.edu/publications/amorphous-computing)**: Abelson et al. set out a research agenda for programming large collections of unreliable, irregularly placed computing elements through local interactions. They describe biologically inspired methods for spatial organization and pattern formation (Communications of the ACM, 2000).
 
 - **[Aggregate Programming for the Internet of Things](https://jakebeal.github.io/Publications/Computer-AggregateProgramming-2015.pdf)**: Beal, Pianini, and Viroli describe field calculus and building-block APIs for programming collections of spatially distributed devices. They illustrate service composition with crowd-estimation and warning simulations using recorded movement traces (Computer, 2015).
