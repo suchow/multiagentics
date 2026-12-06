@@ -2311,6 +2311,8 @@
 - **[Craig Boutilier](https://research.google/people/craigboutilier/)**: Google; principal scientist researching decision-making under uncertainty, multiagent decision processes, mechanism design, preference elicitation, and social choice.
 - **[Moshe Tennenholtz](https://dds.technion.ac.il/people/academic-staff/moshe-tennenholtz/)**: Technion; research on artificial social systems, learning in strategic environments, program equilibrium, mediated equilibrium, and reputation systems.
 - **[Drew Fudenberg](https://economics.mit.edu/people/faculty/drew-fudenberg)**: MIT; research on learning and equilibrium in games, repeated games, and reputation effects.
+- **[David K. Levine](https://pure.royalholloway.ac.uk/en/persons/david-levine/)**: Royal Holloway, University of London; research on learning in games and dynamic games.
+- **[Sergiu Hart](https://math.huji.ac.il/~hart/)**: Hebrew University of Jerusalem; emeritus professor researching learning and adaptation in games, equilibrium dynamics, and mechanism design.
 - **[H. Peyton Young](https://www.nuffield.ox.ac.uk/people/profiles/peyton-young/)**: Nuffield College, University of Oxford; research on the evolution of social norms and institutions and learning in strategic environments.
 - **[Michael P. Wellman](https://strategicreasoning.org/michael-p-wellman/)**: University of Michigan; empirical game-theoretic analysis and market games.
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
