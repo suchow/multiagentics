@@ -2559,6 +2559,7 @@
 - **[AAMAS (via IFAAMAS)](https://www.ifaamas.org/)**: The International Foundation for Autonomous Agents and Multiagent Systems sponsors the annual AAMAS conference for agents and multi-agent systems research. The [2026 edition](https://cyprusconferences.org/aamas2026/) was held in Paphos, Cyprus.
 - **[Autonomous Agents and Multi-Agent Systems](https://link.springer.com/journal/10458)**: IFAAMAS’s official journal publishes foundational, theoretical, and applied research on autonomous agents and multi-agent systems.
 - **[Swarm Intelligence](https://link.springer.com/journal/11721)**: A journal on decentralized coordination, self-organization, and collective behavior, including biological collectives, swarm robotics, ant colony optimization, and particle swarm optimization.
+- **[Artificial Life (journal)](https://alife.org/publications/)**: The International Society for Artificial Life’s official journal, published by MIT Press. Its research includes stigmergy and artificial collective intelligence, with connections to swarm robotics and distributed systems.
 
 - **[Autonomous Robots](https://link.springer.com/journal/10514)**: A journal on computational methods for autonomous robotic systems, including multi-robot systems, learning and adaptation, planning, and sensing.
 
