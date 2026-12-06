@@ -2337,6 +2337,8 @@
 ### Cooperative AI and game theory researchers
 
 - **[Vincent Conitzer](https://www.cs.cmu.edu/~conitzer/)**: Carnegie Mellon University; directs FOCAL, on game-theoretic foundations of cooperative AI.
+- **[Surbhi Goel](https://www.surbhigoel.com/)**: University of Pennsylvania; research on learning theory, model agreement, collaborative prediction, and interaction protocols for human–AI collaboration.
+- **[Jason Hartline](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/hartline-jason.html)**: Northwestern University; research on algorithmic mechanism design, auction theory, approximation, and decision-theoretic evaluation of human–AI decisions.
 - **[Aaron Roth](https://www.cis.upenn.edu/~aaroth/)**: University of Pennsylvania; research on game theory, mechanism design, learning theory, calibrated forecasting, and collaborative information aggregation.
 - **[Craig Boutilier](https://research.google/people/craigboutilier/)**: Google; principal scientist researching decision-making under uncertainty, multiagent decision processes, mechanism design, preference elicitation, and social choice.
 - **[Moshe Tennenholtz](https://dds.technion.ac.il/people/academic-staff/moshe-tennenholtz/)**: Technion; research on artificial social systems, learning in strategic environments, program equilibrium, mediated equilibrium, and reputation systems.
