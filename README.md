@@ -2601,6 +2601,7 @@
 - **[Artificial Intelligence](https://aij.ijcai.org/)**: A general AI journal publishing research on multi-agent learning, agent modelling, reasoning, planning, and strategic interaction.
 - **[Journal of Machine Learning Research (JMLR)](https://jmlr.org/)**: An open-access journal for machine-learning theory and methods, including multi-agent learning.
 - **[Games and Economic Behavior](https://shop.elsevier.com/journals/games-and-economic-behavior/0899-8256)**: A general-interest journal on game theory and its applications, including strategic interaction among computer algorithms.
+- **[Dynamic Games and Applications](https://link.springer.com/journal/13235)**: A journal on differential, discrete-time, evolutionary, repeated, and stochastic games, with applications in computer science, economics, engineering, and other fields.
 - **[International Journal of Game Theory](https://link.springer.com/journal/182)**: A journal publishing methodological, conceptual, and mathematical research on game theory and its applications.
 - **[IJCAI](https://ijcai.org/all_proceedings/)**: The International Joint Conference on Artificial Intelligence publishes research across AI, including agent-based and multi-agent systems, agent communication, and computational game theory.
 - **[AAAI](https://aaai.org/conference/aaai/)**: The AAAI Conference on Artificial Intelligence publishes theoretical and applied research across AI, including multi-agent learning, planning, and coordination.
