@@ -2294,6 +2294,9 @@
 - **[Edgar A. Duéñez-Guzmán](https://duenez.evolicious.org/)**: Game theory and multi-agent reinforcement learning; contributor to Melting Pot and Concordia.
 - **[Edward Hughes](https://edwardhughes.io/)**: Co-founder and chief scientist at Inherent; research on cooperative AI, cultural evolution of cooperation among LLM agents, and ad hoc human–AI collaboration.
 
+- **[Joshua M. Epstein and the Agent-Based Modeling Laboratory](https://publichealth.nyu.edu/faculty/joshua-epstein)**: New York University; research on complex social dynamics through agent-based modeling, with applications to infectious disease, norms, economic dynamics, and social classes. Epstein is the lab’s founding director.
+- **[Nigel Gilbert and CRESS](https://www.surrey.ac.uk/people/nigel-gilbert)**: University of Surrey; research on computational sociology, agent-based modeling methodology, and public-policy evaluation. Gilbert directs the Centre for Research in Social Simulation.
+
 - **[Michael S. Bernstein](https://hci.stanford.edu/msb/)**: Research on social computing, human collaboration, and generative agent simulations.
 - **[Joon Sung Park](https://www.joonsungpark.com/)**: Research on generative agents with memory, reflection, and planning, including simulations grounded in human self-reports.
 
