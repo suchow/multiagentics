@@ -2330,6 +2330,7 @@
 - **[Liz Sonenberg](https://acems.org.au/our-people/liz-sonenberg)**: University of Melbourne; work on foundations of agent-based teamwork, socially oriented software agents, and computational models of human decision-making.
 - **[Barbara J. Grosz](https://grosz.seas.harvard.edu/)**: Harvard University; research on collaborative planning, multi-agent teamwork, natural-language dialogue, and human–computer interaction.
 - **[Victor Lesser](https://www.cics.umass.edu/about/directory/victor-lesser)**: University of Massachusetts Amherst, Distinguished Professor Emeritus; research on multi-agent systems, distributed AI, and the control and organization of complex AI systems.
+- **[Jiming Liu](https://www.hkbu.edu.hk/en/about/university-officers/professor-liu-jiming.html)**: Hong Kong Baptist University; research on autonomous agents, multi-agent autonomy-oriented computing, Web intelligence, and modeling complex systems.
 - **[Munindar P. Singh](https://www.csc2.ncsu.edu/faculty/mpsingh/mps/)**: North Carolina State University; research on multiagent communication protocols, social commitments, and sociotechnical systems.
 - **[Tim Finin](https://userpages.cs.umbc.edu/finin/)**: University of Maryland, Baltimore County; work on agent communication languages, KQML, knowledge sharing, and semantic policies for distributed agents and services.
 - **[Lalana Kagal](https://people.csail.mit.edu/lkagal/)**: MIT CSAIL; research on semantic policies, decentralized information systems, and automated compliance with social norms and legal rules.
