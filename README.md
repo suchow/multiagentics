@@ -2690,6 +2690,7 @@
 - **[TARK](https://www.cs.cas.cz/tark2027/)**: The Conference on Theoretical Aspects of Rationality and Knowledge covers epistemic logic, bounded rationality, knowledge and action, formal analysis of games, and belief revision.
 - **[ACM Collective Intelligence](https://ci.acm.org/)**: An interdisciplinary conference series on collective behavior and performance, including crowds, swarms, belief formation, human teamwork, and human–AI collaboration.
 - **[HCOMP](https://hcomp.acm.org/)**: The ACM Conference on Human-AI Complementarity and Alignment studies human–AI collaboration, delegation, and hybrid workflows. It builds on the earlier AAAI series on human computation and crowdsourcing.
+- **[CHI](https://chi2026.acm.org/)**: The ACM Conference on Human Factors in Computing Systems is an adjacent human–computer interaction venue. Its 2026 collaborative-systems scope includes groups, teams, crowdsourcing, and the effects of AI and robotics on collaboration.
 - **[CSCW](https://cscw.acm.org/2026/)**: The ACM Conference on Computer-Supported Cooperative Work and Social Computing studies technology supporting human groups, organizations, communities, and networks. It is an adjacent venue for crowdsourcing, collective intelligence, and human coordination.
 - **[GameSec](https://www.gamesec-conf.org/)**: The Conference on Game Theory and AI for Security studies strategic decision-making, adversarial reasoning, mechanism design, and learning for security and privacy.
 
