@@ -2115,6 +2115,8 @@
 
 - **[Groupware and Social Dynamics](https://www.microsoft.com/en-us/research/publication/groupware-social-dynamics/)**: Jonathan Grudin analyzes eight design and evaluation problems in software for human groups through groupware failures and successes. This is adjacent evidence about human collaboration software (Communications of the ACM, 1994).
 
+- **[Brahms: simulating practice for work systems design](https://billclancey.name/IJHCSBrahms.pdf)**: William J. Clancey, Patricia Sachs, Maarten Sierhuis, and Ron van Hoof introduce a multi-agent framework for simulating human work practices involving tools, documents, locations, and communication. Conditional activity rules generate workflow traces from local interactions. Telecom order-processing and circuit-testing models illustrate the approach (International Journal of Human-Computer Studies, 1998).
+
 - **[Plans and Situated Actions: The Problem of Human-Machine Communication](https://assets.cambridge.org/97805213/37397/frontmatter/9780521337397_frontmatter.pdf)**: Lucy A. Suchman examines how human action and communication depend on local social and material circumstances. This is adjacent human–machine interaction theory about the relationship between plans and situated behavior (Cambridge University Press, 1987; publisher frontmatter).
 
 - **[Focal points in pure coordination games: An experimental investigation](https://link.springer.com/article/10.1007/BF01079211)**: Mehta, Starmer, and Sugden test how shared notions of salience guide human coordination in games whose equilibria differ only through strategy labels (Theory and Decision, 1994).
