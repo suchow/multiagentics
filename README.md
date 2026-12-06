@@ -2553,6 +2553,7 @@
 
 - **[Collective Embodied Intelligence Lab](https://www.duffield.cornell.edu/people/kirstin-hagelskjaer-petersen/)**: Kirstin Petersen’s Cornell University group studies the design and coordination of robot collectives, including autonomous construction, human-swarm interaction, and soft robots.
 
+- **[Heiko Hamann](https://heikohamann.de/)**: University of Konstanz; research on swarm robotics, bio-hybrid systems, human–swarm interaction, robot-controller synthesis, and modeling of collective systems.
 - **[Sabine Hauert’s lab](https://hauertlab.com/research/)**: A University of Bristol group studying swarm engineering, including robot coordination for logistics and environmental monitoring, expressive swarms, and human supervisory control.
 - **[Spring Berman and the Autonomous Collective Systems Laboratory](https://faculty.engineering.asu.edu/acs/)**: An Arizona State University group studying the modeling, analysis, and scalable control of multi-robot systems, with connections to biological collective behavior. Berman directs the lab.
 - **[Kumar Robotics](https://kumarrobotics.org/)**: A group within Penn’s GRASP laboratory studying autonomous ground and aerial robots, bio-inspired collective behavior, and robot swarms.
