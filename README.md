@@ -302,6 +302,8 @@
 - **[GAMA](https://gama-platform.org/)**: An open-source platform for spatially explicit agent-based simulation, with the GAML modeling language, GIS data support, visualization, and tools for exploring model parameters.
 - **[FLAME GPU 2](https://github.com/FLAMEGPU/FLAMEGPU2)**: An open-source framework for GPU-accelerated agent-based simulation, with C++ and Python interfaces, agent functions, and message-based interactions. Python requires a compatible NVIDIA GPU and CUDA tooling; limited AMD/ROCm support is available for C++ on Linux.
 
+- **[Menge](https://github.com/MengeCrowdSim/Menge)**: A modular crowd simulator with replaceable components for spatial queries, global path planning, local collision avoidance, and pedestrian behavior. Scene and behavior specifications configure simulations. Its plug-in interface supports new models ([foundational paper](https://collective-dynamics.eu/index.php/cod/article/view/A1), Sean Curtis, Andrew Best, and Dinesh Manocha, Collective Dynamics, 2016).
+
 - **[Alchemist](https://alchemistsimulator.github.io/)**: A simulator for spatially distributed systems, with configurable nodes, communication networks, and environments. It supports aggregate-programming experiments through Protelis and ScaFi integrations.
 
 ## Benchmarks & evaluation
