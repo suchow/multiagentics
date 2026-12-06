@@ -2508,6 +2508,7 @@
 - **[Lillian J. Ratliff](https://faculty.washington.edu/ratliffl/)**: University of Washington; research on game theory, multi-agent learning, optimization, and control.
 - **[Angelia Nedić](https://faculty.engineering.asu.edu/nedich/)**: Arizona State University; research on distributed multi-agent optimization, networked systems dynamics, and equilibrium problems.
 - **[Alex Olshevsky](https://www.bu.edu/eng/profile/alexander-olshevsky/)**: Boston University; research on distributed optimization for machine learning, control of networked multi-agent systems, and reinforcement learning.
+- **[Ali Jadbabaie](https://engineering.mit.edu/people/ali-jadbabaie-2)**: MIT; research on multi-agent coordination and control, distributed optimization, network science, and network economics.
 - **[Jorge Cortés](https://jacobsschool.ucsd.edu/node/3286)**: University of California, San Diego; research on cooperative control, network optimization, distributed decision-making, and multi-agent coordination in robotic, transportation, and power networks.
 - **[Sonia Martínez](https://jacobsschool.ucsd.edu/faculty/profile?id=239)**: University of California, San Diego; research on distributed motion coordination, robotic-network deployment and formation control, distributed estimation, and cooperative robot localization.
 - **[Wei Ren](https://coven.engr.ucr.edu/about/people)**: University of California, Riverside; research on distributed control and networked control systems, including consensus and coordination in multi-agent networks.
