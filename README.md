@@ -2337,6 +2337,7 @@
 ### Cooperative AI and game theory researchers
 
 - **[Vincent Conitzer](https://www.cs.cmu.edu/~conitzer/)**: Carnegie Mellon University; directs FOCAL, on game-theoretic foundations of cooperative AI.
+- **[Aaron Roth](https://www.cis.upenn.edu/~aaroth/)**: University of Pennsylvania; research on game theory, mechanism design, learning theory, calibrated forecasting, and collaborative information aggregation.
 - **[Craig Boutilier](https://research.google/people/craigboutilier/)**: Google; principal scientist researching decision-making under uncertainty, multiagent decision processes, mechanism design, preference elicitation, and social choice.
 - **[Moshe Tennenholtz](https://dds.technion.ac.il/people/academic-staff/moshe-tennenholtz/)**: Technion; research on artificial social systems, learning in strategic environments, program equilibrium, mediated equilibrium, and reputation systems.
 - **[Drew Fudenberg](https://economics.mit.edu/people/faculty/drew-fudenberg)**: MIT; research on learning and equilibrium in games, repeated games, and reputation effects.
@@ -2516,6 +2517,7 @@
 ### Human–AI collaboration and crowdsourcing researchers
 
 - **[Thomas W. Malone](https://cci.mit.edu/malone/)**: MIT Sloan School of Management; founding director of the MIT Center for Collective Intelligence. Research on collective-intelligence measurement, organizational coordination, and combinations of human and machine intelligence.
+- **[Jessica Hullman and Epistemic Decisions Lab](https://www.hullmanlab.northwestern.edu/)**: Northwestern University; research on statistical foundations for multi-agent decisions, human–AI complementarity, explanations, and uncertainty. Hullman directs the lab.
 - **[Kevin Crowston](https://crowston.syr.edu/)**: Syracuse University School of Information Studies; research on organizational coordination, data science teamwork, citizen science, and AI-supported work.
 - **[Anita Williams Woolley](https://scholars.cmu.edu/418-anita-woolley/about)**: Carnegie Mellon University’s Tepper School of Business; research on collective intelligence in human teams and human–computer collaboration, including AI support for distributed teamwork.
 - **[Aniket Kittur](https://www.hcii.cmu.edu/people/aniket-kittur)**: Carnegie Mellon University; research on AI-augmented cognition, group sensemaking, and collective intelligence.
