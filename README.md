@@ -2310,6 +2310,7 @@
 - **[Vincent Conitzer](https://www.cs.cmu.edu/~conitzer/)**: Carnegie Mellon University; directs FOCAL, on game-theoretic foundations of cooperative AI.
 - **[Craig Boutilier](https://research.google/people/craigboutilier/)**: Google; principal scientist researching decision-making under uncertainty, multiagent decision processes, mechanism design, preference elicitation, and social choice.
 - **[Moshe Tennenholtz](https://dds.technion.ac.il/people/academic-staff/moshe-tennenholtz/)**: Technion; research on artificial social systems, learning in strategic environments, program equilibrium, mediated equilibrium, and reputation systems.
+- **[H. Peyton Young](https://www.nuffield.ox.ac.uk/people/profiles/peyton-young/)**: Nuffield College, University of Oxford; research on the evolution of social norms and institutions and learning in strategic environments.
 - **[Michael P. Wellman](https://strategicreasoning.org/michael-p-wellman/)**: University of Michigan; empirical game-theoretic analysis and market games.
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
 - **[Tim Roughgarden](https://www.ias.edu/scholars/tim-roughgarden)**: Institute for Advanced Study; research on algorithmic game theory, auctions, markets, and network games.
