@@ -2304,6 +2304,7 @@
 ### Cooperative AI and game theory researchers
 
 - **[Vincent Conitzer](https://www.cs.cmu.edu/~conitzer/)**: Carnegie Mellon University; directs FOCAL, on game-theoretic foundations of cooperative AI.
+- **[Craig Boutilier](https://research.google/people/craigboutilier/)**: Google; principal scientist researching decision-making under uncertainty, multiagent decision processes, mechanism design, preference elicitation, and social choice.
 - **[Michael P. Wellman](https://strategicreasoning.org/michael-p-wellman/)**: University of Michigan; empirical game-theoretic analysis and market games.
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
 - **[Tim Roughgarden](https://www.ias.edu/scholars/tim-roughgarden)**: Institute for Advanced Study; research on algorithmic game theory, auctions, markets, and network games.
