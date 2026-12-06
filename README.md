@@ -1124,6 +1124,8 @@
 
 - **[Multi-Agent Reinforcement Learning: Independent vs. Cooperative Agents](https://web.mit.edu/16.412j/www/html/Advanced%20lectures/2004/Multi-AgentReinforcementLearningIndependentVersusCooperativeAgents.pdf)**: Ming Tan compares independent learners with agents sharing sensations, episodes, or learned policies and examines learning gains and communication costs (ICML, 1993).
 
+- **[A Complexity Analysis of Cooperative Mechanisms in Reinforcement Learning](https://cdn.aaai.org/AAAI/1991/AAAI91-095.pdf)**: Steven D. Whitehead studies cooperative reinforcement learning through an external critic and learning from observed state–action–reward sequences. His search-time analysis uses zero-initialized Q-learning on restricted deterministic problem-solving tasks with goal-only rewards. Learning by watching assumes accurate observation of the other agents’ experience (AAAI, 1991).
+
 - **[The Dynamics of Reinforcement Learning in Cooperative Multiagent Systems](https://cdn.aaai.org/AAAI/1998/AAAI98-106.pdf)**: Claus and Boutilier compare independent and joint-action learners and study how game structure and exploration affect equilibrium selection in cooperative repeated games (AAAI, 1998).
 
 - **[Mean Field Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v80/yang18d.html)**: Yang et al. approximate population interactions through average neighboring behavior and develop mean-field Q-learning and actor-critic algorithms (ICML, 2018).
