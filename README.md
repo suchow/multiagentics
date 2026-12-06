@@ -300,6 +300,7 @@
 ## Benchmarks & evaluation
 
 - **[MultiAgentBench / MARBLE](https://github.com/ulab-uiuc/MARBLE)**: An ACL 2025 benchmark and framework that evaluates the collaboration and competition of LLM agents across coordination topologies using milestone-based metrics.
+- **[TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate](https://arxiv.org/abs/2605.13909)**: Zhang et al. evaluate 13 LLM agents in bilateral price negotiations against a fixed, history-reactive stochastic counterpart. Programmatic metrics separately assess terminal value, agreement calibration, opponent modelling, and protocol compliance. Oracle references are specific to the simulator’s prior, counterpart policy, horizon, and utility function (2026 preprint; revised June 2026; [project](https://terms-bench.github.io/)).
 
 - **[CooperBench: Why Coding Agents Cannot be Your Teammates Yet](https://arxiv.org/abs/2601.13295)**: Khatua et al. evaluate coordination between coding agents assigned separate features that may conflict, using repository tasks with expert-written tests (2026).
 - **[Collab-Overcooked: Benchmarking and Evaluating Large Language Models as Collaborative Agents](https://aclanthology.org/2025.emnlp-main.249/)**: Sun et al. evaluate communication and adaptation during collaborative task execution in an Overcooked environment (EMNLP, 2025).
