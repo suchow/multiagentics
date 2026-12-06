@@ -2752,6 +2752,8 @@
 
 ### Historical conference series
 
+- **[KIMAS](https://apice.unibo.it/bin/view/Event/Kimas2007)**: A historical IEEE conference on integrating knowledge-intensive multi-agent systems, with topics including collaborative systems, robotics, decision support, and communication. The institutional archive describes its third edition in 2007.
+
 - **[Computational Logic in Multi-Agent Systems (CLIMA)](https://link.springer.com/conference/clima)**: A historical workshop series on logic-based agent representation, programming, reasoning, and verification. The linked proceedings archive includes editions from 2004 through 2014.
 - **[Agreement Technologies (AT)](https://www.agreement-technologies.eu/home)**: A conference series on designing, implementing, and verifying open distributed systems through agreement among computational agents. The official archive lists seven editions from 2012 through 2020.
 - **[Multiagent System Technologies (MATES)](https://link.springer.com/conference/mates)**: A German conference series on agent and multi-agent theory and applications, held from 2003 through 2017. The series has ended; the link provides its proceedings archive.
