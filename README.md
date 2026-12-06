@@ -1126,6 +1126,8 @@
 
 - **[A Complexity Analysis of Cooperative Mechanisms in Reinforcement Learning](https://cdn.aaai.org/AAAI/1991/AAAI91-095.pdf)**: Steven D. Whitehead studies cooperative reinforcement learning through an external critic and learning from observed state–action–reward sequences. His search-time analysis uses zero-initialized Q-learning on restricted deterministic problem-solving tasks with goal-only rewards. Learning by watching assumes accurate observation of the other agents’ experience (AAAI, 1991).
 
+- **[Accelerating Reinforcement Learning through Implicit Imitation](https://jair.org/index.php/jair/article/download/10348/24745)**: Bob Price and Craig Boutilier use observed mentor state transitions in model-based reinforcement learning. They handle identical and differing action capabilities and evaluate prioritized-sweeping variants in simulated navigation tasks. The model assumes noninteracting agent MDPs, known observer rewards, and mappings between fully observable states (JAIR, 2003).
+
 - **[The Dynamics of Reinforcement Learning in Cooperative Multiagent Systems](https://cdn.aaai.org/AAAI/1998/AAAI98-106.pdf)**: Claus and Boutilier compare independent and joint-action learners and study how game structure and exploration affect equilibrium selection in cooperative repeated games (AAAI, 1998).
 
 - **[Mean Field Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v80/yang18d.html)**: Yang et al. approximate population interactions through average neighboring behavior and develop mean-field Q-learning and actor-critic algorithms (ICML, 2018).
