@@ -2308,6 +2308,7 @@
 
 - **[Joshua M. Epstein and the Agent-Based Modeling Laboratory](https://publichealth.nyu.edu/faculty/joshua-epstein)**: New York University; research on complex social dynamics through agent-based modeling, with applications to infectious disease, norms, economic dynamics, and social classes. Epstein is the lab’s founding director.
 - **[Robert L. Axtell](https://science.gmu.edu/directory/robert-axtell)**: George Mason University; research combining large-scale agent-based models with empirical microdata, including firm dynamics, markets, inequality, and policy. Co-author of Growing Artificial Societies.
+- **[Kathleen M. Carley and CASOS](https://www.cmu.edu/casos-center/index.html)**: Carnegie Mellon University; research on social and organizational systems through dynamic network analysis and agent-based modeling. Carley directs the Center for Computational Analysis of Social and Organizational Systems.
 - **[Nigel Gilbert and CRESS](https://www.surrey.ac.uk/people/nigel-gilbert)**: University of Surrey; research on computational sociology, agent-based modeling methodology, and public-policy evaluation. Gilbert directs the Centre for Research in Social Simulation.
 
 - **[Michael S. Bernstein](https://hci.stanford.edu/msb/)**: Research on social computing, human collaboration, and generative agent simulations.
