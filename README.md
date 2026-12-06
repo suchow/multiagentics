@@ -236,6 +236,7 @@
 - **[LlamaIndex](https://github.com/run-llama/llama_index)**: A data framework for LLM applications that includes agent and multi-agent workflow capabilities over user data.
 - **[OpenAI Swarm](https://github.com/openai/swarm)**: An educational, lightweight multi-agent orchestration framework from OpenAI, superseded by the OpenAI Agents SDK.
 - **[Jason](https://jason-lang.github.io/)**: An open-source interpreter for an extended AgentSpeak language, with BDI agent programming, speech-act communication, plan-failure handling, and customizable agent reasoning.
+- **[Jadex Active Components](https://github.com/actoron/jadex)**: A Java framework for distributed applications built from active components with provided and required services. It supports BDI agents and BPMN workflows, with service-based communication across components.
 - **[JaCaMo](https://jacamo-lang.github.io/)**: A multi-agent programming platform integrating Jason agents, CArtAgO environments, and MOISE organizational specifications.
 - **[MCAPL](https://joss.theoj.org/papers/10.21105/joss.00617)**: Louise A. Dennis describes a framework combining the Agent Infrastructure Layer for BDI-language interpreters with the Agent JavaPathFinder model checker. It checks specified linear temporal logic properties of modeled agent programs (JOSS, 2018).
 - **[SPADE](https://spadeagents.eu/)**: An open-source Python multi-agent platform with XMPP messaging, asynchronous agent behaviours, presence notification, and support for FIPA message metadata.
