@@ -1376,6 +1376,8 @@
 
 - **[Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2410.02506)**: Zhang et al. introduce AgentPrune, which prunes message-passing graphs to reduce communication overhead in multi-agent systems (2024 preprint; ICLR, 2025).
 
+- **[XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication](https://arxiv.org/abs/2608.11676)**: Yang et al. map sender context tokens to a receiver vocabulary and use a learned cross-attention bridge over sender hidden states. The method requires internal model access and a separately trained bridge for each model pair and direction. Evaluation covers seven benchmarks and three heterogeneous model pairings; multi-turn latent dialogue is unevaluated (NeurIPS, 2026).
+
 - **[When Do Multi-Agent Systems Help? An Information Bottleneck Perspective](https://arxiv.org/abs/2607.16133)**: Yu et al. model bounded relays between isolated LLM workers as information bottlenecks, separating context reduction from downstream-relevant information loss. They compare shared-context and relay-based prototypes across five benchmarks and three models. Capability and relay-complexity parameters are qualitative assessments (NeurIPS, 2026).
 
 - **[Narrowing the Collaboration Gap, Probably](https://arxiv.org/abs/2610.19215)**: Mirah Shi, Marcel Hussing, Ira Globus-Harris, Natalie Collina, Aaron Roth, and Surbhi Goel compare action messages with probability messages in a synthetic chained-parity model and two-agent, partially observed maze tasks. They train post-hoc calibrators on labeled examples using current and previous probability reports. Evaluation uses trained transformers and pretrained LLMs on small, single-solution mazes (NeurIPS, 2026).
