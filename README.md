@@ -2563,6 +2563,7 @@
 - **[COMMA](https://comma.csc.liv.ac.uk/)**: The biennial International Conference on Computational Models of Argument covers computational argumentation, including agent dialogue, negotiation, coordination, and coalition formation.
 - **[EUMAS](https://euramas.github.io/eumas2026/)**: The European Conference on Multi-Agent Systems provides a forum for theoretical and applied research on autonomous agents and multi-agent systems.
 - **[PRIMA](https://link.springer.com/conference/prima)**: The International Conference on Principles and Practice of Multi-Agent Systems publishes research on multi-agent foundations, methods, and applications.
+- **[WI-IAT](https://wi-consortium.org/WI_conf.php)**: The IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology covers Web intelligence and autonomous agents, including multi-agent systems, distributed reasoning, mechanism design, and self-organization.
 - **[COORDINATION](https://www.discotec.org/2026/coordination.html)**: The International Conference on Coordination Models and Languages studies models, languages, architectures, and tools for distributed coordination, including agent systems, swarms, and collective intelligence.
 
 - **[ACSOS](https://acsos.github.io/)**: The IEEE International Conference on Autonomic Computing and Self-Organizing Systems covers self-adaptation, self-organization, and autonomic computing, including distributed systems and emergent collective behavior. It formed in 2020 through the merger of ICAC and SASO.
