@@ -1376,6 +1376,8 @@
 
 - **[Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2410.02506)**: Zhang et al. introduce AgentPrune, which prunes message-passing graphs to reduce communication overhead in multi-agent systems (2024 preprint; ICLR, 2025).
 
+- **[When Do Multi-Agent Systems Help? An Information Bottleneck Perspective](https://arxiv.org/abs/2607.16133)**: Yu et al. model bounded relays between isolated LLM workers as information bottlenecks, separating context reduction from downstream-relevant information loss. They compare shared-context and relay-based prototypes across five benchmarks and three models. Capability and relay-complexity parameters are qualitative assessments (NeurIPS, 2026).
+
 - **[Narrowing the Collaboration Gap, Probably](https://arxiv.org/abs/2610.19215)**: Mirah Shi, Marcel Hussing, Ira Globus-Harris, Natalie Collina, Aaron Roth, and Surbhi Goel compare action messages with probability messages in a synthetic chained-parity model and two-agent, partially observed maze tasks. They train post-hoc calibrators on labeled examples using current and previous probability reports. Evaluation uses trained transformers and pretrained LLMs on small, single-solution mazes (NeurIPS, 2026).
 
 - **[Bayes-Sufficient Compression Is Not Enough: How Does Communication Help Multi-Agent Systems?](https://arxiv.org/abs/2610.03769)**: Yi Xie, Zhanke Zhou, Yi Fan, Yong Ge, Bo Han, and Bo Liu analyze when compressed messages help bounded LLM receivers, accounting for decoding limits and protocol costs. Evaluation compares communication protocols across six benchmark families and uses fixed-message replay diagnostics. The analysis concerns step-level, protocol-relative effects (NeurIPS, 2026).
