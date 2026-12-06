@@ -2726,6 +2726,9 @@
 
 ### Workshops
 
+- **[Human-AI Complementarity Workshop](https://www.cmu.edu/ai-sdm/research/human-ai-workshop/)**: An annual NSF AI Institute for Societal Decision Making workshop connecting machine learning, decision science, and behavioral science. Its 2026 edition addresses dynamic alignment and complementary human–AI decisions over repeated interactions; the host page links to tutorials, abstracts, and recordings.
+- **[CHI 2026 Workshop on Human-Agent Collaboration](https://chi26workshop-human-agent-collaboration.hailab.io/)**: A workshop on common ground, awareness, mixed-initiative workflows, asynchronous delegation, trust calibration, and failure recovery in human–agent partnerships. The link describes the April 13, 2026 edition at CHI.
+
 - **[Cooperative AI Workshop](https://www.cooperativeai.com/events)**: The Cooperative AI Foundation’s recurring workshops at NeurIPS and other machine-learning conferences.
 - **[Research on Agent Language Models (REALM)](https://realm-workshop.github.io/2026-emnlp/)**: A workshop series on language-model agents, including agent–agent collaboration, human–agent interaction, planning, evaluation, and safety. Its second edition is listed in the EMNLP 2026 program, with [published proceedings](https://aclanthology.org/volumes/2026.realm-1/).
 - **[LM Playschool](https://lm-playschool.github.io/)**: An EMNLP 2026 workshop on language learning through social interaction in collaborative, task-oriented, multi-turn dialogue. It provides [published proceedings](https://aclanthology.org/volumes/2026.lmplayschool-1/) and a shared task evaluating post-trained models on held-out dialogue games relative to their base models.
