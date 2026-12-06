@@ -2316,6 +2316,7 @@
 - **[David K. Levine](https://pure.royalholloway.ac.uk/en/persons/david-levine/)**: Royal Holloway, University of London; research on learning in games and dynamic games.
 - **[Sergiu Hart](https://math.huji.ac.il/~hart/)**: Hebrew University of Jerusalem; emeritus professor researching learning and adaptation in games, equilibrium dynamics, and mechanism design.
 - **[H. Peyton Young](https://www.nuffield.ox.ac.uk/people/profiles/peyton-young/)**: Nuffield College, University of Oxford; research on the evolution of social norms and institutions and learning in strategic environments.
+- **[Brian Skyrms](https://philosophy.stanford.edu/people/brian-skyrms)**: UC Irvine and Stanford University, where he is an emeritus professor; research on evolution and learning in games, signaling, information transfer, and social contracts.
 - **[William H. Sandholm](https://users.ssc.wisc.edu/~whs/)**: University of Wisconsin–Madison researcher, deceased in 2020; work on population games and dynamic models of evolution and learning in games.
 - **[Michael P. Wellman](https://strategicreasoning.org/michael-p-wellman/)**: University of Michigan; empirical game-theoretic analysis and market games.
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
