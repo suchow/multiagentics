@@ -2873,6 +2873,8 @@
 
 - **[Interpreting Agent Behavior (IAB)](https://iab-agents.github.io/)**: A NeurIPS 2026 workshop on interpreting agent execution traces, human oversight, and human–agent interaction, including behavior in multi-agent systems.
 
+- **[Agentic Software Engineering (AAAI-27)](https://agenticse-aaai.github.io/)**: A workshop connecting AI, software engineering, programming languages, formal methods, and research software engineering. Topics include multi-agent coordination, developer–agent collaboration, verification, and evaluation. The official AAAI schedule lists it for February 23, 2027, in Montréal.
+
 ### Communities and summer schools
 
 - **[Agentic AI Foundation (AAIF)](https://aaif.io/about)**: A Linux Foundation community hosting open protocols and software for AI agents, including MCP, Agent2Agent, goose, AGENTS.md, and agentgateway. It supports shared project governance and collaboration across the agent ecosystem.
@@ -2894,6 +2896,8 @@
 - **[European Agent Systems Summer School (EASSS)](https://euramas.github.io/easss2026/)**: EURAMAS’s recurring school offers courses and research exchange across theoretical and practical aspects of autonomous agents and multi-agent systems. The linked 2026 edition provides a tutorial program and preparation materials.
 - **[Workshop-School on Agents, Environments, and Applications (WESAAC)](https://wesaac2024.unb.br/)**: A Brazilian workshop-school with research presentations, tutorials, and short courses on autonomous agents and multi-agent systems. The link describes its 18th edition in 2024 and provides course, programme, and proceedings links.
 - **[Cooperative AI Summer School](https://www.cooperativeai.com/post/cooperative-ai-summer-school-2026-event-recap)**: A Cooperative AI Foundation program for early-career researchers and professionals, combining talks, poster sessions, and practical project work. The linked 2026 recap links to recordings and describes research on cooperation, institutions, and multi-agent evaluation.
+
+- **[Agentic AI Summit 2026](https://rdi.berkeley.edu/events/agentic-ai-summit-2026)**: Berkeley RDI and the Responsible Decentralized Intelligence Foundation hosted this event at UC Berkeley on August 1–2, 2026. The program and recording links cover agent infrastructure, evaluation, security, scientific agent teams, and multi-agent orchestration.
 
 ### Competitions and past contests
 
