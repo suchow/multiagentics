@@ -1501,6 +1501,7 @@
 - **[Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks](https://arxiv.org/abs/2411.04468)**: Fourney et al. present a modular orchestrator-led multi-agent system for open-ended web and file-based tasks (2024).
 
 - **[How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)**: Anthropic's engineering write-up describes an orchestrator-worker architecture in which a lead agent spawns subagents for parallel research (2025).
+- **[Reasoning on Demand for Production Multi-Agent Assistants](https://arxiv.org/abs/2612.06883)**: Rohit Kumar, Eeshan Dhawan, and Prateek Kulkarni compare continuous reasoning, upfront planning, and runtime-triggered LLM checks over the same three specialist agents in a programmatic-advertising assistant. Evaluation uses 400 production-derived queries, with expert consensus scores aided by LLM notes. Campaign modifications remain proposals during evaluation; runtime checks can miss semantically flawed plans (2026 preprint).
 
 - **[ChatDev: Communicative Agents for Software Development](https://aclanthology.org/2024.acl-long.810/)**: Qian et al. organize specialized LLM agents into chat-driven design, coding, and testing phases. A chat chain divides phases into subtasks. Agents request details before responding through a communicative dehallucination procedure (ACL, 2024).
 
