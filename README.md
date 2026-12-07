@@ -2539,6 +2539,7 @@
 - **[Kiril Solovey and Multi-Robot Systems Lab](https://mrstechnion.github.io/)**: Technion; research on planning, control, and coordination for individual robots and multi-robot teams, with applications in autonomous mobility and disaster relief. Solovey leads the lab.
 - **[Stefano V. Albrecht](https://agents-lab.org/stefano-albrecht/)**: Leads the Autonomous Agents Research Group at Nanyang Technological University, studying multi-agent interaction, reinforcement learning, game theory, and decision-making under uncertainty.
 - **[Ronen Brafman](https://cris.bgu.ac.il/en/persons/ronen-brafman/)**: Ben-Gurion University; research on multi-agent and distributed planning, decision-theoretic planning, reinforcement learning, preference modeling, and robotics.
+- **[Carmel Domshlak](https://cyber.technion.ac.il/faculty-members/)**: Technion; research on automated planning, sequential decision-making, multi-agent system design, and planning complexity.
 - **[Frans A. Oliehoek](https://www.tudelft.nl/en/staff/f.a.oliehoek/)**: Research on interactive learning, planning under uncertainty, and multiagent systems.
 - **[Matthijs Spaan](https://www.tudelft.nl/en/staff/m.t.j.spaan/)**: TU Delft; research on multi-agent planning and learning under uncertainty, including decentralized POMDPs, ad hoc teamwork, and reinforcement learning.
 - **[Christopher Amato](https://www.khoury.northeastern.edu/people/chris-amato/)**: Research on planning and reinforcement learning in partially observable multi-agent and multi-robot systems.
