@@ -1977,6 +1977,8 @@
 
 - **[Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance](https://arxiv.org/abs/2612.03493)**: He and Yu specify hard policies, delegated permissions, defeasible preferences, and post-action obligations across agent reasoning and execution components. Evaluation combines bounded verification, local execution scenarios, and replay of retained LLM interaction logs (2026 preprint).
 
+- **[InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems](https://arxiv.org/abs/2612.03110)**: Haotian Zhou studies training-data poisoning of robot policies activated by visible teammate behavior. Evaluation uses π₀-base on five simulated RoboFactory tasks with two to four agents, measuring timing disruption, task failure, and selected defenses. Transfer to physical robots or other policy backbones is unverified (2026 preprint).
+
 ### Social simulation and negotiation
 
 - **[Generative Agents: Interactive Simulacra of Human Behavior](https://research.google/pubs/generative-agents-interactive-simulacra-of-human-behavior/)**: Park et al. populate a sandbox town with LLM agents that remember, reflect, and plan to produce believable individual and emergent social behavior (UIST, 2023; [preprint](https://arxiv.org/abs/2304.03442)).
