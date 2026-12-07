@@ -1919,6 +1919,8 @@
 
 - **[Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages](https://arxiv.org/abs/2612.05742)**: Wei, Ruan, Jiang, Lan, and Mueller compare LLM review panels with recorded human judgments on 1,404 submissions across six conference editions. Separate experiments examine shared scoring errors, weakness coverage, and changes after rebuttal, discussion, and area-chair decisions. Human judgments serve as the evaluation reference (2026 preprint).
 
+- **[Measuring Agents in Production](https://proceedings.mlr.press/v306/pan26a.html)**: Pan et al. examine deployed-agent architectures, human oversight, evaluation, and engineering constraints through 20 case studies and 86 production-or-pilot survey responses. Data were collected from April to November 2025. This is adjacent agent-systems research based on practitioner reports, with participation bias and limited coverage of global deployment practice (ICML, 2026).
+
 - **[Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems](https://arxiv.org/abs/2612.05071)**: Meriem Mastouri, Emna Ksontini, and Amine Barrak compare source-level architectures, repository claims, and container configurations in 443 public Python LangGraph systems with deployment artifacts. Their classification defines agents by model-directed execution control and examines nested agents beyond the outer graph. Findings concern shipped configurations and depend on this definition and selected corpus (2026 preprint).
 
 ### Safety, security, and verification
