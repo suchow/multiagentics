@@ -882,6 +882,8 @@
 
 - **[Multi-Agent Influence Diagrams for Representing and Solving Games](https://people.csail.mit.edu/milch/papers/geb03maids.html)**: Koller and Milch represent noncooperative games with multi-agent influence diagrams and use strategic relevance to decompose equilibrium computation into interacting subgames (Games and Economic Behavior, 2003).
 
+- **[Networks of Influence Diagrams: A Formalism for Representing Agents’ Beliefs and Decision-Making Processes](https://arxiv.org/abs/1401.3426)**: Ya’akov Gal and Avi Pfeffer connect influence-diagram models to represent uncertain, conflicting, and cyclic beliefs about other agents’ decisions, subject to restrictions on self-modeling cycles. Their equilibrium semantics distinguish best-response strategies from modeled behavior. Evaluation uses opponent modeling in repeated rock–paper–scissors (JAIR, 2008; archived 2014).
+
 - **[α-Rank: Multi-Agent Evaluation by Evolution](https://arxiv.org/abs/1903.01373)**: Omidshafiei et al. introduce α-Rank, an evolutionary game-theoretic method for evaluating and ranking interacting agent policies (Scientific Reports, 2019).
 
 - **[Correlated Equilibrium as an Expression of Bayesian Rationality](https://ranger.uta.edu/~weems/NOTES6319/PAPERSTWO/aumann.corrEq.pdf)**: Robert J. Aumann derives correlated equilibrium from Bayesian payoff maximization in a finite information model with a common prior. Each player knows its own action and maximizes conditional expected payoff at every state (Econometrica, 1987).
