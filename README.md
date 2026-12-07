@@ -2514,6 +2514,7 @@
 - **[Dylan Hadfield-Menell](https://people.csail.mit.edu/dhm/)**: MIT CSAIL; cooperative inverse reinforcement learning and alignment.
 - **[Stuart Russell](https://people.eecs.berkeley.edu/~russell/)**: UC Berkeley; directs CHAI, on assistance games and provably beneficial AI.
 - **[Christian Schroeder de Witt](https://wittlab.ai/)**: UCL Computer Science and UCL AI Centre; multi-agent security and covert communication.
+- **[Noah D. Goodman and CoCoLab](https://cocolab.stanford.edu/)**: Stanford University’s Computation & Cognition Lab studies language, reasoning about other minds, and the computational basis of cognition. Methods include probabilistic programming and Bayesian modeling. Goodman is the lab’s principal investigator.
 - **[Max Kleiman-Weiner](http://faculty.washington.edu/maxkw/)**: University of Washington; computational models of cooperation and social learning.
 
 - **[Shimon Whiteson and WhiRL](https://whirl.cs.ox.ac.uk/pages/research.html)**: Research on cooperative multi-agent reinforcement learning, including value factorization, credit assignment, exploration, and learned communication. WhiRL became part of BOLD in 2026.
