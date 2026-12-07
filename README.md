@@ -2412,6 +2412,8 @@
 
 - **[Bo An and the Agent Mediated Intelligence Research Group](https://personal.ntu.edu.sg/boan/index.html)**: Research on multi-agent systems, computational game theory, reinforcement learning, automated negotiation, and resource allocation.
 
+- **[Lones Smith](https://lonessmith.com/research/)**: University of Wisconsin–Madison; research on Bayesian learning, informational herding, game theory, and information economics.
+- **[Peter Norman Sørensen](https://researchprofiles.ku.dk/en/persons/peter-norman-s%C3%B8rensen/)**: University of Copenhagen; research on asymmetric information, herding behavior, and prediction markets.
 - **[Asuman Ozdaglar](https://mitibm.mit.edu/people/asu-ozdaglar/)**: MIT; research on optimization, game theory, and the analysis of technological, social, and economic multi-agent networks.
 
 - **[Christian Hilbe](https://it-u.at/en/research/professors/christian-hilbe/)**: IT:U; research on evolutionary game theory, repeated games, cooperation, and social behavior through mathematical models, simulations, and behavioral experiments.
