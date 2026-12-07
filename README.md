@@ -777,6 +777,8 @@
 
 - **[In Search of an Understandable Consensus Algorithm](https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro)**: Diego Ongaro and John Ousterhout introduce Raft, a replicated-log consensus algorithm organized around leader election, log replication, and safety. Membership changes use overlapping majorities (USENIX ATC, 2014).
 
+- **[Viewstamped Replication Revisited](https://dspace.mit.edu/entities/publication/80846d94-fcd3-40e6-87fb-8d91fe99a5d1)**: Barbara Liskov and James Cowling describe a replicated-service protocol for crash failures. The report covers client requests, replica-failure reorganization, replica recovery, and reconfiguration of membership and fault tolerance. This is an adjacent distributed-systems foundation (MIT technical report, 2012; repository metadata and abstract).
+
 - **[Practical Byzantine Fault Tolerance](https://www.usenix.org/conference/osdi-99/practical-byzantine-fault-tolerance)**: Miguel Castro and Barbara Liskov develop Byzantine-fault-tolerant state-machine replication and evaluate a replicated NFS service. The model requires deterministic service behavior, cryptographic assumptions, and at most f faulty replicas among 3f+1; liveness also requires a delay condition (OSDI, 1999).
 
 - **[Knowledge and Common Knowledge in a Distributed Environment](https://groups.csail.mit.edu/tds/papers/Halpern/JACM90.pdf)**: Halpern and Moses formalize group knowledge and its role in coordinated action, including attainable weaker forms of common knowledge under specified communication and timing models (JACM, 1990).
