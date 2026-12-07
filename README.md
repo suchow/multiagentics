@@ -2405,6 +2405,7 @@
 
 - **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
 - **[Yoav Shoham](https://profiles.stanford.edu/yoav-shoham)**: Stanford University, professor emeritus; research on multi-agent learning, game theory, agent-oriented programming, and logical foundations of multi-agent systems.
+- **[Nancy Lynch and the Theory of Distributed Systems Group](https://www.csail.mit.edu/research/theory-distributed-systems-group)**: MIT CSAIL; research on distributed algorithms, impossibility results, and formal system models. Topics include resource allocation, reliable communication, wireless coordination, and biological distributed algorithms.
 - **[Joseph Y. Halpern](https://www.cs.cornell.edu/home/halpern/)**: Cornell University researcher, deceased in 2026; work on reasoning about knowledge and uncertainty, game and decision theory, causality, and fault-tolerant distributed computing.
 - **[Yoram Moses](https://cris.technion.ac.il/en/persons/yoram-moses/)**: Professor emeritus at Technion; research on knowledge, coordination, distributed systems, and multi-agent systems.
 - **[Moshe Y. Vardi](https://profiles.rice.edu/faculty/moshe-y-vardi)**: Rice University; research on logic, automated reasoning, knowledge in multi-agent systems, and formal verification.
