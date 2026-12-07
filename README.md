@@ -1619,6 +1619,8 @@
 
 - **[ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems](https://arxiv.org/abs/2612.03298)**: Ahmed et al. separate evolutionary search over reusable workflow topologies from scenario-specific refinement of agent roles, prompts, and input-output contracts. Evaluation covers MMLU-Pro, FullStackBench, SciCode, and MATH Level-5, with additional transfer tests (2026 preprint).
 
+- **[When to Use Subagents](https://arxiv.org/abs/2609.19759)**: Yuan et al. introduce SAIGE, which predicts task-dependency boundaries for subagent creation and retrieves information on demand. Evaluation compares task performance and token use on Terminal Bench 2.1, NL2Repo Bench, Deep Research Bench II, and AgentIF-OneDay. Benefits vary with task structure; larger teams and deeper recursion do not consistently help (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
@@ -1914,6 +1916,8 @@
 - **[Decomposing and Detecting Shared Error Across Models](https://arxiv.org/abs/2611.38906)**: Matt Gorbett, Sina Shaham, and Suman Jana study shared errors in fixed-claim judgments across 15 models and five datasets. They derive a lower bound using complementary claims, valid when exactly one claim in each pair is true. They compare output verdicts with supervised activation probes; shared-error detection weakens across datasets (2026 preprint).
 
 - **[Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages](https://arxiv.org/abs/2612.05742)**: Wei, Ruan, Jiang, Lan, and Mueller compare LLM review panels with recorded human judgments on 1,404 submissions across six conference editions. Separate experiments examine shared scoring errors, weakness coverage, and changes after rebuttal, discussion, and area-chair decisions. Human judgments serve as the evaluation reference (2026 preprint).
+
+- **[Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems](https://arxiv.org/abs/2612.05071)**: Meriem Mastouri, Emna Ksontini, and Amine Barrak compare source-level architectures, repository claims, and container configurations in 443 public Python LangGraph systems with deployment artifacts. Their classification defines agents by model-directed execution control and examines nested agents beyond the outer graph. Findings concern shipped configurations and depend on this definition and selected corpus (2026 preprint).
 
 ### Safety, security, and verification
 
