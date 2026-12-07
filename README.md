@@ -2672,10 +2672,12 @@
 - **[AAMAS (via IFAAMAS)](https://www.ifaamas.org/)**: The International Foundation for Autonomous Agents and Multiagent Systems sponsors the annual AAMAS conference for agents and multi-agent systems research. The [2026 edition](https://cyprusconferences.org/aamas2026/) was held in Paphos, Cyprus.
 - **[Autonomous Agents and Multi-Agent Systems](https://link.springer.com/journal/10458)**: IFAAMAS’s official journal publishes foundational, theoretical, and applied research on autonomous agents and multi-agent systems.
 - **[Swarm Intelligence](https://link.springer.com/journal/11721)**: A journal on decentralized coordination, self-organization, and collective behavior, including biological collectives, swarm robotics, ant colony optimization, and particle swarm optimization.
+- **[Adaptive Behavior](https://isab.org/journal/)**: An interdisciplinary journal on adaptive behavior in biological and autonomous artificial systems, including collective and social behavior, communication, signaling, and decision-making. The International Society for Adaptive Behavior’s page links to the journal.
 - **[Artificial Life (journal)](https://alife.org/publications/)**: The International Society for Artificial Life’s official journal, published by MIT Press. Its research includes stigmergy and artificial collective intelligence, with connections to swarm robotics and distributed systems.
 
 - **[Autonomous Robots](https://link.springer.com/journal/10514)**: A journal on computational methods for autonomous robotic systems, including multi-robot systems, learning and adaptation, planning, and sensing.
 
+- **[Robotics and Autonomous Systems](https://shop.elsevier.com/journals/robotics-and-autonomous-systems/0921-8890)**: An Elsevier journal affiliated with the Intelligent Autonomous Systems Society. It publishes theoretical, computational, and experimental work on autonomous robotics, including symbolic and sensory control and learning.
 - **[IEEE Transactions on Robotics (T-RO)](https://www.ieee-ras.org/publications/t-ro/)**: A robotics journal covering theory, design, algorithms, and experiments, including networked robots, cooperative manipulation, and multiple mobile robot systems.
 - **[IEEE Transactions on Control of Network Systems (TCNS)](https://www.ieeecss.org/publication/transactions-control-network-systems)**: A journal on distributed and networked decision and control systems, including multi-agent coordination, distributed learning and optimization, collective behavior, and control with communication constraints.
 
