@@ -1372,6 +1372,8 @@
 
 - **[Learning Multiagent Communication with Backpropagation](https://papers.neurips.cc/paper/2016/hash/55b1927fdafef39c48e5b73b5d61ea60-Abstract.html)**: Sukhbaatar, Szlam, and Fergus introduce CommNet, which jointly learns continuous communication and agent policies for fully cooperative tasks (NeurIPS, 2016).
 
+- **[Multiagent Bidirectionally-Coordinated Nets: Emergence of Human-level Coordination in Learning to Play StarCraft Combat Games](https://arxiv.org/abs/1703.10069)**: Peng et al. introduce BiCNet, with bidirectional recurrent communication in actor and critic networks. Policies use shared observations and local views, with communication before actions. Evaluation uses StarCraft combat scenarios against fixed built-in opponents (2017 preprint; NIPS Emergent Communication Workshop, 2017).
+
 - **[Emergence of Grounded Compositional Language in Multi-Agent Populations](https://cdn.aaai.org/ojs/11492/11492-13-15020-1-2-20201228.pdf)**: Mordatch and Abbeel study discrete compositional communication and nonverbal coordination in a physically situated cooperative environment (AAAI, 2018).
 
 - **[Multi-Agent Cooperation and the Emergence of (Natural) Language](https://arxiv.org/abs/1612.07182)**: Lazaridou, Peysakhovich, and Baroni study learned communication in image referential games and methods for grounding the resulting symbols in natural language (2017).
