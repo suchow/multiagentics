@@ -365,6 +365,7 @@
 - **[AgentOps](https://github.com/AgentOps-AI/agentops)**: Open-source Python SDK for monitoring AI agents, with session replay, LLM cost tracking, and integrations for CrewAI, AG2 (formerly AutoGen), LangChain, and the OpenAI Agents SDK.
 - **[Arize Phoenix](https://github.com/Arize-ai/phoenix)**: AI observability and evaluation tool under Elastic License 2.0, with native OpenTelemetry support for tracing LLM and agent applications.
 - **[Inspect log viewer](https://github.com/UKGovernmentBEIS/inspect_ai)**: The UK AI Security Institute's evaluation framework, including a web-based log viewer for inspecting agent and evaluation transcripts.
+- **[AgentSight](https://github.com/eunomia-bpf/agentsight)**: MIT-licensed observability tool combining native agent-session analysis with eBPF tracing of model traffic, processes, files, and system activity. It provides timelines, process trees, and saved-session reports. System-level eBPF capture requires a supported Linux host and tracing privileges.
 - **[OpenInference](https://github.com/Arize-ai/openinference)**: Specification and instrumentation libraries from Arize that complement OpenTelemetry to standardize tracing of AI applications.
 - **[Weights & Biases Weave](https://github.com/wandb/weave)**: Open-source toolkit from Weights & Biases for logging, tracing, and evaluating LLM application inputs, outputs, and calls.
 - **[Transluce Docent](https://docent.transluce.org)**: Tool from Transluce for searching, clustering, and analyzing long agent transcripts to surface behaviors and failures.
