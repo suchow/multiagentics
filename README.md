@@ -2420,6 +2420,7 @@
 - **[Hagit Attiya](https://hagit.net.technion.ac.il/)**: Technion; research on distributed and concurrent computing, including shared-memory algorithms, synchronization, fault tolerance, and impossibility results.
 - **[Shlomi Dolev](https://www.cs.bgu.ac.il/~dolev/)**: Ben-Gurion University of the Negev; research on distributed computing, self-stabilization, fault tolerance, communication networks, and swarms.
 - **[Joseph Y. Halpern](https://www.cs.cornell.edu/home/halpern/)**: Cornell University researcher, deceased in 2026; work on reasoning about knowledge and uncertainty, game and decision theory, causality, and fault-tolerant distributed computing.
+- **[Ronald Fagin](https://ronfagin.com/papers/500-resume.pdf)**: Retired IBM Fellow; work on reasoning about knowledge, applications of logic, and rank and score aggregation. Co-authored Reasoning about Knowledge. The link is his author CV.
 - **[Yoram Moses](https://cris.technion.ac.il/en/persons/yoram-moses/)**: Professor emeritus at Technion; research on knowledge, coordination, distributed systems, and multi-agent systems.
 - **[Moshe Y. Vardi](https://profiles.rice.edu/faculty/moshe-y-vardi)**: Rice University; research on logic, automated reasoning, knowledge in multi-agent systems, and formal verification.
 - **[Alessio Lomuscio](https://www.doc.ic.ac.uk/~alessio/about.html)**: Imperial College London; research on formal verification of autonomous and multi-agent systems, including swarms and learning-enabled agents. His work addresses temporal, epistemic, and strategic properties.
