@@ -1625,6 +1625,8 @@
 
 - **[When to Use Subagents](https://arxiv.org/abs/2609.19759)**: Yuan et al. introduce SAIGE, which predicts task-dependency boundaries for subagent creation and retrieves information on demand. Evaluation compares task performance and token use on Terminal Bench 2.1, NL2Repo Bench, Deep Research Bench II, and AgentIF-OneDay. Benefits vary with task structure; larger teams and deeper recursion do not consistently help (2026 preprint).
 
+- **[How to Train Your Swarm: Counterfactual Credit for Scalable Communication](https://arxiv.org/abs/2612.10834)**: Xuefei Julie Wang and Yisong Yue introduce CoMO, which post-trains shared-policy agents using message credit derived from other agents’ task rewards. Evaluation covers distributed word counting, LongMemEval, GraphWalks, and unseen BABILong tasks, including selected tests with up to 512 agents and four million input tokens. Training uses one backbone and four-agent groups (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
@@ -1924,6 +1926,8 @@
 - **[Measuring Agents in Production](https://proceedings.mlr.press/v306/pan26a.html)**: Pan et al. examine deployed-agent architectures, human oversight, evaluation, and engineering constraints through 20 case studies and 86 production-or-pilot survey responses. Data were collected from April to November 2025. This is adjacent agent-systems research based on practitioner reports, with participation bias and limited coverage of global deployment practice (ICML, 2026).
 
 - **[Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems](https://arxiv.org/abs/2612.05071)**: Meriem Mastouri, Emna Ksontini, and Amine Barrak compare source-level architectures, repository claims, and container configurations in 443 public Python LangGraph systems with deployment artifacts. Their classification defines agents by model-directed execution control and examines nested agents beyond the outer graph. Findings concern shipped configurations and depend on this definition and selected corpus (2026 preprint).
+
+- **[Full Visibility Makes Agent Swarms Converge Prematurely](https://arxiv.org/abs/2612.10221)**: Cao et al. vary visibility networks in 32-agent coding swarms on an ALE-Bench optimization problem. They measure program lineages, local-grader overfitting, and held-out performance. Additional tests vary graders, tasks, and models. Main conditions have three or four runs each; follow-ups have fewer, limiting generalization (2026 preprint).
 
 ### Safety, security, and verification
 
