@@ -2602,6 +2602,8 @@
 
 - **[Scott E. Page](https://lsa.umich.edu/cscs/people/core-faculty/spage.html)**: University of Michigan; research on diversity in complex social systems, collective intelligence, and institutional design.
 - **[Iyad Rahwan](https://www.rahwan.me/)**: Max Planck Institute for Human Development; machine behavior and cooperative AI.
+
+- **[Joanna J. Bryson](https://www.hertie-school.org/en/research/faculty-and-researchers/profile/person/bryson)**: Hertie School; Professor of Ethics and Technology, researching technology’s effects on human cooperation and the governance of AI and digital systems.
 - **[Andrea Baronchelli](https://www.andreabaronchelli.com/)**: City St George's, University of London; emergence of social conventions in human and LLM populations.
 
 ### Human–AI collaboration and crowdsourcing researchers
