@@ -184,6 +184,8 @@
 
 - **[Machine behaviour](https://www.eva.mpg.de/fileadmin/content_files/ecology/pdfs/Rahwan_et_al_2019_machine_behaviour.pdf)**: Rahwan et al. propose an interdisciplinary research agenda for studying individual machines, interactions among machines, and hybrid human–machine systems. Their review examines collective coordination, environmental context, and technical, legal, and institutional barriers to empirical study (Nature, 2019).
 
+- **[Collective Behavior](https://www.gureckislab.org/publications/GoldstoneGureckisTopics09.pdf)**: Robert L. Goldstone and Todd M. Gureckis compare collective systems through individual motivations, interactions, dynamics, and group outcomes. Cases include crowd judgments, bee swarms, path formation, sports teams, resource use, and online innovation. This is adjacent cognitive-science synthesis, without demonstrated transfer to AI teams (Topics in Cognitive Science, 2009).
+
 - **[An Introduction to Collective Intelligence](https://arxiv.org/abs/cs/9908014)**: David H. Wolpert and Kagan Tumer survey COIN design: assigning rewards to decentralized learning agents against a specified system-wide utility function. Examples include packet routing, leader–follower systems, and the El Farol bar problem (1999 preprint; NASA-ARC-IC-99-63).
 
 - **[Enabling Technology for Knowledge Sharing](https://userpages.cs.umbc.edu/finin/papers/aim91/)**: Neches et al. outline infrastructure for sharing knowledge and reasoning services across systems, including interchange languages, communication protocols, and shared ontologies. The article presents the Knowledge-Sharing Effort’s research agenda (AI Magazine, 1991).
