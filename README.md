@@ -2875,6 +2875,10 @@
 
 - **[Agentic Software Engineering (AAAI-27)](https://agenticse-aaai.github.io/)**: A workshop connecting AI, software engineering, programming languages, formal methods, and research software engineering. Topics include multi-agent coordination, developer–agent collaboration, verification, and evaluation. The official AAAI schedule lists it for February 23, 2027, in Montréal.
 
+- **[WMAC 2027: Measuring Collective Intelligence in Agentic Systems](https://aaai.org/conference/aaai/aaai-27/workshop-program/list/)**: A workshop on diagnostic evaluation of agent collectives, including coordination, communication efficiency, specialization, robustness, and human–AI teams. The official AAAI-27 program schedules it for February 23, 2027, in Montréal.
+
+- **[Agentic Laboratories: Coordinating AI Scientists for Autonomous Physical Experimentation](https://siavashhkh.github.io/agentic-labs-aaai27/)**: A workshop on multi-agent research architectures, planning over shared instruments, embodied execution, verification, and human oversight in physical laboratories. Scheduled with AAAI-27 for February 23, 2027, in Montréal.
+
 ### Communities and summer schools
 
 - **[Agentic AI Foundation (AAIF)](https://aaif.io/about)**: A Linux Foundation community hosting open protocols and software for AI agents, including MCP, Agent2Agent, goose, AGENTS.md, and agentgateway. It supports shared project governance and collaboration across the agent ecosystem.
