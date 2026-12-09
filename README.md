@@ -2614,6 +2614,8 @@
 - **[Nathan McNeese and CU-CHAI](https://www.clemson.edu/centers-institutes/cu-chai/people.html)**: Clemson University; research on human–AI interaction, collaboration, teamwork, and collaborative technologies. McNeese directs the Center for Human-AI Interaction, Collaboration, and Teaming.
 - **[Kevin Crowston](https://crowston.syr.edu/)**: Syracuse University School of Information Studies; research on organizational coordination, data science teamwork, citizen science, and AI-supported work.
 - **[Anita Williams Woolley](https://scholars.cmu.edu/418-anita-woolley/about)**: Carnegie Mellon University’s Tepper School of Business; research on collective intelligence in human teams and human–computer collaboration, including AI support for distributed teamwork.
+
+- **[Robert L. Goldstone](https://psych.indiana.edu/directory/faculty/goldstone-robert.html)**: Indiana University Bloomington; research on collective behavior, decision-making, and computational models of human cognition. His laboratory combines human experiments with computational modeling.
 - **[Aniket Kittur](https://www.hcii.cmu.edu/people/aniket-kittur)**: Carnegie Mellon University; research on AI-augmented cognition, group sensemaking, and collective intelligence.
 - **[Catholijn M. Jonker](https://www.catholijnjonker.nl/)**: TU Delft and Leiden University; research on human–agent teamwork, automated negotiation, negotiation support, and hybrid intelligence.
 - **[Kobi Gal](https://datasciencelab.ise.bgu.ac.il/bio.html)**: Ben-Gurion University of the Negev and the University of Edinburgh; research on multi-agent collaboration, human–computer decision-making, human-in-the-loop AI, and negotiation.
