@@ -1929,6 +1929,10 @@
 
 - **[Full Visibility Makes Agent Swarms Converge Prematurely](https://arxiv.org/abs/2612.10221)**: Cao et al. vary visibility networks in 32-agent coding swarms on an ALE-Bench optimization problem. They measure program lineages, local-grader overfitting, and held-out performance. Additional tests vary graders, tasks, and models. Main conditions have three or four runs each; follow-ups have fewer, limiting generalization (2026 preprint).
 
+- **[When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols](https://arxiv.org/abs/2612.11523)**: Wang et al. compare fixed judge panels with single judges selected using labeled calibration data. Evaluations include AgentDojo traces and a task-disjoint injection benchmark. Results depend on panel composition and evaluation protocol; a proposed harm-control gate fails stricter re-analysis (2026 preprint).
+
+- **[Can’t Be Done or Can’t Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems](https://arxiv.org/abs/2612.10746)**: Zhu et al. introduce WHOA, which learns agent profiles from labeled tasks and uses shared-board evidence to attribute abstentions and route further queries. Evaluation uses paired answerable and unanswerable questions from MuSiQue-Audited, with six-model teams and separate profiling data (2026 preprint).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
