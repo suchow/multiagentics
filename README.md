@@ -2879,6 +2879,12 @@
 
 - **[Agentic Laboratories: Coordinating AI Scientists for Autonomous Physical Experimentation](https://siavashhkh.github.io/agentic-labs-aaai27/)**: A workshop on multi-agent research architectures, planning over shared instruments, embodied execution, verification, and human oversight in physical laboratories. Scheduled with AAAI-27 for February 23, 2027, in Montréal.
 
+- **[Multi-Agent Path Finding (WoMAPF)](https://wo-mapf.github.io/aaai27/)**: A workshop series on collision-free multi-agent planning, task allocation, scheduling, and execution under practical constraints. Its eighth edition is scheduled with AAAI-27 for February 23, 2027, in Montréal.
+
+- **[Who Does Your AI Agent Work For? A Workshop on Loyal Agents](https://loyalagents.github.io/aaai27/)**: An AAAI-27 workshop on user representation, authenticated delegation, counterparty interactions, evaluation, transaction standards, and governance. The official AAAI schedule assigns February 23, 2027, in Montréal; the organizer page still lists February 22 or 23.
+
+- **[Human-Centric Agentic Mobility Services](https://agentic-mobility-workshop.github.io/)**: An AAAI-27 workshop on vehicle–infrastructure negotiation, fleet orchestration, multi-agent learning, and human interaction in transportation. The official AAAI schedule assigns February 22, 2027, in Montréal; the organizer page still lists February 22 or 23.
+
 ### Communities and summer schools
 
 - **[Agentic AI Foundation (AAIF)](https://aaif.io/about)**: A Linux Foundation community hosting open protocols and software for AI agents, including MCP, Agent2Agent, goose, AGENTS.md, and agentgateway. It supports shared project governance and collaboration across the agent ecosystem.
