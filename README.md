@@ -2885,6 +2885,10 @@
 
 - **[Human-Centric Agentic Mobility Services](https://agentic-mobility-workshop.github.io/)**: An AAAI-27 workshop on vehicle–infrastructure negotiation, fleet orchestration, multi-agent learning, and human interaction in transportation. The official AAAI schedule assigns February 22, 2027, in Montréal; the organizer page still lists February 22 or 23.
 
+- **[Social Choice for AI Ethics and Safety (SC4AI)](https://sites.google.com/view/sc4ai/workshops/sc4ai27)**: A workshop series connecting social choice, AI alignment, and ethics. Topics include preference aggregation, pluralistic alignment, collective oversight, and mechanism design for human–AI and AI–AI interaction. The 2027 edition is scheduled with AAAI-27 for February 22 in Montréal.
+
+- **[Theory of Mind for AI (ToM4AI)](https://tom4ai.github.io/)**: A multidisciplinary initiative and workshop series connecting cognitive science, AI, and multi-agent systems. Research topics include plan and goal recognition, epistemic reasoning, agent communication, human–AI interaction, and evaluation. Its third workshop is scheduled with AAAI-27 for February 23, 2027, in Montréal.
+
 ### Communities and summer schools
 
 - **[Agentic AI Foundation (AAIF)](https://aaif.io/about)**: A Linux Foundation community hosting open protocols and software for AI agents, including MCP, Agent2Agent, goose, AGENTS.md, and agentgateway. It supports shared project governance and collaboration across the agent ecosystem.
