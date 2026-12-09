@@ -227,6 +227,8 @@
 - **[How To Do Things With Words: The William James Lectures delivered at Harvard University in 1955](https://academic.oup.com/book/5162)**: J. L. Austin develops an account of utterances as actions with different illocutionary forces. This is philosophical background for speech-act approaches to agent communication (originally 1962; linked Oxford edition, 1975; publisher summary).
 - **[The Uses of Argument](https://www.cambridge.org/core/books/the-uses-of-argument/26CF801BC12004587B66778297D5567C)**: Stephen E. Toulmin analyzes the structure and justification of arguments, including data, warrants, and backing, and examines how standards of assessment vary across fields. This is conceptual argumentation background (1958; updated edition, 2003; [publisher frontmatter](https://assets.cambridge.org/97805218/27485/frontmatter/9780521827485_frontmatter.pdf)).
 
+- **[End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions](https://arxiv.org/abs/2612.10434)**: Bhattacharjya et al. survey inference-time collaboration across computing tiers. Their narrative review organizes model partitioning, task delegation, distributed state, and runtime scheduling across language, vision-language, embodied, and agentic workloads. It distinguishes mechanisms and evaluation settings across the reviewed systems (2026 preprint).
+
 ## Orchestration frameworks
 
 - **[LangGraph](https://github.com/langchain-ai/langgraph)**: A low-level orchestration framework from LangChain for building stateful, long-running multi-agent systems as graphs.
