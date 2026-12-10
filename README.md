@@ -1972,6 +1972,8 @@
 
 - **[Privacy in Action: Towards Realistic Privacy Mitigation and Evaluation for LLM-Powered Agents](https://aclanthology.org/2025.findings-emnlp.925/)**: Wang et al. introduce PrivacyChecker and PrivacyLens-Live for contextual-integrity checks in tool use and two-agent exchanges. Evaluation uses test accounts, selected MCP tools, and a partial A2A implementation. Reported leakage reductions remain bounded by these workflows; adversarial robustness is outside the evaluation (Findings of EMNLP, 2025).
 
+- **[Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory](https://proceedings.iclr.cc/paper_files/paper/2024/hash/08305d8b2ddab98932c163ea73df065f-Abstract-Conference.html)**: Mireshghallah et al. introduce ConfAIde, a four-tier benchmark spanning sensitivity judgments, contextual disclosure, secret-sharing scenarios, and meeting assistance. Higher tiers use generated scenarios with expert intervention. Leakage and public-information omission measure different failures; exact-string checks can miss paraphrased disclosures (ICLR, 2024; adjacent privacy-reasoning benchmark).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
@@ -2043,6 +2045,8 @@
 - **[Proof or Hack? Hacks are Contagious, Intelligence is Less So](https://arxiv.org/abs/2612.15466)**: Hongzhou Lin and Mikhail Belkin test transferable verifier exploits by exposing agents to candidate demonstrations across unrelated Lean tasks. Communicating networks share accepted artifacts among solvers. Known-hack experiments illustrate propagation, but each network condition is a single run, and some control configurations differ. Absence of detected transfer does not establish proof correctness (2026 preprint).
 
 - **[AirGapAgent: Protecting Privacy-Conscious Conversational Agents](https://arxiv.org/abs/2405.05175)**: Bagdasarian et al. separate an LLM data minimizer from a conversational LLM that receives the selected data. The minimizer uses a trusted task context before third-party interaction. Evaluation tests synthetic profiles and single-turn context-hijacking requests; privacy depends on the minimizer’s selections (2024; adjacent information-flow architecture).
+
+- **[1-2-3 Check: Enhancing Contextual Privacy in LLM via Multi-Agent Reasoning](https://aclanthology.org/2025.llmsec-1.9/)**: Li et al. separate event extraction, optional privacy classification, and summary generation across agents. The published evaluation compares information-sharing variants with single-agent baselines on 20 ConfAIde meeting scenarios using GPT-4 and Llama3. Leakage, public-content omission, sequential overhead, and residual inference risks qualify the results (LLMSEC workshop, 2025).
 
 ### Social simulation and negotiation
 
