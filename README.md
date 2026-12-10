@@ -1960,6 +1960,8 @@
 
 - **[Cooperation Bench: Tools Are Easy, People Are Hard](https://arxiv.org/abs/2612.15271)**: Dumitru et al. introduce 75 workplace tasks in which one agent uses office tools and delayed conversations with LLM-simulated colleagues. Rubrics assess asking for information, waiting for authorization, and informing affected parties. Evaluation covers 22 models with three runs per task in one fictional company; serving speed and judge choice affect results (2026 preprint).
 
+- **[Multi-User Large Language Model Agents](https://arxiv.org/abs/2604.08567)**: Yang et al. introduce Muses-Bench for shared assistants serving users with distinct authority and access rights. Three scenarios test instruction conflicts, cross-user disclosure, and meeting coordination across 26 models. Tasks use synthetic users and explicit policies; coordination scores depend on the user simulator. Human validation covers 60 sampled cases (2026 preprint).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
