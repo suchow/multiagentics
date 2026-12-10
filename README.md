@@ -1966,6 +1966,10 @@
 
 - **[GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents](https://arxiv.org/abs/2606.18829)**: Ren et al. evaluate shared-memory assistants on authorized usefulness, access control, and post-deletion recovery. GateMem contains synthetic multi-party episodes across four domains. Scores use structured model judging with sampled human validation; forgetting concerns observable responses and does not certify erasure from underlying stores or model parameters (2026 preprint).
 
+- **[CI-Work: Benchmarking Contextual Integrity in Enterprise LLM Agents](https://aclanthology.org/2026.acl-industry.103/)**: Fu et al. test whether assistants convey essential information while withholding sensitive context across five enterprise information-flow directions. Tasks and tool observations are synthetic. Model judging measures disclosure and useful conveyance, with sampled human validation and residual missed disclosures (ACL Industry Track, 2026; adjacent information-governance benchmark).
+
+- **[Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues](https://arxiv.org/abs/2602.01313)**: Hu et al. introduce EverMemBench, which tests memory over synthetic, interdependent group conversations. Its 2,400 questions cover recall, relevant-memory use, and participant profiles. Evaluation compares full-context, retrieved, and oracle evidence; token budgets differ, and open answers use model judging with sampled human validation (2026 preprint).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
