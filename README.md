@@ -1938,6 +1938,8 @@
 
 - **[Can’t Be Done or Can’t Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems](https://arxiv.org/abs/2612.10746)**: Zhu et al. introduce WHOA, which learns agent profiles from labeled tasks and uses shared-board evidence to attribute abstentions and route further queries. Evaluation uses paired answerable and unanswerable questions from MuSiQue-Audited, with six-model teams and separate profiling data (2026 preprint).
 
+- **[SwarmEQA: Multi-UAV Embodied Question Answering](https://arxiv.org/abs/2612.08833)**: Wu et al. introduce 2,192 question-answering tasks across 47 simulated AirSim scenes, instantiated with teams of one to six UAVs. Their centralized SurveyCorps baseline combines shared recurrent memory, joint action prediction, and team termination. Evaluation uses LLM-judged answers and maximum individual path length as a makespan proxy under a constant-speed assumption (2026 preprint).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
