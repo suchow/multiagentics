@@ -1970,6 +1970,8 @@
 
 - **[Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues](https://arxiv.org/abs/2602.01313)**: Hu et al. introduce EverMemBench, which tests memory over synthetic, interdependent group conversations. Its 2,400 questions cover recall, relevant-memory use, and participant profiles. Evaluation compares full-context, retrieved, and oracle evidence; token budgets differ, and open answers use model judging with sampled human validation (2026 preprint).
 
+- **[Privacy in Action: Towards Realistic Privacy Mitigation and Evaluation for LLM-Powered Agents](https://aclanthology.org/2025.findings-emnlp.925/)**: Wang et al. introduce PrivacyChecker and PrivacyLens-Live for contextual-integrity checks in tool use and two-agent exchanges. Evaluation uses test accounts, selected MCP tools, and a partial A2A implementation. Reported leakage reductions remain bounded by these workflows; adversarial robustness is outside the evaluation (Findings of EMNLP, 2025).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
