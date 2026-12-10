@@ -1523,6 +1523,8 @@
 - **[Dialogue is the Plan: From Interface to Joint Action in Agentic AI](https://aclanthology.org/2026.acl-short.63/)**: Inan, Alikhani, and Sicilia connect dialogue theory with agent architectures and propose explicit shared commitments, clarification actions, and measures of grounding and repair (ACL, 2026; conceptual paper).
 - **[Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication](https://arxiv.org/abs/2611.29112)**: Soumyabrata Chaudhuri and Joydeep Ghosh evaluate agents with separate visual viewpoints that send word-limited messages to an image-blind listener answering spatial questions. The benchmark separates blind-answerable, single-view, and multi-view questions using model-based certification. Certification depends on the selected models; most experiments use a shared backbone (2026 preprint).
 
+- **[Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs](https://arxiv.org/abs/2612.13755)**: Wei, Yuan, Yuan, Chung, and Fu distill dialogue into role-specific linguistic memory without parameter updates. Evaluation uses referential games and simulated swarm tasks. New agents receive demonstrations or insights; transfer results depend on model capacity and protocol (2026 preprint).
+
 ### LLM team architectures and orchestration
 
 - **[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversations](https://openreview.net/forum?id=BAakY1hNKS)**: Wu et al. introduce customizable agents combining LLMs, human inputs, and tools. Conversation patterns are programmed in natural language and code (COLM, 2024).
