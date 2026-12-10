@@ -2042,6 +2042,8 @@
 
 - **[Proof or Hack? Hacks are Contagious, Intelligence is Less So](https://arxiv.org/abs/2612.15466)**: Hongzhou Lin and Mikhail Belkin test transferable verifier exploits by exposing agents to candidate demonstrations across unrelated Lean tasks. Communicating networks share accepted artifacts among solvers. Known-hack experiments illustrate propagation, but each network condition is a single run, and some control configurations differ. Absence of detected transfer does not establish proof correctness (2026 preprint).
 
+- **[AirGapAgent: Protecting Privacy-Conscious Conversational Agents](https://arxiv.org/abs/2405.05175)**: Bagdasarian et al. separate an LLM data minimizer from a conversational LLM that receives the selected data. The minimizer uses a trusted task context before third-party interaction. Evaluation tests synthetic profiles and single-turn context-hijacking requests; privacy depends on the minimizer’s selections (2024; adjacent information-flow architecture).
+
 ### Social simulation and negotiation
 
 - **[Generative Agents: Interactive Simulacra of Human Behavior](https://research.google/pubs/generative-agents-interactive-simulacra-of-human-behavior/)**: Park et al. populate a sandbox town with LLM agents that remember, reflect, and plan to produce believable individual and emergent social behavior (UIST, 2023; [preprint](https://arxiv.org/abs/2304.03442)).
