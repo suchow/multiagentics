@@ -2104,6 +2104,8 @@
 
 - **[How Selection Shapes Diversity in LLM Ecosystems](https://arxiv.org/abs/2612.03445)**: Maya Okawa models how exposure allocation changes the distribution of fixed, prompted LLM-agent behaviors and analyzes local stability. Controlled social-feed simulations replay interaction logs under different selection, routing, and diversity-support rules (NeurIPS, 2026; preprint access).
 
+- **[Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play](https://arxiv.org/abs/2612.15329)**: Bichler, Hierhager, Köck, and Pieroth estimate algorithm-choice games for LLM pricing deployments and standard methods in repeated homogeneous-good duopolies. They test responses to forced price cuts and announced horizons. Equilibria depend on the tested strategy set and sampled payoffs; results concern specified deployments and simplified markets (2026 preprint).
+
 ### Human teamwork and collective intelligence
 
 - **[When combinations of humans and AI are useful: A systematic review and meta-analysis](https://www.nature.com/articles/s41562-024-02024-1)**: Michelle Vaccaro, Abdullah Almaatouq, and Thomas Malone synthesize 106 experiments comparing human–AI combinations with humans and AI alone. They distinguish improvement over humans alone from improvement over the stronger individual component (Nature Human Behaviour, 2024; [author manuscript](https://arxiv.org/html/2405.06087)).
