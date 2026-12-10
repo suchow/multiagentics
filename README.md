@@ -2028,6 +2028,8 @@
 
 - **[LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring](https://arxiv.org/abs/2612.12681)**: Chen et al. monitor contributor hidden states before a decision agent generates a token-space output. A trained readout aligns these states to a frozen safety model and can trigger a refusal instruction. Evaluation covers five backbones, structural transfer, and adaptive attacks. Monitors are backbone-specific; local checks do not guarantee safety across composed units (2026 preprint).
 
+- **[Proof or Hack? Hacks are Contagious, Intelligence is Less So](https://arxiv.org/abs/2612.15466)**: Hongzhou Lin and Mikhail Belkin test transferable verifier exploits by exposing agents to candidate demonstrations across unrelated Lean tasks. Communicating networks share accepted artifacts among solvers. Known-hack experiments illustrate propagation, but each network condition is a single run, and some control configurations differ. Absence of detected transfer does not establish proof correctness (2026 preprint).
+
 ### Social simulation and negotiation
 
 - **[Generative Agents: Interactive Simulacra of Human Behavior](https://research.google/pubs/generative-agents-interactive-simulacra-of-human-behavior/)**: Park et al. populate a sandbox town with LLM agents that remember, reflect, and plan to produce believable individual and emergent social behavior (UIST, 2023; [preprint](https://arxiv.org/abs/2304.03442)).
