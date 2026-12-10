@@ -779,6 +779,8 @@
 - **[Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations](https://arxiv.org/abs/2612.11549)**: Chuhao Qin, Srijoni Majumdar, and Evangelos Pournaras introduce Compass, which refines agents’ plan alternatives using decentralized coordination feedback. Search permits penalized temporary constraint violations while retaining a feasible joint reference. Evaluation covers flexible job-shop scheduling and multi-agent pathfinding with generated preferences (2026 preprint).
 - **[A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints](https://arxiv.org/abs/2612.10390)**: Viraj Parimi and Brian C. Williams extend PIBT and LaCAM to fixed-assignment path finding with ordered goals and acyclic precedence constraints. Precedence donation transfers priority to agents responsible for blocking goals. Evaluation includes 5,020 standard instances and selected larger stress cases (2026 preprint).
 
+- **[Distributed Local Guidance for High-Performance MAPF](https://arxiv.org/abs/2612.12689)**: Haruki Watanabe and Keisuke Okumura parallelize local-guidance construction through spatial agent groups and round-level synchronization. PIBT and LaCAM perform the subsequent collision-free search. Evaluation covers one-shot and lifelong MAPF on benchmark maps; results use one multicore machine, and partition granularity trades runtime against solution quality (2026 preprint).
+
 ### Distributed systems and consensus
 
 - **[Time, Clocks, and the Ordering of Events in a Distributed System](https://lamport.azurewebsites.net/pubs/time-clocks.pdf)**: Leslie Lamport defines causal event ordering and logical clocks for coordinating message-passing processes (Communications of the ACM, 1978).
@@ -1382,6 +1384,8 @@
 - **[HyperMARL: Adaptive Hypernetworks for Multi-Agent RL](https://proceedings.neurips.cc/paper_files/paper/2025/hash/a647405740b28a61311ac9cff28772e5-Abstract-Conference.html)**: Tessera et al. generate agent-specific actor and critic parameters through shared hypernetworks. They evaluate returns, policy diversity, and gradient variance across 22 cooperative MARL scenarios with up to 30 agents (NeurIPS, 2025).
 - **[Events as Triggers for Behavioral Diversity in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.12388)**: Büchi, Flageat, Sebastián, and Prorok generate policy adapters for behavior reassignment at predefined task events. Evaluation uses six VMAS tasks; the assignment hypernetwork requires observations from all agents (2026 preprint).
 - **[Generalized Intention Modeling in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.31318)**: Odrowaz-Sypniewski, Bayrooti, Shankar, and Prorok learn mixtures of opponent representations, including embeddings predictive of the ego-agent’s future returns. Evaluation trains one ego-agent against fixed opponent populations in poker, predator–prey, foraging, and football tasks (NeurIPS, 2026).
+
+- **[Learning to Cooperate with Emergent Reputation and Consequence Reasoning](https://arxiv.org/abs/2612.12999)**: Ren et al. introduce LERC, which jointly learns reputation assessments and behavioral strategies. Training uses observable agents’ actions and observations to anticipate reputational consequences; execution uses local observations and private assessments. Evaluation covers matrix games, the coin game, and Commons Harvest Open with up to seven agents (2026 preprint).
 
 ### Communication and emergent language
 
