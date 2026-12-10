@@ -1942,6 +1942,8 @@
 
 - **[SwarmEQA: Multi-UAV Embodied Question Answering](https://arxiv.org/abs/2612.08833)**: Wu et al. introduce 2,192 question-answering tasks across 47 simulated AirSim scenes, instantiated with teams of one to six UAVs. Their centralized SurveyCorps baseline combines shared recurrent memory, joint action prediction, and team termination. Evaluation uses LLM-judged answers and maximum individual path length as a makespan proxy under a constant-speed assumption (2026 preprint).
 
+- **[Encode Alone, Compose Together: Private Depth and the Composition Gap in Latent Multi-Agent Communication](https://arxiv.org/abs/2612.13022)**: Luís Brito and Carlos Baquero vary independent encoding depth across three workers and compare recall, direct answers, and reasoning over the same memory. HotpotQA and synthetic arithmetic tests distinguish fact retrieval from composition errors. Results center on Qwen3-4B with partial Llama replication and require access to internal states (2026 preprint).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
@@ -2407,6 +2409,8 @@
 - **[Synchronization of Pulse-Coupled Biological Oscillators](https://epubs.siam.org/doi/10.1137/0150098)**: Renato E. Mirollo and Steven H. Strogatz study identical integrate-and-fire oscillators with pulse coupling. A firing oscillator raises others’ states toward their thresholds in this mathematical model (SIAM Journal on Applied Mathematics, 1990; adjacent collective-dynamics theory).
 - **[Illuminating search spaces by mapping elites](https://arxiv.org/abs/1504.04909)**: Jean-Baptiste Mouret and Jeff Clune introduce MAP-Elites, which maintains high-performing solutions across user-defined dimensions of variation. Evaluation spans modular neural networks and simulated and physical soft robots. This is an adjacent foundation for diversity-preserving search (2015 preprint, early draft).
 - **[QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams](https://arxiv.org/abs/2612.04948)**: Verma, Gupta, and Schneider use graph Q-learning for asynchronous multi-robot search with shared beliefs and teammate route information. Evaluation uses simulated ground-robot and air–ground teams, including temporary communication outages and robot failures (2026 preprint).
+
+- **[Distributed Control Barrier Functions with Feasibility-Preserving Adaptive Allocation](https://arxiv.org/abs/2612.13203)**: Ming Li, Nicola De Carli, and Dimos V. Dimarogonas negotiate shared safety constraints using local feasibility margins and logarithmic barriers. Continuous-time guarantees require strictly feasible initialization, uniform centralized feasibility, and specified communication and constraint-switching assumptions. Evaluation simulates reach–avoid control with eight and twenty robots; sampled implementation includes feasibility restoration (2026 preprint).
 
 ## Researchers & labs
 
