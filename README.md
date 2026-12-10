@@ -1389,6 +1389,8 @@
 
 - **[Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.14359)**: Sehyeok Kang and Se-Young Yun separate task actions from sensing actions that determine subsequent observations. CASA learns sensing-specific credit through a delayed-return critic and counterfactual comparisons. Evaluation uses modified cooperative benchmarks and a three-robot case study with virtual prey. Sensing modes are predefined and discrete, with simplified observation models (2026 preprint).
 
+- **[ACES: Adaptive Cooperative Coevolution via Search Decomposition for Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.14874)**: Wang et al. use centralized value estimates to group agent policies for cooperative evolutionary search. Complete-team rollouts evaluate candidates. Experiments combine two MARL backbones with MAMuJoCo and SMAC benchmarks under matched interaction budgets. Grouping reduces parameter variation per update; complete-team rollout costs remain (2026 preprint).
+
 ### Communication and emergent language
 
 - **[Learning to Communicate with Deep Multi-Agent Reinforcement Learning](https://proceedings.neurips.cc/paper/2016/hash/c7635bfd99248a2cdef8249ef7bfbef4-Abstract.html)**: Foerster et al. introduce Reinforced Inter-Agent Learning (RIAL), which uses deep Q-learning, and Differentiable Inter-Agent Learning (DIAL), which propagates training gradients through noisy communication channels. Evaluation concerns shared-reward, partially observable tasks. DIAL uses centralized training and decentralized execution (NIPS, 2016).
