@@ -1117,6 +1117,8 @@
 - **[Pacing Equilibrium in First Price Auction Markets](https://arxiv.org/abs/1811.07166)**: Conitzer et al. establish unique first-price pacing multipliers and a generalized Eisenberg–Gale convex formulation under known valuations and hard budgets. Fractional tie allocation is allowed; allocations need not be unique (Management Science, 2022; linked manuscript).
 - **[Convergence of Pacing Dynamics in Second-Price Auction Markets](https://arxiv.org/abs/2611.39388)**: Salam Afiouni and Christian Kroer identify own-spend dominance conditions for unique pacing equilibrium and convergent best responses in smooth fluid auction markets. Stochastic pacing convergence requires stronger domain-wide conditions and specified sampling and step-size assumptions (2026 preprint).
 
+- **[Multi-Principal Assistance Games](https://arxiv.org/abs/2007.09540)**: Arnaud Fickinger, Simon Zhuang, Dylan Hadfield-Menell, and Stuart Russell study assistance for humans with differing payoffs. They analyze strategic demonstrations and a bandit-apprentice setting in which demonstrations incur immediate rewards or costs. Incentive results depend on the specified mechanism, utility domain, and exploration schedule (2020 preprint).
+
 ### Multi-agent reinforcement learning
 
 - **[Markov games as a framework for multi-agent reinforcement learning](https://aima.eecs.berkeley.edu/~russell/classes/cs294/f21/papers/Littman_ICML94_Markov_Games.pdf)**: Michael L. Littman formulates multi-agent reinforcement learning through Markov games and presents minimax-Q for two-player zero-sum settings (ICML, 1994).
@@ -1961,6 +1963,8 @@
 - **[Cooperation Bench: Tools Are Easy, People Are Hard](https://arxiv.org/abs/2612.15271)**: Dumitru et al. introduce 75 workplace tasks in which one agent uses office tools and delayed conversations with LLM-simulated colleagues. Rubrics assess asking for information, waiting for authorization, and informing affected parties. Evaluation covers 22 models with three runs per task in one fictional company; serving speed and judge choice affect results (2026 preprint).
 
 - **[Multi-User Large Language Model Agents](https://arxiv.org/abs/2604.08567)**: Yang et al. introduce Muses-Bench for shared assistants serving users with distinct authority and access rights. Three scenarios test instruction conflicts, cross-user disclosure, and meeting coordination across 26 models. Tasks use synthetic users and explicit policies; coordination scores depend on the user simulator. Human validation covers 60 sampled cases (2026 preprint).
+
+- **[GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents](https://arxiv.org/abs/2606.18829)**: Ren et al. evaluate shared-memory assistants on authorized usefulness, access control, and post-deletion recovery. GateMem contains synthetic multi-party episodes across four domains. Scores use structured model judging with sampled human validation; forgetting concerns observable responses and does not certify erasure from underlying stores or model parameters (2026 preprint).
 
 ### Safety, security, and verification
 
