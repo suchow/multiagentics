@@ -1119,6 +1119,8 @@
 
 - **[Multi-Principal Assistance Games](https://arxiv.org/abs/2007.09540)**: Arnaud Fickinger, Simon Zhuang, Dylan Hadfield-Menell, and Stuart Russell study assistance for humans with differing payoffs. They analyze strategic demonstrations and a bandit-apprentice setting in which demonstrations incur immediate rewards or costs. Incentive results depend on the specified mechanism, utility domain, and exploration schedule (2020 preprint).
 
+- **[Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction](https://arxiv.org/abs/2612.14735)**: Witt and Klinger study software controllers choosing LLM reasoning settings under peer-score payments minus token costs. A five-run online comparison finds no clear accuracy gain over agreement or flat payments. A separate symmetric signal model permits costly-effort equilibria with information-losing reports; joint computation-and-reporting deployment remains future work (2026 preprint).
+
 ### Multi-agent reinforcement learning
 
 - **[Markov games as a framework for multi-agent reinforcement learning](https://aima.eecs.berkeley.edu/~russell/classes/cs294/f21/papers/Littman_ICML94_Markov_Games.pdf)**: Michael L. Littman formulates multi-agent reinforcement learning through Markov games and presents minimax-Q for two-player zero-sum settings (ICML, 1994).
@@ -1977,6 +1979,8 @@
 - **[Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory](https://proceedings.iclr.cc/paper_files/paper/2024/hash/08305d8b2ddab98932c163ea73df065f-Abstract-Conference.html)**: Mireshghallah et al. introduce ConfAIde, a four-tier benchmark spanning sensitivity judgments, contextual disclosure, secret-sharing scenarios, and meeting assistance. Higher tiers use generated scenarios with expert intervention. Leakage and public-information omission measure different failures; exact-string checks can miss paraphrased disclosures (ICLR, 2024; adjacent privacy-reasoning benchmark).
 
 - **[PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action](https://papers.nips.cc/paper_files/paper/2024/hash/a2a7e58309d5190082390ff10ff3b2b8-Abstract-Datasets_and_Benchmarks_Track.html)**: Shao et al. expand privacy-sensitive seeds into vignettes and simulated tool-use trajectories. Evaluation compares privacy judgments with final-action disclosure and helpfulness. Tested models complete supplied GPT-4 trajectories; norms concern U.S. contexts, and scores use model judging with sampled human validation (NeurIPS Datasets and Benchmarks, 2024; adjacent information-flow benchmark).
+
+- **[Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation](https://arxiv.org/abs/2612.14727)**: Hirota studies Deviation Ratings and Affinity Entropy selection under noisy payoff estimates. Formal limits concern specified point estimators and sampling models, including symmetric two-player zero-sum games. Battle-log splits, perturbation tests, and high-margin controls examine empirical stability across selected benchmarks (2026 preprint).
 
 ### Safety, security, and verification
 
