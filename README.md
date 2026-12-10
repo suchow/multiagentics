@@ -1632,6 +1632,8 @@
 
 - **[How to Train Your Swarm: Counterfactual Credit for Scalable Communication](https://arxiv.org/abs/2612.10834)**: Xuefei Julie Wang and Yisong Yue introduce CoMO, which post-trains shared-policy agents using message credit derived from other agents’ task rewards. Evaluation covers distributed word counting, LongMemEval, GraphWalks, and unseen BABILong tasks, including selected tests with up to 512 agents and four million input tokens. Training uses one backbone and four-agent groups (2026 preprint).
 
+- **[A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization](https://arxiv.org/abs/2612.08441)**: Sun et al. introduce NOVA, whose research agents share experimental findings, claim research directions, and receive budgets based on evaluated improvements and reuse. Session traces update reusable research policies. Evaluation covers four optimization task families; cross-domain trajectories are single runs, and production experiments require human approval (2026 technical report).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
