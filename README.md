@@ -2016,6 +2016,8 @@
 
 - **[InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems](https://arxiv.org/abs/2612.03110)**: Haotian Zhou studies training-data poisoning of robot policies activated by visible teammate behavior. Evaluation uses π₀-base on five simulated RoboFactory tasks with two to four agents, measuring timing disruption, task failure, and selected defenses. Transfer to physical robots or other policy backbones is unverified (2026 preprint).
 
+- **[LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring](https://arxiv.org/abs/2612.12681)**: Chen et al. monitor contributor hidden states before a decision agent generates a token-space output. A trained readout aligns these states to a frozen safety model and can trigger a refusal instruction. Evaluation covers five backbones, structural transfer, and adaptive attacks. Monitors are backbone-specific; local checks do not guarantee safety across composed units (2026 preprint).
+
 ### Social simulation and negotiation
 
 - **[Generative Agents: Interactive Simulacra of Human Behavior](https://research.google/pubs/generative-agents-interactive-simulacra-of-human-behavior/)**: Park et al. populate a sandbox town with LLM agents that remember, reflect, and plan to produce believable individual and emergent social behavior (UIST, 2023; [preprint](https://arxiv.org/abs/2304.03442)).
