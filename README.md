@@ -1950,6 +1950,10 @@
 
 - **[Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution](https://arxiv.org/abs/2612.12514)**: Li et al. introduce LEAF, which learns attribution guidance by comparing initial and reviewed investigations, checking proposed lessons against source cases, and generalizing across cases. Evaluation uses two models on sampled TraceElephant and Who&When trajectories. Training uses annotated responsibility labels; test scores measure agreement with benchmark criteria, with held-out-system transfer untested (2026 preprint).
 
+- **[On the science of autonomous research and discovery I](https://arxiv.org/abs/2612.15488)**: Jiang et al. study iterative code optimization with synthetic reward landscapes and LLM experiments. They measure solution diversity and compare independent agent cohorts with a single agent at fixed search effort and proposal-step latency. Results depend on the task, search policy, and chosen reward target (2026 preprint).
+
+- **[Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](https://arxiv.org/abs/2612.15369)**: Zhu, Chen, and Zheng analyze recursive training of four-agent groups on hidden-profile decisions. They separate fact sharing from conditional answer accuracy and test information redundancy and stale training data. Results concern one model and protocol; the two evaluation sets show different patterns of conditional accuracy (2026 working paper).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
