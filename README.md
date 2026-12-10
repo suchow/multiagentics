@@ -2056,6 +2056,8 @@
 
 - **[1-2-3 Check: Enhancing Contextual Privacy in LLM via Multi-Agent Reasoning](https://aclanthology.org/2025.llmsec-1.9/)**: Li et al. separate event extraction, optional privacy classification, and summary generation across agents. The published evaluation compares information-sharing variants with single-agent baselines on 20 ConfAIde meeting scenarios using GPT-4 and Llama3. Leakage, public-content omission, sequential overhead, and residual inference risks qualify the results (LLMSEC workshop, 2025).
 
+- **[The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)](https://arxiv.org/abs/2612.14107)**: Huang et al. implement external effect mediation, staged transactions, and capabilities that narrow under delegation. Formal invariants concern the system model; implementation tests cover selected attacks and tasks. Trusted operators, byte-matching taint limits, and HTTP semantics qualify protection. Confirmation gates can reduce unattended task completion (2026 preprint).
+
 ### Social simulation and negotiation
 
 - **[Generative Agents: Interactive Simulacra of Human Behavior](https://research.google/pubs/generative-agents-interactive-simulacra-of-human-behavior/)**: Park et al. populate a sandbox town with LLM agents that remember, reflect, and plan to produce believable individual and emergent social behavior (UIST, 2023; [preprint](https://arxiv.org/abs/2304.03442)).
