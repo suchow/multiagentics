@@ -1644,6 +1644,8 @@
 
 - **[A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization](https://arxiv.org/abs/2612.08441)**: Sun et al. introduce NOVA, whose research agents share experimental findings, claim research directions, and receive budgets based on evaluated improvements and reuse. Session traces update reusable research policies. Evaluation covers four optimization task families; cross-domain trajectories are single runs, and production experiments require human approval (2026 technical report).
 
+- **[AI agents write the fastest GPU molecular dynamics engine](https://arxiv.org/abs/2612.15283)**: De Fabritiis and Doerr report parallel coding with a shared message board and a separate physics verifier. Humans supplied starting code, goals, and tests, then corrected test gaps and benchmark-specific conditions. Comparisons concern selected systems, hardware, and accuracy limits; agent-count benefits lack a matched control (2026 preprint; engineering case report).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
