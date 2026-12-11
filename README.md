@@ -1666,6 +1666,8 @@
 
 - **[AI agents write the fastest GPU molecular dynamics engine](https://arxiv.org/abs/2612.15283)**: De Fabritiis and Doerr report parallel coding with a shared message board and a separate physics verifier. Humans supplied starting code, goals, and tests, then corrected test gaps and benchmark-specific conditions. Comparisons concern selected systems, hardware, and accuracy limits; agent-count benefits lack a matched control (2026 preprint; engineering case report).
 
+- **[Portable Units of Knowledge for Framework-Free Scientific Agent Systems](https://arxiv.org/abs/2612.15769)**: Shray Mathur, Esther H. R. Tsai, and Kevin G. Yager package scientific tools and procedures for direct use by coding agents. Four case studies expose capabilities from existing multi-agent systems to a single coding agent. Evaluation covers selected simulation reproductions, beamline-code generation, and supervision during construction for one molecular-dynamics target (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
