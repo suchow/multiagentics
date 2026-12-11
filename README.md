@@ -1682,6 +1682,8 @@
 
 - **[CANON: Agent-Assisted Construction of Canonical Differential Equations for Feynman Integrals](https://arxiv.org/abs/2611.33100)**: Jian et al. coordinate specialist workers through persistent task dependencies and reuse accepted symbolic artifacts. Independent routines check proposed basis transformations against the supplied differential-equation system. Demonstrations cover selected two-loop and three-loop families; the largest example uses additional private modules. Matched multi-agent benefit comparisons are unreported (2026 preprint).
 
+- **[M-Claw: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration](https://arxiv.org/abs/2612.16525)**: Liu et al. coordinate planning, generation, inspection, and revision to synthesize multilingual instruction data. Evaluation includes expert ratings, downstream instruction tuning, and role and feedback ablations across nine languages. Matched-token comparisons equalize student training; synthesis costs remain unmatched (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
@@ -2097,6 +2099,8 @@
 - **[1-2-3 Check: Enhancing Contextual Privacy in LLM via Multi-Agent Reasoning](https://aclanthology.org/2025.llmsec-1.9/)**: Li et al. separate event extraction, optional privacy classification, and summary generation across agents. The published evaluation compares information-sharing variants with single-agent baselines on 20 ConfAIde meeting scenarios using GPT-4 and Llama3. Leakage, public-content omission, sequential overhead, and residual inference risks qualify the results (LLMSEC workshop, 2025).
 
 - **[The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)](https://arxiv.org/abs/2612.14107)**: Huang et al. implement external effect mediation, staged transactions, and capabilities that narrow under delegation. Formal invariants concern the system model; implementation tests cover selected attacks and tasks. Trusted operators, byte-matching taint limits, and HTTP semantics qualify protection. Confirmation gates can reduce unattended task completion (2026 preprint).
+
+- **[When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate](https://arxiv.org/abs/2612.17122)**: Park et al. audit a deployed game teammate and evaluate offline continuations from reconstructed interaction histories. They test revised guidance, regenerated agent replies, and retrospective redaction with ideal detection of unsafe replies. Logged user behavior, game state, and summaries remain fixed during replay (2026 preprint).
 
 ### Social simulation and negotiation
 
