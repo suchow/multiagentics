@@ -1670,6 +1670,8 @@
 
 - **[KADI: Knowledge & Ability Deployment Infrastructure](https://arxiv.org/abs/2612.15496)**: Kassi Nzalasse, Hunjae Lee, and Corey Clark present shared infrastructure for discovering and invoking distributed research capabilities. Three lab deployments cover database migration, GPU-backed training, and model-response collection. Sequential agents reuse stored results through one broker; provenance covers broker-mediated calls (2026 preprint).
 
+- **[AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems](https://arxiv.org/abs/2612.15688)**: Huanyu Qu, Weihao Zhang, Yitong Zhou, Lukai Li, and Songchen Ma combine event-driven agent scheduling, editable native program streams, and environments assembled at runtime. Resource comparisons replay selected Terminal-Bench tasks and scaled production traces; separate live-model runs validate execution. Native-stream isolation uses software checks under a single-user or cooperating-team trust model (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
