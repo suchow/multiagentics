@@ -2471,6 +2471,8 @@
 
 - **[A Brief History of Stigmergy](https://static.ias.edu/pitp/archive/2012files/29.pdf)**: Guy Theraulaz and Eric Bonabeau explain coordination through environmental modifications and distinguish quantitative from qualitative stigmergy in social insects (Artificial Life, 1999).
 
+- **[Stigmergy as a universal coordination mechanism I: Definition and components](https://pespmc1.vub.ac.be/Papers/StigmergyICognSystems.pdf)**: Francis Heylighen develops a conceptual account of indirect coordination through traces in a shared medium. The paper examines task dependencies, positive and negative feedback, and collaborative websites. Its coordination arguments assume accessible shared state, appropriate action rules, and compatible goals (Cognitive Systems Research, 2016).
+
 - **[Social force model for pedestrian dynamics](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.51.4282)**: Dirk Helbing and Péter Molnár model pedestrian motion through desired-velocity, repulsion, and attraction terms. Simulations examine collective crowd patterns under these movement rules (Physical Review E, 1995; [author manuscript archived in 1998](https://arxiv.org/abs/cond-mat/9805244)).
 
 - **[Emergent Behavior in Flocks](https://people.mpi-inf.mpg.de/~mehlhorn/SeminarEvolvability/CuckerSmale.pdf)**: Felipe Cucker and Steve Smale analyze continuous- and discrete-time velocity alignment with distance-decaying influence on a complete weighted graph. Common-velocity convergence depends on model parameters and, in some regimes, initial positions and velocities (IEEE Transactions on Automatic Control, 2007).
