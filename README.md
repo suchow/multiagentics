@@ -1668,6 +1668,8 @@
 
 - **[Portable Units of Knowledge for Framework-Free Scientific Agent Systems](https://arxiv.org/abs/2612.15769)**: Shray Mathur, Esther H. R. Tsai, and Kevin G. Yager package scientific tools and procedures for direct use by coding agents. Four case studies expose capabilities from existing multi-agent systems to a single coding agent. Evaluation covers selected simulation reproductions, beamline-code generation, and supervision during construction for one molecular-dynamics target (2026 preprint).
 
+- **[KADI: Knowledge & Ability Deployment Infrastructure](https://arxiv.org/abs/2612.15496)**: Kassi Nzalasse, Hunjae Lee, and Corey Clark present shared infrastructure for discovering and invoking distributed research capabilities. Three lab deployments cover database migration, GPU-backed training, and model-response collection. Sequential agents reuse stored results through one broker; provenance covers broker-mediated calls (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
