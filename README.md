@@ -1535,6 +1535,8 @@
 
 - **[Proxifield: Decentralized Multi-Agent Communication through Semantic Proximity](https://arxiv.org/abs/2609.20889)**: Pradyumna Tambwekar, Yenchia Feng, Deep Patel, and Karime Maamari combine deterministic semantic routing with local proposal, reply, and action decisions. Evaluation uses simulated drone search and HiddenBench. Agent-count scaling and permanent-dropout tests are confined to drone search (2026 preprint).
 
+- **[Retaining Truth while Correcting Errors: Pareto-Frontier Communication Topologies for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2612.16188)**: Zhang et al. measure downstream correctness conditional on correct or incorrect predecessor-majority answers and search for complementary communication graphs. Evaluation uses 12 reasoning subsets. The strongest selector executes all six candidate graphs. The metrics describe observed transitions; oracle coverage does not guarantee learned-selector gains (2026 preprint).
+
 ### LLM team architectures and orchestration
 
 - **[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversations](https://openreview.net/forum?id=BAakY1hNKS)**: Wu et al. introduce customizable agents combining LLMs, human inputs, and tools. Conversation patterns are programmed in natural language and code (COLM, 2024).
