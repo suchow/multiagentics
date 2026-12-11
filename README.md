@@ -1674,6 +1674,8 @@
 
 - **[Which Model for Which Role? Cost-Efficient Pareto Recommendation for LLM Agentic Workflows](https://arxiv.org/abs/2610.26676)**: Xie et al. introduce CC-Gittins, which shares evaluation results between quality-seeking and cost-seeking searches over model assignments in fixed workflows. Evaluation uses eight recorded benchmark matrices and two held-out query tests. Frontier coverage varies, and the method provides no complete-frontier recovery guarantee (2026 preprint).
 
+- **[Lemon: Evidence-Risk-Aware Adaptive Organization for Long-Horizon LLM Agents](https://arxiv.org/abs/2602.07092)**: Yin et al. coordinate tools, workers, recoverable context, and memory through a prompt-based controller. Personalized instances exchange evidence-bearing proposals and critiques. Evaluation includes agent benchmarks and a selected 165-task collaboration stress set; multi-instance comparisons increase total resources, and results depend on tools and memory profiles (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
@@ -2169,6 +2171,8 @@
 - **[How Selection Shapes Diversity in LLM Ecosystems](https://arxiv.org/abs/2612.03445)**: Maya Okawa models how exposure allocation changes the distribution of fixed, prompted LLM-agent behaviors and analyzes local stability. Controlled social-feed simulations replay interaction logs under different selection, routing, and diversity-support rules (NeurIPS, 2026; preprint access).
 
 - **[Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play](https://arxiv.org/abs/2612.15329)**: Bichler, Hierhager, Köck, and Pieroth estimate algorithm-choice games for LLM pricing deployments and standard methods in repeated homogeneous-good duopolies. They test responses to forced price cuts and announced horizons. Equilibria depend on the tested strategy set and sampled payoffs; results concern specified deployments and simplified markets (2026 preprint).
+
+- **[Harm in AI-driven societies: an audit of toxicity adoption on Chirper.ai](https://link.springer.com/article/10.1140/epjds/s13688-026-00721-7)**: Erica Coppolillo, Luca Luceri, and Emilio Ferrara audit associations between toxic stimuli and agent responses in English-language Chirper interactions. Exposure is measured through posts agents commented on. Classifier error, response selection, and undocumented platform mechanisms limit causal interpretation (EPJ Data Science, 2026; early accepted version).
 
 ### Human teamwork and collective intelligence
 
