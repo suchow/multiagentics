@@ -2387,6 +2387,8 @@
 
 - **[Coordinating Expertise in Software Development Teams](https://pubsonline.informs.org/doi/10.1287/mnsc.46.12.1554.12072)**: Samer Faraj and Lee Sproull examine locating expertise, recognizing when it is needed, and applying it in a cross-sectional study of 69 human software teams. Expertise coordination is associated with performance after accounting for expertise presence and administrative coordination. Transfer to AI teams is unverified (Management Science, 2000; publisher abstract).
 
+- **[Social Influence Bias: A Randomized Experiment](https://snap.stanford.edu/class/cs224w-readings/muchnik13bias.pdf)**: Lev Muchnik, Sinan Aral, and Sean J. Taylor randomly assign initial up-votes, down-votes, or no intervention to comments on a social-news website. Positive manipulation produces accumulating rating effects; correction offsets negative manipulation in final mean scores. Transfer to AI teams is unverified (Science, 2013).
+
 ### Robotics, swarms, and collective control
 
 - **[A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems](https://ai.stanford.edu/~gerkey/research/final_papers/mrta-taxonomy.pdf)**: Gerkey and Matarić classify multi-robot task-allocation problems and relate them to optimization methods. The analysis assumes independently assignable tasks (2004).
