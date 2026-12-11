@@ -1676,6 +1676,8 @@
 
 - **[Lemon: Evidence-Risk-Aware Adaptive Organization for Long-Horizon LLM Agents](https://arxiv.org/abs/2602.07092)**: Yin et al. coordinate tools, workers, recoverable context, and memory through a prompt-based controller. Personalized instances exchange evidence-bearing proposals and critiques. Evaluation includes agent benchmarks and a selected 165-task collaboration stress set; multi-instance comparisons increase total resources, and results depend on tools and memory profiles (2026 preprint).
 
+- **[CANON: Agent-Assisted Construction of Canonical Differential Equations for Feynman Integrals](https://arxiv.org/abs/2611.33100)**: Jian et al. coordinate specialist workers through persistent task dependencies and reuse accepted symbolic artifacts. Independent routines check proposed basis transformations against the supplied differential-equation system. Demonstrations cover selected two-loop and three-loop families; the largest example uses additional private modules. Matched multi-agent benefit comparisons are unreported (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
