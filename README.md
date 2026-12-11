@@ -2383,6 +2383,8 @@
 
 - **[Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight](https://arxiv.org/abs/2612.09314)**: Zihan Chen, Di Zhu, and Lei Nico Zheng analyze 45,471 coding episodes from 463 developers, comparing delegated and solo work through subsequent developer feedback and estimated budgets. Their observational study examines failure reports, corrections, interactive retries, and later sessions following agent-written notes. Delegation is self-selected, and subagent token accounting is incomplete (2026 working paper).
 
+- **[Coordinating Expertise in Software Development Teams](https://pubsonline.informs.org/doi/10.1287/mnsc.46.12.1554.12072)**: Samer Faraj and Lee Sproull examine locating expertise, recognizing when it is needed, and applying it in a cross-sectional study of 69 human software teams. Expertise coordination is associated with performance after accounting for expertise presence and administrative coordination. Transfer to AI teams is unverified (Management Science, 2000; publisher abstract).
+
 ### Robotics, swarms, and collective control
 
 - **[A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems](https://ai.stanford.edu/~gerkey/research/final_papers/mrta-taxonomy.pdf)**: Gerkey and Matarić classify multi-robot task-allocation problems and relate them to optimization methods. The analysis assumes independently assignable tasks (2004).
