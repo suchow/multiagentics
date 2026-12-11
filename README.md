@@ -1672,6 +1672,8 @@
 
 - **[AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems](https://arxiv.org/abs/2612.15688)**: Huanyu Qu, Weihao Zhang, Yitong Zhou, Lukai Li, and Songchen Ma combine event-driven agent scheduling, editable native program streams, and environments assembled at runtime. Resource comparisons replay selected Terminal-Bench tasks and scaled production traces; separate live-model runs validate execution. Native-stream isolation uses software checks under a single-user or cooperating-team trust model (2026 preprint).
 
+- **[Which Model for Which Role? Cost-Efficient Pareto Recommendation for LLM Agentic Workflows](https://arxiv.org/abs/2610.26676)**: Xie et al. introduce CC-Gittins, which shares evaluation results between quality-seeking and cost-seeking searches over model assignments in fixed workflows. Evaluation uses eight recorded benchmark matrices and two held-out query tests. Frontier coverage varies, and the method provides no complete-frontier recovery guarantee (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
