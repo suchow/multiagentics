@@ -2008,6 +2008,8 @@
 
 - **[Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation](https://arxiv.org/abs/2612.14727)**: Hirota studies Deviation Ratings and Affinity Entropy selection under noisy payoff estimates. Formal limits concern specified point estimators and sampling models, including symmetric two-player zero-sum games. Battle-log splits, perturbation tests, and high-margin controls examine empirical stability across selected benchmarks (2026 preprint).
 
+- **[Intervened partial replay for multi-turn agent trajectory repair](https://arxiv.org/abs/2612.17271)**: Modasiya et al. use a separate agent to diagnose completed worker–user transcripts and propose localized instructions before partial replay. Offline repair experiments compare interventions with self-reflection and rerolling in simulated service interactions and selected CRAFT-MD tasks. Best-of-N selection uses task outcomes (2026 preprint).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
