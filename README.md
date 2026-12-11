@@ -1533,6 +1533,8 @@
 
 - **[Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs](https://arxiv.org/abs/2612.13755)**: Wei, Yuan, Yuan, Chung, and Fu distill dialogue into role-specific linguistic memory without parameter updates. Evaluation uses referential games and simulated swarm tasks. New agents receive demonstrations or insights; transfer results depend on model capacity and protocol (2026 preprint).
 
+- **[Proxifield: Decentralized Multi-Agent Communication through Semantic Proximity](https://arxiv.org/abs/2609.20889)**: Pradyumna Tambwekar, Yenchia Feng, Deep Patel, and Karime Maamari combine deterministic semantic routing with local proposal, reply, and action decisions. Evaluation uses simulated drone search and HiddenBench. Agent-count scaling and permanent-dropout tests are confined to drone search (2026 preprint).
+
 ### LLM team architectures and orchestration
 
 - **[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversations](https://openreview.net/forum?id=BAakY1hNKS)**: Wu et al. introduce customizable agents combining LLMs, human inputs, and tools. Conversation patterns are programmed in natural language and code (COLM, 2024).
