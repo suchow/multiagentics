@@ -218,6 +218,8 @@
 
 - **[Administrative Behavior](https://www.simonandschuster.com/books/Administrative-Behavior-4th-Edition/Herbert-A-Simon/9780684835822)**: Herbert A. Simon analyzes organizations through participants’ decision-making, including authority, communication, and organizational identification (originally 1947; linked fourth edition, 1997; publisher description and excerpt).
 
+- **[Organizations](https://www.wiley.com/en-gb/shop/general-introductory-business-management/organizations-2nd-edition-p-9780631186311)**: James G. March and Herbert A. Simon, with Harold Guetzkow’s collaboration, analyze organizational decision-making through cognitive limits, attention, search, information flow, and coordination. This is theory about human organizations (originally 1958; linked second edition, 1993; publisher metadata and [authors’ introduction](https://iiif.library.cmu.edu/file/Simon_box00070_fld05373_bdl0001_doc0001/Simon_box00070_fld05373_bdl0001_doc0001.pdf) checked).
+
 - **[Organizations in Action: Social Science Bases of Administrative Theory](https://api.pageplace.de/preview/DT0400.9781351501101_A30394418/preview-9781351501101_A30394418.pdf)**: James D. Thompson analyzes organizational design in relation to technology, coordination demands, and environmental pressures. This is adjacent theory about human organizations (originally 1967; linked reprint preview, contents, and introductory material).
 
 - **[Convention: A Philosophical Study](https://onlinelibrary.wiley.com/doi/book/10.1002/9780470693711)**: David Lewis analyzes conventions as regular solutions to recurring coordination problems and applies the account to communication and language (1969; linked edition, 2002).
