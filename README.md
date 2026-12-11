@@ -2496,6 +2496,8 @@
 
 - **[Distributed Control Barrier Functions with Feasibility-Preserving Adaptive Allocation](https://arxiv.org/abs/2612.13203)**: Ming Li, Nicola De Carli, and Dimos V. Dimarogonas negotiate shared safety constraints using local feasibility margins and logarithmic barriers. Continuous-time guarantees require strictly feasible initialization, uniform centralized feasibility, and specified communication and constraint-switching assumptions. Evaluation simulates reach–avoid control with eight and twenty robots; sampled implementation includes feasibility restoration (2026 preprint).
 
+- **[Quantised GBP: Information Theoretic Compression For Multi-Robot Communication](https://arxiv.org/abs/2612.17096)**: Tom Yates, Yuzhou Cheng, Pedro A. M. Mediano, and Andrew J. Davison compress Gaussian belief-propagation messages through local prediction, whitening, and adaptive bit allocation. Evaluation uses synthetic localization and recorded 2D datasets. Payload savings exclude signaling overhead; reliable communication is assumed. Encoding takes roughly eight times longer in the synthetic comparison (2026 preprint).
+
 ## Researchers & labs
 
 ### Social simulation researchers
