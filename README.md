@@ -2755,6 +2755,7 @@
 
 ### Agent safety and social intelligence researchers
 
+- **[Audun Jøsang](https://www.mn.uio.no/ifi/english/people/aca/josang/index.html)**: University of Oslo; research on trust and reputation systems and reasoning under uncertainty with Subjective Logic.
 - **[Virginia Dignum](https://www.umu.se/en/staff/virginia-dignum/)**: Umeå University; research on responsible AI, formal models of agent organizations and social interaction, and human–agent teamwork.
 - **[Maarten Sap](https://maartensap.com/)**: Carnegie Mellon University / Allen Institute for AI; social intelligence in language agents (SOTOPIA).
 - **[Mert Cemri](https://people.eecs.berkeley.edu/~mert_cemri/)**: UC Berkeley; multi-agent failure taxonomy (MAST).
@@ -2763,6 +2764,7 @@
 
 ### Computational social science researchers
 
+- **[Paul Resnick](https://presnick.github.io/)**: University of Michigan School of Information; research on social computing, reputation systems, recommender systems, and online communities.
 - **[Scott E. Page](https://lsa.umich.edu/cscs/people/core-faculty/spage.html)**: University of Michigan; research on diversity in complex social systems, collective intelligence, and institutional design.
 - **[Iyad Rahwan](https://www.rahwan.me/)**: Max Planck Institute for Human Development; machine behavior and cooperative AI.
 
