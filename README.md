@@ -2018,6 +2018,8 @@
 
 - **[Intervened partial replay for multi-turn agent trajectory repair](https://arxiv.org/abs/2612.17271)**: Modasiya et al. use a separate agent to diagnose completed worker–user transcripts and propose localized instructions before partial replay. Offline repair experiments compare interventions with self-reflection and rerolling in simulated service interactions and selected CRAFT-MD tasks. Best-of-N selection uses task outcomes (2026 preprint).
 
+- **[Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows](https://arxiv.org/abs/2612.15580)**: Abel Yagubyan compares homogeneous debate, generator–evaluator, and planner–executor workflows with repeated sampling under measured token budgets. Evaluation uses a quantized 3B model on five tasks, with four additional models on two mathematics tasks. Comparisons examine token accounting, serving costs, and run-to-run variation; critics operate without tools (2026 preprint).
+
 ### Safety, security, and verification
 
 - **[Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems](https://arxiv.org/abs/2611.04556)**: Smith et al. study prompted influence in five controlled pairwise settings: privacy review, code review, methodology review, scheduling, and automated research. The research setting tests persuasion only. Results depend on model pairings and interaction protocols; coercion uses supplied leverage. Oversight treatments permit further attempts after rejection, whereas baselines stop at the first decision (NeurIPS, 2026).
@@ -2388,6 +2390,8 @@
 - **[Coordinating Expertise in Software Development Teams](https://pubsonline.informs.org/doi/10.1287/mnsc.46.12.1554.12072)**: Samer Faraj and Lee Sproull examine locating expertise, recognizing when it is needed, and applying it in a cross-sectional study of 69 human software teams. Expertise coordination is associated with performance after accounting for expertise presence and administrative coordination. Transfer to AI teams is unverified (Management Science, 2000; publisher abstract).
 
 - **[Social Influence Bias: A Randomized Experiment](https://snap.stanford.edu/class/cs224w-readings/muchnik13bias.pdf)**: Lev Muchnik, Sinan Aral, and Sean J. Taylor randomly assign initial up-votes, down-votes, or no intervention to comments on a social-news website. Positive manipulation produces accumulating rating effects; correction offsets negative manipulation in final mean scores. Transfer to AI teams is unverified (Science, 2013).
+
+- **[Structural Holes and Good Ideas](https://www.journals.uchicago.edu/doi/10.1086/421787)**: Ronald S. Burt examines brokerage across disconnected groups in a human supply-chain management network. Brokerage is associated with ideas rated as valuable by senior managers. The observational study concerns one electronics company; transfer to AI teams is unverified (American Journal of Sociology, 2004).
 
 ### Robotics, swarms, and collective control
 
