@@ -2508,6 +2508,8 @@
 
 - **[Quantised GBP: Information Theoretic Compression For Multi-Robot Communication](https://arxiv.org/abs/2612.17096)**: Tom Yates, Yuzhou Cheng, Pedro A. M. Mediano, and Andrew J. Davison compress Gaussian belief-propagation messages through local prediction, whitening, and adaptive bit allocation. Evaluation uses synthetic localization and recorded 2D datasets. Payload savings exclude signaling overhead; reliable communication is assumed. Encoding takes roughly eight times longer in the synthetic comparison (2026 preprint).
 
+- **[Pragmatic Embodied Spoken Instruction Following in Human-Robot Collaboration with Theory of Mind](https://arxiv.org/abs/2409.10849)**: Ying et al. combine VLM-generated symbolic representations with probabilistic goal inference to interpret noisy spoken instructions. Evaluation uses simulated household scenarios and a 15-participant study with a Stretch robot in a mock kitchen. The method assumes a symbolic task model and approximately rational human planning; perception errors limit performance (ICRA, 2026; linked preprint first submitted in 2024).
+
 ## Researchers & labs
 
 ### Social simulation researchers
