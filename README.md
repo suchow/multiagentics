@@ -793,6 +793,7 @@
 - **[Impossibility of Distributed Consensus with One Faulty Process](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf)**: Fischer, Lynch, and Paterson prove that deterministic consensus cannot guarantee termination in a fully asynchronous system with reliable messages and even one possible process crash (JACM, 1985).
 
 - **[The Byzantine Generals Problem](https://lamport.azurewebsites.net/pubs/byz.pdf)**: Lamport, Shostak, and Pease establish agreement protocols and fault-tolerance limits when participants may send conflicting information, under specified communication and authentication assumptions (1982).
+- **[Authenticated Algorithms for Byzantine Agreement](https://epubs.siam.org/doi/10.1137/0212045)**: D. Dolev and H. R. Strong study authenticated agreement in distributed systems with faulty processors. They analyze required communication phases and present protocols with polynomial message counts for correctly operating processors under their round-based authentication model (SIAM Journal on Computing, 1983; publisher abstract).
 
 - **[The Part-Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)**: Leslie Lamport presents Paxos for maintaining a consistent sequence of state-machine commands despite benign process and communication failures. Progress requires sufficient availability and timely communication; malicious failures are outside the model (ACM Transactions on Computer Systems, 1998; linked copy corrected in 2000).
 
