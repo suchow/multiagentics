@@ -783,6 +783,8 @@
 
 - **[Distributed Local Guidance for High-Performance MAPF](https://arxiv.org/abs/2612.12689)**: Haruki Watanabe and Keisuke Okumura parallelize local-guidance construction through spatial agent groups and round-level synchronization. PIBT and LaCAM perform the subsequent collision-free search. Evaluation covers one-shot and lifelong MAPF on benchmark maps; results use one multicore machine, and partition granularity trades runtime against solution quality (2026 preprint).
 
+- **[Optimally Solving Dec-POMDPs as Continuous-State MDPs](https://jair.org/index.php/jair/article/view/10986)**: Jilles Steeve Dibangoye, Christopher Amato, Olivier Buffet, and François Charpillet reformulate finite-horizon Dec-POMDPs as deterministic, continuous-state occupancy MDPs and introduce feature-based heuristic search. Centralized offline planning produces decentralized policies under known finite-space models with shared rewards (JAIR, 2016).
+
 ### Distributed systems and consensus
 
 - **[Time, Clocks, and the Ordering of Events in a Distributed System](https://lamport.azurewebsites.net/pubs/time-clocks.pdf)**: Leslie Lamport defines causal event ordering and logical clocks for coordinating message-passing processes (Communications of the ACM, 1978).
