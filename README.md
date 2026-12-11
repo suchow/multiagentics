@@ -1133,6 +1133,8 @@
 
 - **[Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction](https://arxiv.org/abs/2612.14735)**: Witt and Klinger study software controllers choosing LLM reasoning settings under peer-score payments minus token costs. A five-run online comparison finds no clear accuracy gain over agreement or flat payments. A separate symmetric signal model permits costly-effort equilibria with information-losing reports; joint computation-and-reporting deployment remains future work (2026 preprint).
 
+- **[Emergence of Norms through Social Learning](https://ijcai.org/proceedings/2007/243)**: Sandip Sen and Stéphane Airiau study convention formation through private encounters with randomly selected, anonymous partners. Simulations use small coordination and social-dilemma games with observable opponent actions. They vary population composition, learning algorithms, and inter-group interaction (IJCAI, 2007).
+
 ### Multi-agent reinforcement learning
 
 - **[Markov games as a framework for multi-agent reinforcement learning](https://aima.eecs.berkeley.edu/~russell/classes/cs294/f21/papers/Littman_ICML94_Markov_Games.pdf)**: Michael L. Littman formulates multi-agent reinforcement learning through Markov games and presents minimax-Q for two-player zero-sum settings (ICML, 1994).
