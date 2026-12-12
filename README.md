@@ -30,6 +30,7 @@
 - [Researchers & labs](#researchers--labs)
   - [Social simulation researchers](#social-simulation-researchers)
   - [Cooperative AI and game theory researchers](#cooperative-ai-and-game-theory-researchers)
+  - [Behavioral game theory and experimental economics researchers](#behavioral-game-theory-and-experimental-economics-researchers)
   - [Classical multi-agent systems researchers](#classical-multi-agent-systems-researchers)
   - [Multi-agent learning researchers](#multi-agent-learning-researchers)
   - [LLM collaboration researchers](#llm-collaboration-researchers)
@@ -2705,6 +2706,16 @@
 - **[H. Peyton Young](https://www.nuffield.ox.ac.uk/people/profiles/peyton-young/)**: Nuffield College, University of Oxford; research on the evolution of social norms and institutions and learning in strategic environments.
 - **[Brian Skyrms](https://philosophy.stanford.edu/people/brian-skyrms)**: UC Irvine and Stanford University, where he is an emeritus professor; research on evolution and learning in games, signaling, information transfer, and social contracts.
 - **[William H. Sandholm](https://users.ssc.wisc.edu/~whs/)**: University of Wisconsin–Madison researcher, deceased in 2020; work on population games and dynamic models of evolution and learning in games.
+
+- **[René Carmona](https://carmona.princeton.edu/)**: Princeton University, professor emeritus; research on stochastic control, stochastic games, mean-field games, and reinforcement learning.
+
+- **[François Delarue](https://math.univ-cotedazur.fr/u/delarue/)**: Université Côte d’Azur, Laboratoire J. A. Dieudonné; research on stochastic analysis, probability, partial differential equations, and mean-field models and games.
+
+- **[Minyi Huang](https://carleton.ca/math/people/minyi-huang/)**: Carleton University; research on mean-field games and control, games over large networks, and stochastic algorithms in distributed multiagent systems.
+
+- **[Peter E. Caines](https://www.mcgill.ca/cim/caines)**: McGill University; research on stochastic systems, mean-field control and games, graphon models, and systems on complex networks.
+
+- **[Roland P. Malhamé](https://www.polymtl.ca/expertises/en/malhame-roland-p)**: Polytechnique Montréal, adjunct professor; research on stochastic systems and control, mean-field games, and decentralized coordination of energy systems.
 - **[Michael P. Wellman](https://strategicreasoning.org/michael-p-wellman/)**: University of Michigan; empirical game-theoretic analysis and market games.
 - **[David C. Parkes](https://parkes.seas.harvard.edu/)**: Harvard University; mechanism design and economics-and-computation.
 - **[Tim Roughgarden](https://www.ias.edu/scholars/tim-roughgarden)**: Institute for Advanced Study; research on algorithmic game theory, auctions, markets, and network games.
@@ -2744,6 +2755,22 @@
 - **[Asuman Ozdaglar](https://mitibm.mit.edu/people/asu-ozdaglar/)**: MIT; research on optimization, game theory, and the analysis of technological, social, and economic multi-agent networks.
 
 - **[Christian Hilbe](https://it-u.at/en/research/professors/christian-hilbe/)**: IT:U; research on evolutionary game theory, repeated games, cooperation, and social behavior through mathematical models, simulations, and behavioral experiments.
+
+### Behavioral game theory and experimental economics researchers
+
+- **[Alvin E. Roth](https://profiles.stanford.edu/alvin-roth)**: Stanford University; research on matching, market design, game theory, and experimental economics.
+
+- **[Ido Erev](https://dds.technion.ac.il/people/academic-staff/ido-erev/)**: Technion; research on decisions from experience, behavioral learning, choice prediction, and the interaction between incentives and choice environments.
+
+- **[Colin F. Camerer](https://www.hss.caltech.edu/people/colin-f-camerer)**: Caltech; research on behavioral game theory, experimental economics, and limited strategic thinking. His work studies human decisions, games, and markets using psychology and neuroscience.
+
+- **[Thomas R. Palfrey](https://www.hss.caltech.edu/people/thomas-r-palfrey)**: Caltech, professor emeritus; research on game theory, experimental economics, and strategic behavior under incomplete information, including auctions, bargaining, committee decisions, and mechanism design.
+
+- **[Charles R. Plott](https://www.hss.caltech.edu/people/charles-r-plott)**: Caltech, professor emeritus; research on experimental economics, mechanism and institutional design, information aggregation, voting, and market coordination.
+
+- **[Ernst Fehr](https://www.econ.uzh.ch/en/people/faculty/fehr.html)**: University of Zurich; research on human cooperation, social preferences, norms, incentives, and institutions.
+
+- **[Simon Gächter](https://www.nottingham.ac.uk/economics/people/simon.gaechter)**: University of Nottingham; behavioral experiments on voluntary cooperation, free riding, punishment, and material and psychological incentives.
 
 ### Classical multi-agent systems researchers
 
@@ -2820,7 +2847,6 @@
 
 ### Multi-agent learning researchers
 
-
 - **[Michael L. Littman](https://vivo.brown.edu/display/mlittman)**: Brown University; research on reinforcement learning, multi-agent learning, and decision-making under uncertainty.
 - **[Amy Greenwald](https://cs.brown.edu/people/faculty/amy/)**: Brown University; research on multi-agent systems, reinforcement learning, algorithmic game theory, and the dynamics of agent interactions.
 - **[Marc Lanctot](https://mlanctot.info/)**: Research on game-theoretic multi-agent reinforcement learning, equilibrium computation, and search. His work includes OpenSpiel, policy-space response oracles, and Monte Carlo counterfactual regret minimization.
@@ -2837,15 +2863,6 @@
 - **[Tatjana Chavdarova](https://chavdarova.github.io/)**: TU Wien; leads the Game-Theoretic Machine Learning group, with research on learning in games, multi-agent reinforcement learning, and mechanism design.
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
 
-- **[René Carmona](https://carmona.princeton.edu/)**: Princeton University, professor emeritus; research on stochastic control, stochastic games, mean-field games, and reinforcement learning.
-
-- **[François Delarue](https://math.univ-cotedazur.fr/u/delarue/)**: Université Côte d’Azur, Laboratoire J. A. Dieudonné; research on stochastic analysis, probability, partial differential equations, and mean-field models and games.
-
-- **[Minyi Huang](https://carleton.ca/math/people/minyi-huang/)**: Carleton University; research on mean-field games and control, games over large networks, and stochastic algorithms in distributed multiagent systems.
-
-- **[Peter E. Caines](https://www.mcgill.ca/cim/caines)**: McGill University; research on stochastic systems, mean-field control and games, graphon models, and systems on complex networks.
-
-- **[Roland P. Malhamé](https://www.polymtl.ca/expertises/en/malhame-roland-p)**: Polytechnique Montréal, adjunct professor; research on stochastic systems and control, mean-field games, and decentralized coordination of energy systems.
 - **[Nicolò Cesa-Bianchi](https://cesa-bianchi.di.unimi.it/index.html)**: University of Milan; research on online learning, sequential decision-making, digital markets, and multi-agent learning.
 - **[Gábor Lugosi](https://bse.eu/people/lugosi-gabor)**: ICREA, Universitat Pompeu Fabra, and Barcelona School of Economics; research on learning theory, online learning, sequential optimization, and game-theoretic learning.
 - **[Sham Kakade](https://shamulent.github.io/)**: Harvard University; research on reinforcement learning, sequential decision-making, and multi-agent learning, including sample complexity and limits of independent learning in Markov games.
@@ -2916,18 +2933,7 @@
 
 - **[Paul Resnick](https://presnick.github.io/)**: University of Michigan School of Information; research on social computing, reputation systems, recommender systems, and online communities.
 - **[Scott E. Page](https://lsa.umich.edu/cscs/people/core-faculty/spage.html)**: University of Michigan; research on diversity in complex social systems, collective intelligence, and institutional design.
-- **[Alvin E. Roth](https://profiles.stanford.edu/alvin-roth)**: Stanford University; research on matching, market design, game theory, and experimental economics.
 
-- **[Ido Erev](https://dds.technion.ac.il/people/academic-staff/ido-erev/)**: Technion; research on decisions from experience, behavioral learning, choice prediction, and the interaction between incentives and choice environments.
-
-- **[Colin F. Camerer](https://www.hss.caltech.edu/people/colin-f-camerer)**: Caltech; research on behavioral game theory, experimental economics, and limited strategic thinking. His work studies human decisions, games, and markets using psychology and neuroscience.
-
-- **[Thomas R. Palfrey](https://www.hss.caltech.edu/people/thomas-r-palfrey)**: Caltech, professor emeritus; research on game theory, experimental economics, and strategic behavior under incomplete information, including auctions, bargaining, committee decisions, and mechanism design.
-
-- **[Charles R. Plott](https://www.hss.caltech.edu/people/charles-r-plott)**: Caltech, professor emeritus; research on experimental economics, mechanism and institutional design, information aggregation, voting, and market coordination.
-
-- **[Ernst Fehr](https://www.econ.uzh.ch/en/people/faculty/fehr.html)**: University of Zurich; research on human cooperation, social preferences, norms, incentives, and institutions.
-- **[Simon Gächter](https://www.nottingham.ac.uk/economics/people/simon.gaechter)**: University of Nottingham; behavioral experiments on voluntary cooperation, free riding, punishment, and material and psychological incentives.
 - **[Iyad Rahwan](https://www.rahwan.me/)**: Max Planck Institute for Human Development; machine behavior and cooperative AI.
 
 - **[Joanna J. Bryson](https://www.hertie-school.org/en/research/faculty-and-researchers/profile/person/bryson)**: Hertie School; Professor of Ethics and Technology, researching technology’s effects on human cooperation and the governance of AI and digital systems.
