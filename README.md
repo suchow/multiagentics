@@ -2898,6 +2898,10 @@
 - **[Scott E. Page](https://lsa.umich.edu/cscs/people/core-faculty/spage.html)**: University of Michigan; research on diversity in complex social systems, collective intelligence, and institutional design.
 - **[Colin F. Camerer](https://www.hss.caltech.edu/people/colin-f-camerer)**: Caltech; research on behavioral game theory, experimental economics, and limited strategic thinking. His work studies human decisions, games, and markets using psychology and neuroscience.
 
+- **[Thomas R. Palfrey](https://www.hss.caltech.edu/people/thomas-r-palfrey)**: Caltech, professor emeritus; research on game theory, experimental economics, and strategic behavior under incomplete information, including auctions, bargaining, committee decisions, and mechanism design.
+
+- **[Charles R. Plott](https://www.hss.caltech.edu/people/charles-r-plott)**: Caltech, professor emeritus; research on experimental economics, mechanism and institutional design, information aggregation, voting, and market coordination.
+
 - **[Ernst Fehr](https://www.econ.uzh.ch/en/people/faculty/fehr.html)**: University of Zurich; research on human cooperation, social preferences, norms, incentives, and institutions.
 - **[Simon Gächter](https://www.nottingham.ac.uk/economics/people/simon.gaechter)**: University of Nottingham; behavioral experiments on voluntary cooperation, free riding, punishment, and material and psychological incentives.
 - **[Iyad Rahwan](https://www.rahwan.me/)**: Max Planck Institute for Human Development; machine behavior and cooperative AI.
