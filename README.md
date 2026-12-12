@@ -2896,6 +2896,8 @@
 
 - **[Paul Resnick](https://presnick.github.io/)**: University of Michigan School of Information; research on social computing, reputation systems, recommender systems, and online communities.
 - **[Scott E. Page](https://lsa.umich.edu/cscs/people/core-faculty/spage.html)**: University of Michigan; research on diversity in complex social systems, collective intelligence, and institutional design.
+- **[Colin F. Camerer](https://www.hss.caltech.edu/people/colin-f-camerer)**: Caltech; research on behavioral game theory, experimental economics, and limited strategic thinking. His work studies human decisions, games, and markets using psychology and neuroscience.
+
 - **[Ernst Fehr](https://www.econ.uzh.ch/en/people/faculty/fehr.html)**: University of Zurich; research on human cooperation, social preferences, norms, incentives, and institutions.
 - **[Simon Gächter](https://www.nottingham.ac.uk/economics/people/simon.gaechter)**: University of Nottingham; behavioral experiments on voluntary cooperation, free riding, punishment, and material and psychological incentives.
 - **[Iyad Rahwan](https://www.rahwan.me/)**: Max Planck Institute for Human Development; machine behavior and cooperative AI.
