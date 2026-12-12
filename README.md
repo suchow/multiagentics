@@ -2902,6 +2902,10 @@
 
 - **[Paul Resnick](https://presnick.github.io/)**: University of Michigan School of Information; research on social computing, reputation systems, recommender systems, and online communities.
 - **[Scott E. Page](https://lsa.umich.edu/cscs/people/core-faculty/spage.html)**: University of Michigan; research on diversity in complex social systems, collective intelligence, and institutional design.
+- **[Alvin E. Roth](https://profiles.stanford.edu/alvin-roth)**: Stanford University; research on matching, market design, game theory, and experimental economics.
+
+- **[Ido Erev](https://dds.technion.ac.il/people/academic-staff/ido-erev/)**: Technion; research on decisions from experience, behavioral learning, choice prediction, and the interaction between incentives and choice environments.
+
 - **[Colin F. Camerer](https://www.hss.caltech.edu/people/colin-f-camerer)**: Caltech; research on behavioral game theory, experimental economics, and limited strategic thinking. His work studies human decisions, games, and markets using psychology and neuroscience.
 
 - **[Thomas R. Palfrey](https://www.hss.caltech.edu/people/thomas-r-palfrey)**: Caltech, professor emeritus; research on game theory, experimental economics, and strategic behavior under incomplete information, including auctions, bargaining, committee decisions, and mechanism design.
