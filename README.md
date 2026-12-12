@@ -2773,6 +2773,8 @@
 
 ### Agent safety and social intelligence researchers
 
+- **[Michael Fisher](https://tas.ac.uk/spotlight-on-michael-fisher/)**: University of Manchester; research on verification, safety, ethics, and trustworthiness of autonomous systems.
+- **[Clare Dixon](https://research.manchester.ac.uk/en/persons/clare.dixon/)**: University of Manchester; research on formal verification of robotics and autonomous systems, model checking, and theorem proving for temporal and modal logics.
 - **[Marta Kwiatkowska](https://www.cs.ox.ac.uk/marta.kwiatkowska/)**: University of Oxford; emeritus professor researching probabilistic verification, strategy synthesis, and stochastic-game models, including PRISM and PRISM-games.
 - **[David Parker](https://www.cs.ox.ac.uk/people/david.parker/home.html)**: University of Oxford; research on probabilistic verification, robust decision-making, and verification of multi-agent systems using stochastic games.
 - **[Audun Jøsang](https://www.mn.uio.no/ifi/english/people/aca/josang/index.html)**: University of Oslo; research on trust and reputation systems and reasoning under uncertainty with Subjective Logic.
