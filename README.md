@@ -170,6 +170,8 @@
 
 - **[Fair division of indivisible goods: Recent progress and open questions](https://eprints.gla.ac.uk/301939/1/301939.pdf)**: Amanatidis et al. survey algorithms and fairness relaxations for allocating indivisible goods, primarily under nonnegative additive valuations. Topics include envy-freeness up to one or any good, maximin share, efficiency, and truthfulness. The research outlook reflects the literature in 2023 (Artificial Intelligence, 2023).
 
+- **[Mixed Fair Division: A Survey](https://www.jair.org/index.php/jair/article/view/15800)**: Shengxin Liu, Xinhang Lu, Mashbat Suzuki, and Toby Walsh survey allocation of mixed goods and chores, combinations of divisible and indivisible goods, and indivisible goods with subsidies. They review fairness notions, algorithms, and open questions, primarily under additive utilities (Journal of Artificial Intelligence Research, 2024).
+
 - **[Rules of Encounter: Designing Conventions for Automated Negotiation among Computers](https://mitpress.mit.edu/9780262181594/rules-of-encounter/)**: Rosenschein and Zlotkin study interaction protocols for autonomous agents with different goals through game-theoretic models of negotiation (MIT Press, 1994).
 
 - **[Strategic Negotiation in Multiagent Environments](https://mitpress.mit.edu/9780262112642/strategic-negotiation-in-multiagent-environments/)**: Sarit Kraus develops strategic negotiation methods for self-interested agents using game theory, economic models, and AI techniques (MIT Press, 2001).
