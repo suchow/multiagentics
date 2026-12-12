@@ -117,6 +117,8 @@
 
 - **[Dynamic Noncooperative Game Theory](https://epubs.siam.org/doi/book/10.1137/1.9781611971132)**: Tamer Başar and Geert Jan Olsder develop dynamic and differential game theory for zero-sum and nonzero-sum settings, emphasizing information patterns and Nash and Stackelberg equilibria (originally 1982; linked revised SIAM edition, 1999; publisher description and contents).
 
+- **[Probabilistic Theory of Mean Field Games with Applications I](https://link.springer.com/book/10.1007/978-3-319-58920-6)**: René Carmona and François Delarue develop a two-volume reference on probabilistic mean-field game theory. Volume I treats games without common noise, forward-backward stochastic differential equations, Wasserstein calculus, and mean-field control. [Volume II](https://link.springer.com/book/10.1007/978-3-319-56436-4) treats common noise, master equations, and finite-player approximations (Springer, 2018; publisher descriptions and contents).
+
 - **[Fast and Flexible Multiagent Decision-Making](https://doi.org/10.1146/annurev-control-090523-100059)**: Leonard, Bizyaeva, and Franci review decentralized nonlinear opinion dynamics for multi-option decisions in networked agent systems. They cover bifurcation analysis, feedback, and applications to robot teams and collective behavior (Annual Review of Control, Robotics, and Autonomous Systems, 2024).
 
 - **[A Concise Introduction to Decentralized POMDPs](https://www.fransoliehoek.net/pub-html/htmlfiles/b2hd-OliehoekAmato16book.html)**: Frans A. Oliehoek and Christopher Amato introduce cooperative planning with decentralized observations and survey exact and approximate solution methods (Springer, 2016).
