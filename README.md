@@ -2426,6 +2426,8 @@
 
 - **[Collective dynamics of ‘small-world’ networks](https://ndg.asc.upenn.edu/wp-content/uploads/2016/04/Watts-Strogatz-1998.pdf)**: Duncan J. Watts and Steven H. Strogatz show how sparse random rewiring can combine high clustering with short average path lengths. Their dynamical models examine spreading, collective computation, cooperation, and synchronization. Effects depend on the modeled task; this is adjacent network theory for multi-agent communication (Nature, 1998).
 
+- **[Emergence of Scaling in Random Networks](https://www.barabasi.com/media/Emergence-Barabasi-1999_gN74Tws.pdf)**: Albert-László Barabási and Réka Albert model network growth through new vertices attaching to existing vertices with probability proportional to degree. This process produces a stationary power-law degree distribution under the specified assumptions. It provides adjacent theory for multi-agent network formation (Science, 1999).
+
 - **[Absorptive Capacity: A New Perspective on Learning and Innovation](https://josephmahoney.web.illinois.edu/BA545_Fall%202013/Cohen%20and%20Levinthal%20%281990%29.pdf)**: Wesley M. Cohen and Daniel A. Levinthal analyze how prior related knowledge and organizational expertise affect the recognition, assimilation, and use of external information. They develop an R&D-investment model and test predictions using firm data; transfer to AI-agent organizations is unverified (Administrative Science Quarterly, 1990).
 
 - **[The Nature of the Firm](https://prawo.uwr.edu.pl/wp-content/uploads/sites/210/2023/08/coase1937.pdf)**: R. H. Coase explains firm organization through the costs of coordinating production by market exchange and managerial direction. This is economic theory about firms in an exchange economy (Economica, 1937).
