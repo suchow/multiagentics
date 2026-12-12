@@ -297,7 +297,7 @@
 
 ## Environments & simulation
 
-- **[PettingZoo](https://github.com/Farama-Foundation/PettingZoo)**: A Python API standard and environment suite for multi-agent reinforcement learning, maintained by the Farama Foundation.
+- **[PettingZoo](https://github.com/Farama-Foundation/PettingZoo)**: A Python API standard and environment suite for multi-agent reinforcement learning, maintained by the Farama Foundation. Its [official documentation](https://pettingzoo.farama.org/) describes the AEC API for sequential, turn-based environments and the Parallel API for simultaneous actions.
 
 - **[MPE2](https://mpe2.farama.org/)**: Farama’s maintained successor to PettingZoo MPE provides communication-oriented particle environments for cooperative and adversarial multi-agent reinforcement learning. It supports PettingZoo’s Agent Environment Cycle and Parallel APIs.
 
