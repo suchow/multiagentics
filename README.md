@@ -2836,6 +2836,10 @@
 - **[Shie Mannor](https://rlrl.net.technion.ac.il/shie-mannor/)**: Technion; research on reinforcement learning, learning in multi-agent systems, stochastic and dynamic games, and decision-making under uncertainty.
 - **[Tatjana Chavdarova](https://chavdarova.github.io/)**: TU Wien; leads the Game-Theoretic Machine Learning group, with research on learning in games, multi-agent reinforcement learning, and mechanism design.
 - **[Tamer Başar](https://tamerbasar.csl.illinois.edu/)**: Emeritus and research professor at the University of Illinois Urbana-Champaign; research on multi-agent reinforcement learning, dynamic games, stochastic teams, and distributed control.
+
+- **[René Carmona](https://carmona.princeton.edu/)**: Princeton University, professor emeritus; research on stochastic control, stochastic games, mean-field games, and reinforcement learning.
+
+- **[François Delarue](https://math.univ-cotedazur.fr/u/delarue/)**: Université Côte d’Azur, Laboratoire J. A. Dieudonné; research on stochastic analysis, probability, partial differential equations, and mean-field models and games.
 - **[Nicolò Cesa-Bianchi](https://cesa-bianchi.di.unimi.it/index.html)**: University of Milan; research on online learning, sequential decision-making, digital markets, and multi-agent learning.
 - **[Gábor Lugosi](https://bse.eu/people/lugosi-gabor)**: ICREA, Universitat Pompeu Fabra, and Barcelona School of Economics; research on learning theory, online learning, sequential optimization, and game-theoretic learning.
 - **[Sham Kakade](https://shamulent.github.io/)**: Harvard University; research on reinforcement learning, sequential decision-making, and multi-agent learning, including sample complexity and limits of independent learning in Markov games.
