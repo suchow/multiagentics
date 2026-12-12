@@ -411,6 +411,7 @@
 
 ## Cooperative AI, coordination & game theory
 
+- **[libMultiRobotPlanning](https://github.com/whoenig/libMultiRobotPlanning)**: Wolfgang Hönig’s templated C++14 library for multi-robot path planning and task assignment. Includes CBS, ECBS, joint task-assignment variants, and prioritized planning examples using SIPP. The README documents testing on Ubuntu 16.04; compatibility with current toolchains requires checking.
 - **[Pabutools](https://comsoc-community.github.io/pabutools/index.html)**: Python tools for budget-constrained project allocation, with participatory-budgeting voting rules, outcome analysis, and support for Pabulib data.
 - **[abcvoting](https://abcvoting.readthedocs.io/en/stable/index.html)**: A Python library for approval-based committee voting, with functions for computing winning committees and checking properties of a specified committee.
 - **[Preferential Voting Tools (pref_voting)](https://pref-voting.readthedocs.io/en/latest/)**: Python tools for studying preferential, graded, and cardinal voting methods, generating election profiles, and examining axiom violations.
