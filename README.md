@@ -2902,6 +2902,7 @@
 
 - **[Jacob Beal](https://jakebeal.github.io/)**: Research on engineered self-organization, aggregate and spatial computing, and collective behavior through local interactions.
 
+- **[M. Bernardine Dias](https://www.cs.cmu.edu/~mbdias/)**: Research on market-based multirobot coordination and task allocation with interrelated utilities and constraints. Former faculty member at Carnegie Mellon’s Robotics Institute, November 2003–June 2016.
 - **[G. Ayorkor Korsah](https://ashesi.edu.gh/faculty-profile/g-ayorkor-korsah-ph-d/)**: Ashesi University; research on robotics planning, multi-robot coordination, and task allocation with dependencies, including the iTax taxonomy.
 - **[Iain D. Couzin](https://www.ab.mpg.de/person/98158)**: Director at the Max Planck Institute of Animal Behavior and professor at the University of Konstanz; studies collective behavior across biological systems, including insect swarms, fish schools, and primate groups.
 - **[Irene Giardina](https://sites.google.com/uniroma1.it/irene-giardina)**: Professor of theoretical physics at Sapienza University of Rome; research on collective behavior in biological systems and statistical physics, with the Collective Behaviour in Biological Systems laboratory.
