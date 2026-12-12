@@ -401,6 +401,7 @@
 
 ## Cooperative AI, coordination & game theory
 
+- **[Pabutools](https://comsoc-community.github.io/pabutools/index.html)**: Python tools for budget-constrained project allocation, with participatory-budgeting voting rules, outcome analysis, and support for Pabulib data.
 - **[abcvoting](https://abcvoting.readthedocs.io/en/stable/index.html)**: A Python library for approval-based committee voting, with functions for computing winning committees and checking properties of a specified committee.
 - **[Preferential Voting Tools (pref_voting)](https://pref-voting.readthedocs.io/en/latest/)**: Python tools for studying preferential, graded, and cardinal voting methods, generating election profiles, and examining axiom violations.
 - **[fairpyx](https://github.com/ariel-research/fairpyx)**: A Python library of fair-allocation algorithms, emphasizing course allocation with agent valuations, capacities, and conflicts. Documentation includes examples for comparing algorithms and tracing their execution.
@@ -473,6 +474,7 @@
 - **[CraigslistBargain](https://huggingface.co/datasets/stanfordnlp/craigslist_bargains)**: He, Chen, Balakrishnan, and Liang release buyer–seller dialogues for studying strategic bargaining over products described in Craigslist listings (EMNLP, 2018).
 
 - **[PrefLib](https://www.preflib.org/)**: A library of preference datasets in standardized formats for computational social choice and related research, with Python tools for reading and analyzing instances.
+- **[Pabulib](https://pabulib.org/)**: A library of participatory-budgeting data in a common `.pb` format. Instances include budgets, project costs, and votes; the format supports approval, ordinal, cumulative, and scoring ballots.
 
 - **[DICES Dataset: Diversity in Conversational AI Evaluation for Safety](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a74b697bce4cac6c91896372abaa8863-Abstract-Datasets_and_Benchmarks.html)**: Aroyo et al. release human safety judgments for two sets of adversarial chatbot conversations, with individual ratings and rater demographics for studying disagreement and aggregation. Conversation samples and demographic categories are limited (NeurIPS, 2023; adjacent human feedback dataset).
 
