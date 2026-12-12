@@ -170,6 +170,7 @@
 - **[Distributed Algorithms](https://groups.csail.mit.edu/tds/distalgs.html)**: Nancy A. Lynch develops automata-based models for distributed algorithms, including consensus, communication, resource allocation, and synchronization. Results are organized by timing assumptions and by shared-memory or message-passing communication (Morgan Kaufmann, 1996).
 
 - **[Handbook of Computational Social Choice](https://www.cambridge.org/core/books/handbook-of-computational-social-choice/8AF63E87F76A5FC974D5E73536C52BD6)**: Edited by Brandt, Conitzer, Endriss, Lang, and Procaccia, this reference covers voting, preference aggregation, allocation, and collective decision-making (Cambridge University Press, 2016).
+- **[Multi-Winner Voting with Approval Preferences](https://link.springer.com/book/10.1007/978-3-031-09016-5)**: Martin Lackner and Piotr Skowron introduce approval-based committee voting, with chapters on voting rules, axiomatic properties, proportionality, algorithms, computational complexity, and applications (Springer, 2023; released November 2022; open access).
 
 - **[Fair Division and Collective Welfare](https://mitpress.mit.edu/9780262134231/fair-division-and-collective-welfare/)**: Hervé Moulin examines axiomatic approaches to fair division and collective welfare, including utilitarian, Nash, and leximin criteria, voting, the Shapley value, and resource allocation (MIT Press, 2003; publisher description).
 
