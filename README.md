@@ -1728,6 +1728,8 @@
 
 - **[M-Claw: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration](https://arxiv.org/abs/2612.16525)**: Liu et al. coordinate planning, generation, inspection, and revision to synthesize multilingual instruction data. Evaluation includes expert ratings, downstream instruction tuning, and role and feedback ablations across nine languages. Matched-token comparisons equalize student training; synthesis costs remain unmatched (2026 preprint).
 
+- **[RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems](https://arxiv.org/abs/2612.17124)**: Yuanyuan Liu, Zhenbo Fu, Chaoyi Chen, Qiange Wang, and Yanfeng Zhang organize multi-agent memory into owner-specific records, collaboration graphs, and insights scoped to individuals, pairs, or subteams. Evaluation spans MARBLE and three G-Memory tasks, with memory retrieved only from earlier completed tasks. Comparisons use adapted workflows and mostly single evaluation runs (2026 preprint).
+
 ### Debate, reasoning, and aggregation
 
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://proceedings.mlr.press/v235/du24e.html)**: Du et al. evaluate multiple LLM instances debating over several rounds on factuality and reasoning tasks (ICML, 2024).
@@ -2073,6 +2075,8 @@
 - **[Adversarial Policies: Attacking Deep Reinforcement Learning](https://people.eecs.berkeley.edu/~russell/papers/iclr20-adversarial.pdf)**: Gleave et al. train adversarial opponent policies against fixed, black-box victims in zero-sum simulated robotics games. Opponent actions induce observations that disrupt the victims without directly modifying their inputs (ICLR, 2020).
 
 - **[Architecture Matters for Multi-Agent Security](https://proceedings.mlr.press/v306/hagag26a.html)**: Hagag et al. compare roles, interaction topology, and memory visibility in web-agent systems. Their evaluation separates planning refusal, execution interception, and completed attacks (ICML, 2026).
+
+- **[Forensic Localization in LLM Multi-Agent Systems](https://arxiv.org/abs/2612.09438)**: Anjun Gao, Yueyang Quan, Yufei Xia, Zhuqing Liu, and Minghong Fang introduce MAFL-Bench and MATracer to trace attack-induced tool invocations to source agents, compromised modules, and payload units. The method uses provider-visible execution traces, a known incorrect target tool, and proxy-model likelihood queries. Evaluation uses simulated tools under a primarily single-source compromise model (2026 preprint).
 
 - **[Execution-Bound Authorization for Delegated AI Agents](https://arxiv.org/abs/2612.00103)**: Ali Akarma, Gohar Ali, Toqeer Ali Syed, Salman Jan, and Mansur Arief bind tool calls to single-use permits and attenuating delegation chains through a trusted gateway. Security claims depend on explicit trust assumptions. AgentDojo evaluation contrasts automatic approval with a ground-truth oracle confirmer (2026 preprint).
 
