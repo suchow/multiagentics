@@ -395,6 +395,7 @@
 
 ## Cooperative AI, coordination & game theory
 
+- **[fairpyx](https://github.com/ariel-research/fairpyx)**: A Python library of fair-allocation algorithms, emphasizing course allocation with agent valuations, capacities, and conflicts. Documentation includes examples for comparing algorithms and tracing their execution.
 - **[Cooperative AI: machines must learn to find common ground (Nature 2021)](https://doi.org/10.1038/d41586-021-01170-0)**: A Nature comment by Dafoe and colleagues arguing that AI research should be reconceived to address problems of cooperation.
 - **[Non-Cooperative Games](https://cs.uwaterloo.ca/~klarson/teaching/F04-886/papers/nash51.pdf)**: John Nash defines equilibrium for finite non-cooperative games and proves its existence (1951).
 
