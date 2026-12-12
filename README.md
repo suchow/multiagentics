@@ -1279,7 +1279,7 @@
 
 - **[Actor-Attention-Critic for Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v97/iqbal19a.html)**: Shariq Iqbal and Fei Sha introduce MAAC, which trains decentralized policies using centralized critics with a shared attention mechanism. Attention selects relevant information for each agent during critic computation (ICML, 2019).
 
-- **[FACMAC: Factored Multi-Agent Centralised Policy Gradients](https://proceedings.neurips.cc/paper_files/paper/2021/file/65b9eea6e1cc6bb9f0cd2a47751a186f-Paper.pdf)**: Peng et al. combine a factored centralized critic with joint-action policy gradients. They introduce Multi-Agent MuJoCo, a continuous-control benchmark that divides a robot’s controls among cooperating agents (NeurIPS, 2021).
+- **[FACMAC: Factored Multi-Agent Centralised Policy Gradients](https://proceedings.neurips.cc/paper_files/paper/2021/file/65b9eea6e1cc6bb9f0cd2a47751a186f-Paper.pdf)**: Peng et al. combine a factored centralized critic with joint-action policy gradients. They introduce Multi-Agent MuJoCo, a continuous-control benchmark that divides a robot’s controls among cooperating agents (NeurIPS, 2021). The [Gymnasium-Robotics implementation](https://robotics.farama.org/envs/MaMuJoCo/index.html) uses PettingZoo’s parallel API and supports custom agent factorizations.
 
 - **[Deep Coordination Graphs](https://proceedings.mlr.press/v119/boehmer20a.html)**: Wendelin Boehmer, Vitaly Kurin, and Shimon Whiteson factor joint action values into pairwise payoffs on a coordination graph and select joint actions through local message passing. Evaluation uses predator-prey and StarCraft II tasks (ICML, 2020).
 
