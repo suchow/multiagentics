@@ -2943,6 +2943,7 @@
 - **[Spring Berman and the Autonomous Collective Systems Laboratory](https://faculty.engineering.asu.edu/acs/)**: An Arizona State University group studying the modeling, analysis, and scalable control of multi-robot systems, with connections to biological collective behavior. Berman directs the lab.
 - **[Kumar Robotics](https://kumarrobotics.org/)**: A group within Penn’s GRASP laboratory studying autonomous ground and aerial robots, bio-inspired collective behavior, and robot swarms.
 - **[Daniela Rus and Distributed Robotics Laboratory](https://www.csail.mit.edu/research/distributed-robotics-laboratory)**: MIT CSAIL; research on networked, distributed, and collaborative robotics. Topics include algorithms for collaborating machines and people, perception, planning, and control.
+- **[Javier Alonso-Mora and Autonomous Multi-robots Laboratory](https://www.tudelft.nl/en/staff/j.alonsomora/)**: TU Delft; research on navigation, motion planning, learning, and control for multi-robot systems interacting with other robots and humans in dynamic and uncertain environments.
 - **[Robotic Embedded Systems Laboratory (RESL)](https://uscresl.org/)**: A University of Southern California group studying multi-robot systems and networked robots, with an emphasis on planning, optimization, and environmental monitoring.
 - **[Multi-robot Systems (MRS) group](https://mrs.fel.cvut.cz/)**: A Czech Technical University in Prague group studying multi-robot motion planning, communication, coordination, and stabilization, including aerial robot swarms.
 
