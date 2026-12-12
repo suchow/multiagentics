@@ -2655,6 +2655,8 @@
 - **[Michael Wooldridge](https://www.cs.ox.ac.uk/people/michael.wooldridge/)**: Research on the foundations of autonomous agents and multi-agent systems.
 - **[Leila Amgoud](https://www.irit.fr/~Leila.Amgoud/)**: CNRS at IRIT; research on argumentation, nonmonotonic reasoning, negotiation, decision-making, trust modeling, and explainability.
 - **[Matthias Thimm](https://www.mthimm.de/index.html)**: FernUniversität in Hagen; research on formal argumentation, argumentation algorithms and solvers, inconsistency measurement, and belief merging and revision.
+- **[Henry Prakken](https://www.uu.nl/staff/HPrakken)**: Utrecht University; research on computational models of argumentation and artificial intelligence and law.
+- **[Francesca Toni](https://www.doc.ic.ac.uk/~ft/research.html)**: Imperial College London; research on computational argumentation, explainable AI, argument mining, knowledge representation, and multi-agent systems.
 - **[Yoav Shoham](https://profiles.stanford.edu/yoav-shoham)**: Stanford University, professor emeritus; research on multi-agent learning, game theory, agent-oriented programming, and logical foundations of multi-agent systems.
 - **[Nancy Lynch and the Theory of Distributed Systems Group](https://www.csail.mit.edu/research/theory-distributed-systems-group)**: MIT CSAIL; research on distributed algorithms, impossibility results, and formal system models. Topics include resource allocation, reliable communication, wireless coordination, and biological distributed algorithms.
 - **[Hagit Attiya](https://hagit.net.technion.ac.il/)**: Technion; research on distributed and concurrent computing, including shared-memory algorithms, synchronization, fault tolerance, and impossibility results.
