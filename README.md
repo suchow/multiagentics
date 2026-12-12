@@ -1214,6 +1214,8 @@
 
 - **[Collaborating with Humans without Human Data](https://proceedings.neurips.cc/paper/2021/hash/797134c3e42371bb4979a462eb2f042a-Abstract.html)**: Strouse et al. introduce Fictitious Co-Play. Policies train against diverse self-play partners and historical checkpoints, then are evaluated with unfamiliar agents and humans in a collaborative cooking simulator (NeurIPS, 2021).
 
+- **[Learning Zero-Shot Coordination via a Scalable Two-Stage Coordination Shaping Framework](https://arxiv.org/abs/2605.15400)**: Wei Sheng and Rohan Paleja combine influence and diversity shaping for partner-population training with quality-guided best-response learning. Overcooked evaluation includes simulated partners and a human study with ten individual participants and ten fixed human pairs. Human gameplay uses synchronous steps and prohibits verbal communication (2026 preprint).
+
 - **[Coding Agents Are Zero-Shot Coordinators](https://arxiv.org/abs/2611.37528)**: Chirra et al. generate executable policies with coding agents and refine them through self-play feedback. Evaluation uses Overcooked V2, Yokai, and Hanabi. Hanabi evaluation includes convention-assisted variants and human-informed bot partners. Generated policies execute without further LLM calls. Transfer to live human partners remains unverified (2026 preprint).
 
 - **[Cross-environment Cooperation Enables Zero-shot Multi-agent Coordination](https://proceedings.mlr.press/v267/jha25b.html)**: Jha et al. train cooperation across procedurally generated environments and evaluate coordination with unfamiliar partners, including humans (ICML, 2025).
