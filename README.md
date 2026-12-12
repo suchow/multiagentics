@@ -203,6 +203,7 @@
 
 - **[Enabling Technology for Knowledge Sharing](https://userpages.cs.umbc.edu/finin/papers/aim91/)**: Neches et al. outline infrastructure for sharing knowledge and reasoning services across systems, including interchange languages, communication protocols, and shared ontologies. The article presents the Knowledge-Sharing Effort’s research agenda (AI Magazine, 1991).
 
+- **[Handbook of Epistemic Logic](https://www.collegepublications.co.uk/handbooks/?00002=)**: Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, and Barteld Kooi edit a reference on knowledge and belief, awareness, probability, epistemic change, model checking, game theory, agency, ability, and security protocols (College Publications, 2015).
 - **[Dynamic Epistemic Logic](https://link.springer.com/book/10.1007/978-1-4020-5839-4)**: Hans van Ditmarsch, Wiebe van der Hoek, and Barteld Kooi develop logics for knowledge change in multi-agent systems, including public announcements, epistemic actions, and belief revision. The book presents proof systems, completeness results, and expressivity comparisons (Springer, published 2007; copyright 2008).
 
 - **[Handbook of Formal Argumentation, Volume 1](https://www.collegepublications.co.uk/handbooks/?00003=)**: Pietro Baroni, Dov Gabbay, Massimiliano Giacomin, and Leendert van der Torre edit a reference covering argumentation formalisms, dialogues, computational complexity, implementations, and semantic analysis (College Publications, 2018).
