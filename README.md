@@ -2875,6 +2875,8 @@
 - **[Mirta Galesic and Collective Minds](https://csh.ac.at/mirta-galesic/)**: Complexity Science Hub, Vienna; Galesic co-leads the group with Henrik Olsson. Research combines computational models, group experiments, and observational data to study social learning, collective problem solving, opinion dynamics, and collective adaptation.
 
 - **[Damon Centola and Network Dynamics Group](https://www.asc.upenn.edu/people/faculty/damon-centola-phd)**: University of Pennsylvania; research on social networks, collective intelligence, and behavior change. The group uses online human experiments to study how interaction patterns affect information aggregation, social conventions, and collective behavior.
+
+- **[Michael Macy and Social Dynamics Laboratory](https://sociology.cornell.edu/michael-macy)**: Cornell University; computational social science research using models, online human experiments, and digital traces. Topics include cooperation in social dilemmas, collective action, social contagion, and opinion polarization.
 - **[Aniket Kittur](https://www.hcii.cmu.edu/people/aniket-kittur)**: Carnegie Mellon University; research on AI-augmented cognition, group sensemaking, and collective intelligence.
 - **[Catholijn M. Jonker](https://www.catholijnjonker.nl/)**: TU Delft and Leiden University; research on human–agent teamwork, automated negotiation, negotiation support, and hybrid intelligence.
 - **[Kobi Gal](https://datasciencelab.ise.bgu.ac.il/bio.html)**: Ben-Gurion University of the Negev and the University of Edinburgh; research on multi-agent collaboration, human–computer decision-making, human-in-the-loop AI, and negotiation.
