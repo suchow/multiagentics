@@ -2608,6 +2608,8 @@
 - **[Michal Feldman](https://www.mfeldman.sites.tau.ac.il/)**: Tel Aviv University; research on algorithmic game theory, auctions, markets, contracts, and networks under uncertainty.
 - **[Michael Kearns](https://www.cis.upenn.edu/~mkearns/)**: University of Pennsylvania; research on machine learning, algorithmic game theory, microeconomics, and strategic interaction in social networks.
 - **[Ariel Procaccia](https://seas.harvard.edu/person/ariel-procaccia)**: Harvard University; research on computational social choice, algorithmic fairness, resource allocation, and collective decision-making.
+- **[Haris Aziz](https://www.unsw.edu.au/staff/haris-aziz)**: UNSW Sydney; research on multi-agent systems, computational social choice, fair division, market design, and algorithmic game theory.
+- **[Nisarg Shah](https://www.cs.toronto.edu/~nisarg/)**: University of Toronto; research on computational social choice, fair allocation, mechanism design, and algorithmic fairness.
 - **[Edith Elkind](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/elkind-edith.html)**: Northwestern University; research on algorithmic collective decision-making, voting, participatory budgeting, and coalition formation.
 - **[Ulle Endriss](https://staff.fnwi.uva.nl/u.endriss/)**: University of Amsterdam; leads the COMSOC Group, with research on computational social choice, formal methods for multi-agent systems, and knowledge representation.
 - **[Felix Brandt](https://www.professoren.tum.de/en/brandt-felix)**: Technical University of Munich; research on mathematical and computational foundations of autonomous-agent interaction, algorithmic game theory, and computational social choice.
