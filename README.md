@@ -2597,6 +2597,8 @@
 
 - **[Pragmatic Embodied Spoken Instruction Following in Human-Robot Collaboration with Theory of Mind](https://arxiv.org/abs/2409.10849)**: Ying et al. combine VLM-generated symbolic representations with probabilistic goal inference to interpret noisy spoken instructions. Evaluation uses simulated household scenarios and a 15-participant study with a Stretch robot in a mock kitchen. The method assumes a symbolic task model and approximately rational human planning; perception errors limit performance (ICRA, 2026; linked preprint first submitted in 2024).
 
+- **[Zero-Shot Multi-Agent Graph Reinforcement Learning for Distributed Active Voltage Control](https://arxiv.org/abs/2612.16236)**: Chijioke Eze and Antonello Monti combine zone-relative observations with a shared recurrent graph policy for inverter reactive-power control. Cross-network transfer preserves policy weights and the training action range; optional gains adapt online from voltage feedback. Evaluation uses three simulated distribution networks with 6–38 agents (2026 preprint).
+
 ## Researchers & labs
 
 ### Social simulation researchers
