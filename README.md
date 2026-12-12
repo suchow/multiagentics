@@ -968,6 +968,8 @@
 
 - **[Some Topics in Two-Person Games](https://ranger.uta.edu/~weems/NOTES6319/PAPERSTWO/shapley.someTopics.pdf)**: In §5, Lloyd S. Shapley gives finite two-player general-sum counterexamples with three pure strategies per player. Empirical mixed strategies under fictitious play can cycle without approaching the unique Nash equilibrium (Advances in Game Theory, 1964).
 
+- **[Quantal Response Equilibria for Normal Form Games](https://authors.library.caltech.edu/records/4fh4n-4c340)**: Richard D. McKelvey and Thomas R. Palfrey define equilibrium through mutually consistent stochastic responses to expected payoffs in finite normal-form games. Players choose actions using payoffs perturbed by random disturbances. The paper develops a logit specification and fits it to experimental game data. This is a foundation for modeling imperfect strategic choice (Games and Economic Behavior, 1995).
+
 - **[A Cognitive Hierarchy Model of Games](https://authors.library.caltech.edu/records/m1hza-6py91)**: Colin F. Camerer, Teck-Hua Ho, and Juin-Kuan Chong model strategic behavior with a Poisson distribution of reasoning levels. Level-zero players randomize uniformly; higher levels best respond to mixtures of lower levels. They compare predictions with human experimental game data. This is background in behavioral game theory for bounded strategic reasoning (The Quarterly Journal of Economics, 2004).
 
 - **[Deep Counterfactual Regret Minimization](https://proceedings.mlr.press/v97/brown19b.html)**: Noam Brown, Adam Lerer, Sam Gross, and Tuomas Sandholm use neural networks to approximate counterfactual regret minimization in unabstracted imperfect-information games. Evaluation uses poker games (ICML, 2019).
