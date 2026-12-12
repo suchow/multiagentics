@@ -2271,6 +2271,7 @@
 - **[Transactive Memory: A Contemporary Analysis of the Group Mind](https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner%20Transactive%20Memory.pdf)**: Daniel M. Wegner describes human-group memory as individual memory systems linked by communication, including knowledge of who stores particular information (1987).
 
 - **[Cognition in the Wild](https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/)**: Edwin Hutchins analyzes ship navigation as cognition distributed across a human team, its instruments, and its organizational practices. The book develops an ethnographic account of collective cognition (MIT Press, 1995; linked paperback edition, 1996).
+- **[Group Cognition: Computer Support for Building Collaborative Knowledge](https://mitpress.mit.edu/9780262195393/group-cognition/)**: Gerry Stahl develops a theory of collaborative knowledge building through software design studies and analyses of human small-group interaction. The book treats group discourse as a unit of analysis for shared meaning and knowledge construction (MIT Press, 2006).
 
 - **[Is there a “Big Five” in Teamwork?](https://doi.org/10.1177/1046496405277134)**: Salas, Sims, and Burke synthesize human-team research into five teamwork components: leadership, mutual performance monitoring, backup behavior, adaptability, and team orientation (2005).
 
