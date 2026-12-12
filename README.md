@@ -2840,6 +2840,12 @@
 - **[René Carmona](https://carmona.princeton.edu/)**: Princeton University, professor emeritus; research on stochastic control, stochastic games, mean-field games, and reinforcement learning.
 
 - **[François Delarue](https://math.univ-cotedazur.fr/u/delarue/)**: Université Côte d’Azur, Laboratoire J. A. Dieudonné; research on stochastic analysis, probability, partial differential equations, and mean-field models and games.
+
+- **[Minyi Huang](https://carleton.ca/math/people/minyi-huang/)**: Carleton University; research on mean-field games and control, games over large networks, and stochastic algorithms in distributed multiagent systems.
+
+- **[Peter E. Caines](https://www.mcgill.ca/cim/caines)**: McGill University; research on stochastic systems, mean-field control and games, graphon models, and systems on complex networks.
+
+- **[Roland P. Malhamé](https://www.polymtl.ca/expertises/en/malhame-roland-p)**: Polytechnique Montréal, adjunct professor; research on stochastic systems and control, mean-field games, and decentralized coordination of energy systems.
 - **[Nicolò Cesa-Bianchi](https://cesa-bianchi.di.unimi.it/index.html)**: University of Milan; research on online learning, sequential decision-making, digital markets, and multi-agent learning.
 - **[Gábor Lugosi](https://bse.eu/people/lugosi-gabor)**: ICREA, Universitat Pompeu Fabra, and Barcelona School of Economics; research on learning theory, online learning, sequential optimization, and game-theoretic learning.
 - **[Sham Kakade](https://shamulent.github.io/)**: Harvard University; research on reinforcement learning, sequential decision-making, and multi-agent learning, including sample complexity and limits of independent learning in Markov games.
