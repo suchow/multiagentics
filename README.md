@@ -2954,6 +2954,7 @@
 - **[Luca Carlone and SPARK Lab](https://web.mit.edu/sparklab/)**: MIT; research on perception, estimation, distributed optimization, and navigation for single- and multi-robot systems.
 - **[Jonathan P. How and Aerospace Controls Laboratory](https://acl.mit.edu/)**: MIT; research on distributed planning and control for multiple autonomous vehicles, including decision-making under uncertainty, task assignment, estimation, and navigation.
 - **[Javier Alonso-Mora and Autonomous Multi-robots Laboratory](https://www.tudelft.nl/en/staff/j.alonsomora/)**: TU Delft; research on navigation, motion planning, learning, and control for multi-robot systems interacting with other robots and humans in dynamic and uncertain environments.
+- **[Wolfgang Hönig and Intelligent Multi-Robot Coordination Lab](https://imrclab.github.io/)**: A TU Berlin group studying coordinated robot teams through search, optimization, and machine learning, with an emphasis on aerial robots in congested environments. Hönig leads the lab.
 - **[Robotic Embedded Systems Laboratory (RESL)](https://uscresl.org/)**: A University of Southern California group studying multi-robot systems and networked robots, with an emphasis on planning, optimization, and environmental monitoring.
 - **[Multi-robot Systems (MRS) group](https://mrs.fel.cvut.cz/)**: A Czech Technical University in Prague group studying multi-robot motion planning, communication, coordination, and stabilization, including aerial robot swarms.
 
