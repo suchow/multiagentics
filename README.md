@@ -2272,6 +2272,7 @@
 
 - **[Cognition in the Wild](https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/)**: Edwin Hutchins analyzes ship navigation as cognition distributed across a human team, its instruments, and its organizational practices. The book develops an ethnographic account of collective cognition (MIT Press, 1995; linked paperback edition, 1996).
 - **[Group Cognition: Computer Support for Building Collaborative Knowledge](https://mitpress.mit.edu/9780262195393/group-cognition/)**: Gerry Stahl develops a theory of collaborative knowledge building through software design studies and analyses of human small-group interaction. The book treats group discourse as a unit of analysis for shared meaning and knowledge construction (MIT Press, 2006).
+- **[What do you mean by ‘collaborative learning’?](https://tecfa.unige.ch/tecfa/publicat/dil-papers-2/Dil.7.1.14.pdf)**: Pierre Dillenbourg distinguishes collaborative situations, interactions, learning processes, and outcomes. The chapter examines symmetry, division of labor, negotiation, grounding, and mutual modeling. Collaborative arrangements do not guarantee productive interactions or learning gains (Collaborative Learning: Cognitive and Computational Approaches, 1999; book chapter).
 
 - **[Is there a “Big Five” in Teamwork?](https://doi.org/10.1177/1046496405277134)**: Salas, Sims, and Burke synthesize human-team research into five teamwork components: leadership, mutual performance monitoring, backup behavior, adaptability, and team orientation (2005).
 
