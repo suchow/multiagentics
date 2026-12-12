@@ -2880,6 +2880,8 @@
 
 - **[Paul Resnick](https://presnick.github.io/)**: University of Michigan School of Information; research on social computing, reputation systems, recommender systems, and online communities.
 - **[Scott E. Page](https://lsa.umich.edu/cscs/people/core-faculty/spage.html)**: University of Michigan; research on diversity in complex social systems, collective intelligence, and institutional design.
+- **[Ernst Fehr](https://www.econ.uzh.ch/en/people/faculty/fehr.html)**: University of Zurich; research on human cooperation, social preferences, norms, incentives, and institutions.
+- **[Simon Gächter](https://www.nottingham.ac.uk/economics/people/simon.gaechter)**: University of Nottingham; behavioral experiments on voluntary cooperation, free riding, punishment, and material and psychological incentives.
 - **[Iyad Rahwan](https://www.rahwan.me/)**: Max Planck Institute for Human Development; machine behavior and cooperative AI.
 
 - **[Joanna J. Bryson](https://www.hertie-school.org/en/research/faculty-and-researchers/profile/person/bryson)**: Hertie School; Professor of Ethics and Technology, researching technology’s effects on human cooperation and the governance of AI and digital systems.
