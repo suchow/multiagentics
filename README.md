@@ -60,6 +60,8 @@
 
 - **[Open Problems in Cooperative AI](https://arxiv.org/abs/2012.08630)**: Dafoe et al. set out a research agenda for building AI that can cooperate with humans and other agents (2020).
 
+- **[Handbook of Collective Intelligence](https://mitpress.mit.edu/9780262029810/handbook-of-collective-intelligence/)**: Thomas W. Malone and Michael S. Bernstein edit an interdisciplinary introduction to collective intelligence. Chapters cover human-computer interaction, AI, animal behavior, crowd judgment, organizations, cognition, and peer production (MIT Press, 2015).
+
 - **[Multi-Agent Collaboration Mechanisms: A Survey of LLMs](https://arxiv.org/abs/2501.06322)**: Tran et al. propose a framework characterizing LLM multi-agent collaboration by actors, types, structures, strategies, and coordination protocols (2025).
 
 - **[LLM Multi-Agent Systems: Challenges and Open Problems](https://arxiv.org/abs/2402.03578)**: Han et al. catalog open problems in LLM multi-agent systems, including task allocation, reasoning, context, and memory (2024).
